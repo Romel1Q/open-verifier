@@ -1,0 +1,562 @@
+[
+ {
+  "url": "https://www.irs.gov",
+  "name": "IRS",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.irs.gov/refunds",
+  "name": "IRS: Where's my refund",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.ssa.gov",
+  "name": "Social Security",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.ssa.gov/disability",
+  "name": "Social Security: disability benefits",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.medicare.gov",
+  "name": "Medicare",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.medicaid.gov",
+  "name": "Medicaid.gov",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.va.gov",
+  "name": "Veterans Affairs",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.healthcare.gov",
+  "name": "HealthCare.gov",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.usa.gov",
+  "name": "USA.gov",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.ada.gov",
+  "name": "ADA.gov",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://choosework.ssa.gov",
+  "name": "Ticket to Work",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://studentaid.gov",
+  "name": "Federal Student Aid",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.login.gov",
+  "name": "Login.gov",
+  "group": "Federal services people with disabilities use"
+ },
+ {
+  "url": "https://www.myflorida.com",
+  "name": "MyFlorida.com (state portal)",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.myflfamilies.com",
+  "name": "Florida DCF",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://myaccess.myflfamilies.com",
+  "name": "Florida ACCESS benefits portal",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.rehabworks.org",
+  "name": "Florida Vocational Rehabilitation",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://dbs.fldoe.org",
+  "name": "Florida Division of Blind Services",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://apd.myflorida.com",
+  "name": "Agency for Persons with Disabilities",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.floridajobs.org",
+  "name": "FloridaCommerce (unemployment)",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.flhsmv.gov",
+  "name": "Florida DMV (FLHSMV)",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.floridahealth.gov",
+  "name": "Florida Department of Health",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://ahca.myflorida.com",
+  "name": "Florida Medicaid (AHCA)",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.fltreasurehunt.gov",
+  "name": "Florida Unclaimed Property",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.fldoe.org",
+  "name": "Florida Department of Education",
+  "group": "Florida state services"
+ },
+ {
+  "url": "https://www.jacksonville.gov",
+  "name": "City of Jacksonville",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.miamidade.gov",
+  "name": "Miami-Dade County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.broward.org",
+  "name": "Broward County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.hillsboroughcounty.org",
+  "name": "Hillsborough County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.ocfl.net",
+  "name": "Orange County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.pinellas.gov",
+  "name": "Pinellas County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.sjcfl.us",
+  "name": "St. Johns County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.claycountygov.com",
+  "name": "Clay County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.nassaucountyfl.com",
+  "name": "Nassau County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.leegov.com",
+  "name": "Lee County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.tampa.gov",
+  "name": "City of Tampa",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.orlando.gov",
+  "name": "City of Orlando",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.miami.gov",
+  "name": "City of Miami",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.stpete.org",
+  "name": "City of St. Petersburg",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.talgov.com",
+  "name": "City of Tallahassee",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.fortlauderdale.gov",
+  "name": "City of Fort Lauderdale",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://palatka-fl.gov",
+  "name": "City of Palatka",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.baycountyfl.gov",
+  "name": "Bay County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.hialeahfl.gov",
+  "name": "City of Hialeah",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.hollywoodfl.org",
+  "name": "City of Hollywood",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofhomestead.com",
+  "name": "City of Homestead",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofpensacola.com",
+  "name": "City of Pensacola",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofalachua.com",
+  "name": "City of Alachua",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofaventura.com",
+  "name": "City of Aventura",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://bartow.org",
+  "name": "City of Bartow",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://townofbelleair.com",
+  "name": "City of Belleair",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.boynton-beach.org",
+  "name": "City of Boynton Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofcallaway.com",
+  "name": "City of Callaway",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.casselberry.org",
+  "name": "City of Casselberry",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofchipley.com",
+  "name": "City of Chipley",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://clewiston-fl.gov",
+  "name": "City of Clewiston",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cocoafl.gov",
+  "name": "City of Cocoa",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofcocoabeach.com",
+  "name": "City of Cocoabeach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofcrestview.org",
+  "name": "City of Crestview",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://debary.org",
+  "name": "City of Debary",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.deerfield-beach.com",
+  "name": "City of Deerfieldbeach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://delandfl.gov",
+  "name": "City of Deland",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://deltonafl.gov",
+  "name": "City of Deltona",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofedgewater.org",
+  "name": "City of Edgewater",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.fbfl.us",
+  "name": "City of Fernandinabeach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofflaglerbeach.com",
+  "name": "City of Flaglerbeach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.floridacityfl.gov",
+  "name": "City of Florida City",
+  "group": "Florida local government"
+ },
+ {
+  "url": "http://www.fwb.org",
+  "name": "City of Fort Walton Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://hainescityfl.gov",
+  "name": "City of Hainescity",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.hallandalebeachfl.gov",
+  "name": "City of Hallandale Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.homesteadfl.gov",
+  "name": "City of Homestead",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.indianharbourbeach.gov",
+  "name": "City of Indian Harbour Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://indianharbourbeach.org",
+  "name": "City of Indianharbourbeach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://jupiter.fl.us",
+  "name": "City of Jupiter",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://townoflakehamilton.com",
+  "name": "City of Lakehamilton",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://lakemaryfl.com",
+  "name": "City of Lakemary",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.lakewalesfl.gov",
+  "name": "City of Lakewales",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://lantana.org",
+  "name": "City of Lantana",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.longboatkey.org",
+  "name": "City of Longboatkey",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://longwoodfl.org",
+  "name": "City of Longwood",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofmacclenny.com",
+  "name": "City of Macclenny",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://maitlandfl.gov",
+  "name": "City of Maitland",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.margatefl.com",
+  "name": "City of Margate",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofmarianna.com",
+  "name": "City of Marianna",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofmascotte.com",
+  "name": "City of Mascotte",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.miamigardens-fl.gov",
+  "name": "City of Miami Gardens",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.miltonfl.org",
+  "name": "City of Milton",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.mountdora.gov",
+  "name": "City of Mountdora",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofnsb.com",
+  "name": "City of New Smyrna Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofniceville.org",
+  "name": "City of Niceville",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.northmiamifl.gov",
+  "name": "City of North Miami",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://oaklandfl.gov",
+  "name": "City of Oakland",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://ocoee.org",
+  "name": "City of Ocoee",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.opalockafl.gov",
+  "name": "City of Opa-locka",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.pbgfl.gov",
+  "name": "City of Palm Beach Gardens",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.panamacity.gov",
+  "name": "City of Panama City",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://cityofrockledge.org",
+  "name": "City of Rockledge",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.royalpalmbeachfl.gov",
+  "name": "City of Royal Palm Beach",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.cityofsebastian.org",
+  "name": "City of Sebastian",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.southdaytona.org",
+  "name": "City of Southdaytona",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.stcloudfl.gov",
+  "name": "City of St. Cloud",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://stuartfl.gov",
+  "name": "City of Stuart",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://tavaresfl.gov",
+  "name": "City of Tavares",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.templeterrace.gov",
+  "name": "City of Temple Terrace",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.titusville.com",
+  "name": "City of Titusville",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.umatillafl.org",
+  "name": "City of Umatilla",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.webstertx.gov",
+  "name": "City of Webster",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://winterspringsfl.org",
+  "name": "City of Wintersprings",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://levycounty.org",
+  "name": "Levy County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.santarosa.fl.gov",
+  "name": "Santa Rosa County",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.wellingtonfl.gov",
+  "name": "Village of Wellington",
+  "group": "Florida local government"
+ },
+ {
+  "url": "https://www.mywaltonfl.gov",
+  "name": "Walton County",
+  "group": "Florida local government"
+ }
+]
