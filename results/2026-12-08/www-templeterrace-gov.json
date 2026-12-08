@@ -1,0 +1,69 @@
+{
+ "url": "https://www.templeterrace.gov",
+ "name": "City of Temple Terrace",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:11.431Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.templeterrace.gov/",
+ "title": "Temple Terrace, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "a60393ba9069845a22ce7a7473e657c65ef5fe26e2a1643cb2fd0f2c5a289ad7",
+ "html_bytes": 197333,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#ae_iframe_krxaex2h #u_0_0_38",
+     "html": "<a href=\"https://www.facebook.com/CityOfTempleTerrace?ref=embed_page\" target=\"_blank\" id=\"u_0_0_38\"></a>"
+    }
+   ],
+   "targets": [
+    "#ae_iframe_krxaex2h #u_0_0_38"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-valid-attr-value",
+   "help": "ARIA attributes must conform to valid values",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 62
+  }
+ ],
+ "passed_rules": 38,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:18:20.569Z"
+}

@@ -1,0 +1,123 @@
+{
+ "url": "https://www.cityofedgewater.org",
+ "name": "City of Edgewater",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:40.274Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.cityofedgewater.org/",
+ "title": "Edgewater, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "35fae2344e5fe951231a7f920c1ec8e177ed6dc8570e71eefac58a0dd4edd93b",
+ "html_bytes": 121699,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[frameborder=\"0\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=kU_h-rxMUVg\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">State of the City 2026</span></a>"
+    }
+   ],
+   "targets": [
+    "iframe[frameborder=\"0\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[frameborder=\"0\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-large-width-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed.vflset/e"
+    }
+   ],
+   "targets": [
+    "iframe[frameborder=\"0\"] #movie_player"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[frameborder=\"0\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    "iframe[frameborder=\"0\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#loggedOutToolbarSignInButton",
+     "html": "<a href=\"/MyAccount\" class=\"button\" id=\"loggedOutToolbarSignInButton\">Website Sign In</a>"
+    }
+   ],
+   "targets": [
+    "#loggedOutToolbarSignInButton"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 11
+  }
+ ],
+ "passed_rules": 36,
+ "totals": {
+  "rules_failed": 4,
+  "elements_failed": 4,
+  "critical": 2,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:14:47.262Z"
+}

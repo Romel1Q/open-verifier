@@ -1,0 +1,90 @@
+{
+ "url": "https://www.jacksonville.gov",
+ "name": "City of Jacksonville",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:11:30.210Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.jacksonville.gov/",
+ "title": "Jacksonville.gov - Welcome",
+ "lang": "EN",
+ "html_sha256": "9250d5502d4ece42a29fc96ec80dcc20ef16e31cfb013c8b2ddba4d833a90fce",
+ "html_bytes": 128092,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 7,
+   "examples": [
+    {
+     "target": ".second-carousel__sq-btns > .gallery__loc-btn--active[title=\"Item 1\"][data-item-num=\"0\"]",
+     "html": "<button data-item-num=\"0\" class=\"second-carousel__sq-btn gallery__loc-btn--active\" title=\"Item 1\"></button>"
+    },
+    {
+     "target": ".second-carousel__sq-btn[title=\"Item 2\"][data-item-num=\"1\"]",
+     "html": "<button data-item-num=\"1\" class=\"second-carousel__sq-btn\" title=\"Item 2\"></button>"
+    },
+    {
+     "target": ".second-carousel__sq-btn[title=\"Item 3\"][data-item-num=\"2\"]",
+     "html": "<button data-item-num=\"2\" class=\"second-carousel__sq-btn\" title=\"Item 3\"></button>"
+    },
+    {
+     "target": ".second-carousel__sq-btn[title=\"Item 4\"][data-item-num=\"3\"]",
+     "html": "<button data-item-num=\"3\" class=\"second-carousel__sq-btn\" title=\"Item 4\"></button>"
+    },
+    {
+     "target": ".second-carousel__sq-btn[title=\"Item 5\"][data-item-num=\"4\"]",
+     "html": "<button data-item-num=\"4\" class=\"second-carousel__sq-btn\" title=\"Item 5\"></button>"
+    }
+   ],
+   "targets": [
+    ".second-carousel__sq-btns > .gallery__loc-btn--active[title=\"Item 1\"][data-item-num=\"0\"]",
+    ".second-carousel__sq-btn[title=\"Item 2\"][data-item-num=\"1\"]",
+    ".second-carousel__sq-btn[title=\"Item 3\"][data-item-num=\"2\"]",
+    ".second-carousel__sq-btn[title=\"Item 4\"][data-item-num=\"3\"]",
+    ".second-carousel__sq-btn[title=\"Item 5\"][data-item-num=\"4\"]",
+    "div:nth-child(3) > p:nth-child(4) > a[target=\"_blank\"]",
+    "p:nth-child(5) > a[href$=\"public-affairs\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 73
+  },
+  {
+   "id": "video-caption",
+   "help": "<video> elements must have captions",
+   "count": 2
+  }
+ ],
+ "passed_rules": 30,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 7,
+  "critical": 0,
+  "serious": 7
+ },
+ "finished": "2026-12-08T07:11:36.036Z"
+}

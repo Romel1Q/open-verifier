@@ -1,0 +1,127 @@
+{
+ "url": "https://dbs.fldoe.org",
+ "name": "Florida Division of Blind Services",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:10:57.517Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://dbs.fldoe.org/",
+ "title": "Florida Division of Blind Services Main Page",
+ "lang": "en",
+ "html_sha256": "dd026af46cf852b5b8040a1249b23a5fb6abdb9b6b15ad16fbba8eb1e42c13c3",
+ "html_bytes": 18494,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".green",
+     "html": "<h2 class=\"green\">Programs / Services</h2>"
+    },
+    {
+     "target": ".gold",
+     "html": "<h2 class=\"gold\">Resources</h2>"
+    }
+   ],
+   "targets": [
+    ".green",
+    ".gold"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 24,
+   "examples": [
+    {
+     "target": ".pagefooter-col2 > ul > li:nth-child(1) > a[href=\"/Babies/index.html\"]",
+     "html": "<a href=\"/Babies/index.html\">Blind Babies Program</a>"
+    },
+    {
+     "target": ".pagefooter-col2 > ul > li:nth-child(2) > a[href=\"/Library/index.html\"]",
+     "html": "<a href=\"/Library/index.html\">Braille and Talking Book Library</a>"
+    },
+    {
+     "target": ".pagefooter-col2 > ul > li:nth-child(3) > a[href=\"/BEP/index.html\"]",
+     "html": "<a href=\"/BEP/index.html\">Business Enterprise Program</a>"
+    },
+    {
+     "target": ".pagefooter-col2 > ul > li:nth-child(4) > a[href=\"/Children/index.html\"]",
+     "html": "<a href=\"/Children/index.html\">Children's Program</a>"
+    },
+    {
+     "target": ".pagefooter-col2 > ul > li:nth-child(5) > a[href=\"/Employer/index.html\"]",
+     "html": "<a href=\"/Employer/index.html\">Employer Services</a>"
+    }
+   ],
+   "targets": [
+    ".pagefooter-col2 > ul > li:nth-child(1) > a[href=\"/Babies/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(2) > a[href=\"/Library/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(3) > a[href=\"/BEP/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(4) > a[href=\"/Children/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(5) > a[href=\"/Employer/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(6) > a[href=\"/ILAB/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(8) > a[href=\"/Transition/index.html\"]",
+    ".pagefooter-col2 > ul > li:nth-child(9) > a[href=\"/Voc-Rehab/index.html\"]",
+    ".pagefooter-col3 > ul > li:nth-child(2) > a[href$=\"fldoe.org/\"]",
+    ".pagefooter-col3 > ul > li:nth-child(3) > a[href=\"/Rehab-Council/index.html\"]",
+    ".pagefooter-col3 > ul > li:nth-child(4) > a[href=\"/Service-Providers/index.html\"]",
+    ".pagefooter-col4 > ul > li:nth-child(1) > a",
+    ".pagefooter-col4 > ul > li:nth-child(2) > a",
+    ".pagefooter-col4 > ul > li:nth-child(3) > a",
+    ".pagefooter-col4 > ul > li:nth-child(4) > a[href=\"/Resources/Links/index.html\"]",
+    ".pagefooter-col4 > ul > li:nth-child(5) > a[href$=\"guide-dogs.html\"]",
+    ".pagefooter-col4 > ul > li:nth-child(6) > a",
+    ".pagefooter-col4 > ul > li:nth-child(7) > a[href=\"/Resources/Legal/index.html\"]",
+    ".pagefooter-col4 > ul > li:nth-child(8) > a[href=\"/Resources/See/index.html\"]",
+    ".pagefooter-col5 > ul > li:nth-child(1) > a",
+    ".pagefooter-col5 > ul > li:nth-child(2) > a[href=\"/Leadership/index.html\"]",
+    ".pagefooter-col5 > ul > li:nth-child(3) > a",
+    ".pagefooter-col5 > ul > li:nth-child(4) > a",
+    ".pagefooter-col5 > ul > li:nth-child(5) > a"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 1
+  }
+ ],
+ "passed_rules": 26,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 26,
+  "critical": 0,
+  "serious": 26
+ },
+ "finished": "2026-12-08T07:11:02.934Z"
+}

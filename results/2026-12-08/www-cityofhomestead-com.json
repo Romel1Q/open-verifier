@@ -1,0 +1,99 @@
+{
+ "url": "https://www.cityofhomestead.com",
+ "name": "City of Homestead",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:15.425Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.homesteadfl.gov/",
+ "title": "Homestead, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "7211b3658fe31a3fc60c4840ba88d0743735a1e487623700c30332a854ee24f8",
+ "html_bytes": 442470,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": ".fancyButton142 > span > span > .text",
+     "html": "<span class=\"text\">City Calendar Of Events</span>"
+    },
+    {
+     "target": ".fancyButton143 > span > span > .text",
+     "html": "<span class=\"text\">Downtown Homestead</span>"
+    },
+    {
+     "target": ".fancyButton144 > span > span > .text",
+     "html": "<span class=\"text\">Cybrarium</span>"
+    },
+    {
+     "target": ".fancyButton145 > span > span > .text",
+     "html": "<span class=\"text\">Parks &amp; Recreation</span>"
+    }
+   ],
+   "targets": [
+    ".fancyButton142 > span > span > .text",
+    ".fancyButton143 > span > span > .text",
+    ".fancyButton144 > span > span > .text",
+    ".fancyButton145 > span > span > .text"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".slide238 > a[href=\"/CivicAlerts.aspx?AID=4041\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=4041\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=4590\" alt=\"\" data-delayed-imag"
+    }
+   ],
+   "targets": [
+    ".slide238 > a[href=\"/CivicAlerts.aspx?AID=4041\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 13
+  }
+ ],
+ "passed_rules": 32,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 5,
+  "critical": 0,
+  "serious": 5
+ },
+ "finished": "2026-12-08T07:13:30.494Z"
+}

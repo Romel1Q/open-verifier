@@ -1,0 +1,78 @@
+{
+ "url": "https://cityofflaglerbeach.com",
+ "name": "City of Flaglerbeach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:49.996Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://cityofflaglerbeach.com/",
+ "title": "Flagler Beach, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "7860f6cf91f8d0533952b50ba8d858a20ae30d495416acbe6c09bfd6669731dc",
+ "html_bytes": 163559,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.first.col > ol > .widgetItem[data-event-i-d=\"4082\"] > .readOn.docaccess-status-enabled.docaccess-activated",
+     "html": "<a href=\"/DocumentCenter/View/6978/Tuesday-Book-Talk-posted-021826\" class=\"readOn docaccess-activated docaccess-status-enabled\" style=\"display:block;\" target=\"_blank\" aria-label=\"Tuesday Book TalkRead On... Opens in new window\" rel=\"noopene"
+    },
+    {
+     "target": "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.last.col > ol > .widgetItem[data-event-i-d=\"4110\"] > .readOn.docaccess-status-enabled.docaccess-activated",
+     "html": "<a href=\"/DocumentCenter/View/6989/Storytime-2026-posted-02262026\" class=\"readOn docaccess-activated docaccess-status-enabled\" style=\"display:block;\" target=\"_blank\" aria-label=\"Story Time at the Flagler Beach LibraryRead On... Opens in new"
+    },
+    {
+     "target": "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.last.col > ol > .widgetItem[data-event-i-d=\"4224\"] > .readOn.docaccess-status-enabled.docaccess-activated",
+     "html": "<a href=\"/DocumentCenter/View/7615/Chess-meet-up-flyer-posted-090926\" class=\"readOn docaccess-activated docaccess-status-enabled\" style=\"display:block;\" target=\"_blank\" aria-label=\"Chess Meet Up at the Flagler Beach LibraryRead On... Opens "
+    }
+   ],
+   "targets": [
+    "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.first.col > ol > .widgetItem[data-event-i-d=\"4082\"] > .readOn.docaccess-status-enabled.docaccess-activated",
+    "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.last.col > ol > .widgetItem[data-event-i-d=\"4110\"] > .readOn.docaccess-status-enabled.docaccess-activated",
+    "#widgetCalendar773d5227-fa6f-4c54-92ee-2d8b0342a6e2 > .mediaLeft.cpGrid2.widgetBody > .calendarInnerWrapper > .text.row[data-event-list-row=\"true\"] > .col1.last.col > ol > .widgetItem[data-event-i-d=\"4224\"] > .readOn.docaccess-status-enabled.docaccess-activated"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 97
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 3,
+  "critical": 0,
+  "serious": 3
+ },
+ "finished": "2026-12-08T07:14:57.191Z"
+}

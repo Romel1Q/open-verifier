@@ -1,0 +1,112 @@
+{
+ "url": "https://clewiston-fl.gov",
+ "name": "City of Clewiston",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:05.300Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://clewiston-fl.gov/",
+ "title": "Clewiston, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "9e70322f1647484761868ef8cfd4e00938432eb1b1bba5c3eaa36a02726307b7",
+ "html_bytes": 208125,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 34,
+   "examples": [
+    {
+     "target": "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > .not:nth-child(1) > a > time[datetime=\"2026-11-29\"]",
+     "html": "<time datetime=\"2026-11-29\">29</time>"
+    },
+    {
+     "target": "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > .not:nth-child(2) > a > time[datetime=\"2026-11-30\"]",
+     "html": "<time datetime=\"2026-11-30\">30</time>"
+    },
+    {
+     "target": "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(3) > a > time[datetime=\"2026-12-01\"]",
+     "html": "<time datetime=\"2026-12-01\">01</time>"
+    },
+    {
+     "target": "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(4) > a > time[datetime=\"2026-12-02\"]",
+     "html": "<time datetime=\"2026-12-02\">02</time>"
+    },
+    {
+     "target": "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(5) > a > time[datetime=\"2026-12-03\"]",
+     "html": "<time datetime=\"2026-12-03\">03</time>"
+    }
+   ],
+   "targets": [
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > .not:nth-child(1) > a > time[datetime=\"2026-11-29\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > .not:nth-child(2) > a > time[datetime=\"2026-11-30\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(3) > a > time[datetime=\"2026-12-01\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(4) > a > time[datetime=\"2026-12-02\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(5) > a > time[datetime=\"2026-12-03\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(6) > a > time[datetime=\"2026-12-04\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(1) > td:nth-child(7) > a > time[datetime=\"2026-12-05\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(1) > a > time[datetime=\"2026-12-06\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(2) > a > time[datetime=\"2026-12-07\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > .today > a > time[datetime=\"2026-12-08\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(4) > a > time[datetime=\"2026-12-09\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(5) > a > time[datetime=\"2026-12-10\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(6) > a > time[datetime=\"2026-12-11\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(2) > td:nth-child(7) > a > time[datetime=\"2026-12-12\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(1) > a > time[datetime=\"2026-12-13\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(2) > a > time[datetime=\"2026-12-14\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(3) > a > time[datetime=\"2026-12-15\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(4) > a > time[datetime=\"2026-12-16\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(5) > a > time[datetime=\"2026-12-17\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(6) > a > time[datetime=\"2026-12-18\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(3) > td:nth-child(7) > a > time[datetime=\"2026-12-19\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(1) > a > time[datetime=\"2026-12-20\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(2) > a > time[datetime=\"2026-12-21\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(3) > a > time[datetime=\"2026-12-22\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(4) > a > time[datetime=\"2026-12-23\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(5) > a > time[datetime=\"2026-12-24\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(6) > a > time[datetime=\"2026-12-25\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(4) > td:nth-child(7) > a > time[datetime=\"2026-12-26\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > td:nth-child(1) > a > time[datetime=\"2026-12-27\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > td:nth-child(2) > a > time[datetime=\"2026-12-28\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > td:nth-child(3) > a > time[datetime=\"2026-12-29\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > td:nth-child(4) > a > time[datetime=\"2026-12-30\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > td:nth-child(5) > a > time[datetime=\"2026-12-31\"]",
+    "#widgetCalendar54381ae6-e622-4d73-8385-72e2ffacb5cf > .mediaLeft.cpGrid1.widgetBody > .calendarInnerWrapper > .miniCalendar.media[data-minicalendar=\"true\"] > table > tbody > tr:nth-child(5) > .not:nth-child(6) > a > time[datetime=\"2027-01-01\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 43
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 34,
+  "critical": 0,
+  "serious": 34
+ },
+ "finished": "2026-12-08T07:14:12.269Z"
+}

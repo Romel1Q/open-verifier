@@ -1,0 +1,114 @@
+{
+ "url": "https://www.medicaid.gov",
+ "name": "Medicaid.gov",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:08.798Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.medicaid.gov/",
+ "title": "Medicaid.gov: The Official U.S. Government Site for Medicaid and CHIP Services | Medicaid",
+ "lang": "en",
+ "html_sha256": "b669552db1b3946adb135d188a23de1db5b87ae24830ec5bc7587ad8720b324d",
+ "html_bytes": 147600,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 6,
+   "examples": [
+    {
+     "target": "time[datetime=\"2026-12-02\"]",
+     "html": "<time class=\"nn-card__date flex-shrink-0 text-center margin-right-2 border\" datetime=\"2026-12-02\" aria-label=\"Dec 02\">"
+    },
+    {
+     "target": "time[datetime=\"2026-11-30\"]",
+     "html": "<time class=\"nn-card__date flex-shrink-0 text-center margin-right-2 border\" datetime=\"2026-11-30\" aria-label=\"Nov 30\">"
+    },
+    {
+     "target": "time[datetime=\"2026-11-24\"]",
+     "html": "<time class=\"nn-card__date flex-shrink-0 text-center margin-right-2 border\" datetime=\"2026-11-24\" aria-label=\"Nov 24\">"
+    },
+    {
+     "target": "div[aria-labelledby=\"nn-title-197961\"] > .flex-align-start.flex-1.display-flex > time[datetime=\"2026-11-18\"][aria-label=\"Nov 18\"]",
+     "html": "<time class=\"nn-card__date flex-shrink-0 text-center margin-right-2 border\" datetime=\"2026-11-18\" aria-label=\"Nov 18\">"
+    },
+    {
+     "target": "div[aria-labelledby=\"nn-title-197871\"] > .flex-align-start.flex-1.display-flex > time[datetime=\"2026-11-18\"][aria-label=\"Nov 18\"]",
+     "html": "<time class=\"nn-card__date flex-shrink-0 text-center margin-right-2 border\" datetime=\"2026-11-18\" aria-label=\"Nov 18\">"
+    }
+   ],
+   "targets": [
+    "time[datetime=\"2026-12-02\"]",
+    "time[datetime=\"2026-11-30\"]",
+    "time[datetime=\"2026-11-24\"]",
+    "div[aria-labelledby=\"nn-title-197961\"] > .flex-align-start.flex-1.display-flex > time[datetime=\"2026-11-18\"][aria-label=\"Nov 18\"]",
+    "div[aria-labelledby=\"nn-title-197871\"] > .flex-align-start.flex-1.display-flex > time[datetime=\"2026-11-18\"][aria-label=\"Nov 18\"]",
+    "time[datetime=\"2026-11-13\"]"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".desktop\\:display-block > .usa-nav__secondary > .usa-nav__secondary-links > li > a[target=\"_self\"][href$=\"faq\"]",
+     "html": "<a target=\"_self\" href=\"/faq\" aria-label=\"Go to Frequently Asked Questions (FAQs)\">FAQs</a>"
+    },
+    {
+     "target": "a[href$=\"new-notable\"]",
+     "html": "<a href=\"/new-notable\" class=\"usa-button\" aria-label=\"SEE All in New &amp; Notable\">View All</a>"
+    }
+   ],
+   "targets": [
+    ".desktop\\:display-block > .usa-nav__secondary > .usa-nav__secondary-links > li > a[target=\"_self\"][href$=\"faq\"]",
+    "a[href$=\"new-notable\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 6
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 13
+  }
+ ],
+ "passed_rules": 32,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 8,
+  "critical": 0,
+  "serious": 8
+ },
+ "finished": "2026-12-08T07:10:13.940Z"
+}

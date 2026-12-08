@@ -1,0 +1,73 @@
+{
+ "url": "https://www.miltonfl.org",
+ "name": "City of Milton",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:45.362Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.miltonfl.org/",
+ "title": "Milton, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "71afc507fdf85fc18ba91f9437060f4f6faa94a6f7faf6807033f40cda960c7a",
+ "html_bytes": 361932,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#hn_tag_container",
+     "html": "<a id=\"hn_tag_container\" class=\"expanded\" href=\"https://www.hellonation.com/mag/fl/milton/21545\" aria-label=\"Open HelloNation video magazine for Milton\" style=\"width: 50%; height: 100px;\">"
+    }
+   ],
+   "targets": [
+    "#hn_tag_container"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-hidden-focus",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 70
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:16:52.844Z"
+}

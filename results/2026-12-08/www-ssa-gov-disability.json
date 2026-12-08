@@ -1,0 +1,93 @@
+{
+ "url": "https://www.ssa.gov/disability",
+ "name": "Social Security: disability benefits",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:02.302Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.ssa.gov/disability",
+ "title": "Disability | SSA",
+ "lang": "en",
+ "html_sha256": "2c3d0cb30d0f2dd07fb7c96bbb460e0a279d505362e2dca392f33707c0563453",
+ "html_bytes": 119586,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".usa-logo__text",
+     "html": "<a class=\"usa-logo__text ssa-logo__text\" href=\"/\" accesskey=\"1\" title=\"Social Security Administration\" aria-label=\"Home\" data-once=\"same-tab-links\">"
+    }
+   ],
+   "targets": [
+    ".usa-logo__text"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".usa-sidenav",
+     "html": "<ul class=\"usa-sidenav ssa-sidenav\">"
+    }
+   ],
+   "targets": [
+    ".usa-sidenav"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 6
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 28,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:10:06.775Z"
+}

@@ -1,0 +1,28 @@
+{
+ "url": "https://www.fldoe.org",
+ "name": "Florida Department of Education",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:26.699Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://www.fldoe.org/",
+ "title": "Access Denied",
+ "lang": "",
+ "html_sha256": "09144e45554f42eeb38bee8233d80f23ab24e8a3f65a11e551629278aec9baeb",
+ "html_bytes": 289,
+ "status": "blocked",
+ "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+ "finished": "2026-12-08T07:11:29.663Z"
+}

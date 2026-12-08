@@ -1,0 +1,123 @@
+{
+ "url": "https://www.wellingtonfl.gov",
+ "name": "Village of Wellington",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:43.172Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://www.wellingtonfl.gov/",
+ "title": "",
+ "lang": "",
+ "html_sha256": "701e608860f9ab3cd878046253e85fa9a52afbc1d2219bf7961fe66649a433a6",
+ "html_bytes": 918,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#main-iframe .date",
+     "html": "<div class=\"date\">2026-12-08 07:18:45 UTC</div>"
+    }
+   ],
+   "targets": [
+    "#main-iframe .date"
+   ]
+  },
+  {
+   "id": "document-title",
+   "impact": "serious",
+   "help": "Documents must have <title> element to aid in navigation",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag242"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "html",
+     "html": "<html style=\"height:100%\">"
+    }
+   ],
+   "targets": [
+    "html"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#main-iframe",
+     "html": "<iframe id=\"main-iframe\" src=\"/_Incapsula_Resource...\" frameborder=\"0\" width=\"100%\" height=\"100%\" marginheight=\"0px\" marginwidth=\"0px\">"
+    }
+   ],
+   "targets": [
+    "#main-iframe"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "html",
+     "html": "<html style=\"height:100%\">"
+    }
+   ],
+   "targets": [
+    "html"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "bypass",
+   "help": "Page must have means to bypass repeated blocks",
+   "count": 1
+  }
+ ],
+ "passed_rules": 7,
+ "totals": {
+  "rules_failed": 4,
+  "elements_failed": 4,
+  "critical": 0,
+  "serious": 4
+ },
+ "finished": "2026-12-08T07:18:47.073Z"
+}

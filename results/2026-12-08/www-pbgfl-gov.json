@@ -1,0 +1,144 @@
+{
+ "url": "https://www.pbgfl.gov",
+ "name": "City of Palm Beach Gardens",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:29.753Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.pbgfl.gov/",
+ "title": "Palm Beach Gardens, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "3bc6987cca5528d35585ab7343d9a2622e3c5d8752721e790f1d9d2a8222e109",
+ "html_bytes": 209762,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": "#mainNavGovernment",
+     "html": "<a role=\"menuitem\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"mainNavMegaMenu27\" id=\"mainNavGovernment\" class=\"navMainItem mainNavItem mainNavItem1 \" href=\"/27/Government\" target=\"_self\" style=\"font-size: 20px;\"><span style=\""
+    },
+    {
+     "target": "#mainNavDepartments",
+     "html": "<a role=\"menuitem\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"mainNavMegaMenu229\" id=\"mainNavDepartments\" class=\"navMainItem mainNavItem mainNavItem2 \" href=\"/229/Departments\" target=\"_self\" style=\"font-size: 20px;\"><span sty"
+    },
+    {
+     "target": "#mainNavCommunity",
+     "html": "<a role=\"menuitem\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"mainNavMegaMenu31\" id=\"mainNavCommunity\" class=\"navMainItem mainNavItem mainNavItem3 \" href=\"/31/Community\" target=\"_self\" style=\"font-size: 20px;\"><span style=\"di"
+    },
+    {
+     "target": "#mainNavBusiness",
+     "html": "<a role=\"menuitem\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"mainNavMegaMenu35\" id=\"mainNavBusiness\" class=\"navMainItem mainNavItem mainNavItem4 \" href=\"/35/Business\" target=\"_self\" style=\"font-size: 20px;\"><span style=\"disp"
+    },
+    {
+     "target": "#mainNavHowDoI",
+     "html": "<a role=\"menuitem\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\"mainNavMegaMenu9\" id=\"mainNavHowDoI\" class=\"navMainItem mainNavItem mainNavItem5 \" href=\"/9/How-Do-I\" target=\"_self\" style=\"font-size: 20px;\"><span style=\"display:"
+    }
+   ],
+   "targets": [
+    "#mainNavGovernment",
+    "#mainNavDepartments",
+    "#mainNavCommunity",
+    "#mainNavBusiness",
+    "#mainNavHowDoI"
+   ]
+  },
+  {
+   "id": "aria-valid-attr-value",
+   "impact": "critical",
+   "help": "ARIA attributes must conform to valid values",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#searchField71492b55-51c5-4fa5-877c-dcd05878fc6b",
+     "html": "<input class=\"widgetSearchBox widg...\" cp5ph=\"true\" id=\"searchField71492b55-...\" name=\"searchField\" onchange=\"searchBtnApplyQuery(...\" placeholder=\"Search\" type=\"text\" value=\"\" autocomplete=\"off\" aria-describedby=\"ae-autocomplete-labe...\" a"
+    }
+   ],
+   "targets": [
+    "#searchField71492b55-51c5-4fa5-877c-dcd05878fc6b"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#isPasted",
+     "html": "<p style=\"text-align: center;\" id=\"isPasted\">Stay informed of the latest communication opportunities with PBG</p>"
+    }
+   ],
+   "targets": [
+    "#isPasted"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"100%\"] #u_0_0_9Y",
+     "html": "<a href=\"?ref=embed_page#\" target=\"_blank\" role=\"button\" id=\"u_0_0_9Y\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"100%\"] #u_0_0_9Y"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 75
+  }
+ ],
+ "passed_rules": 39,
+ "totals": {
+  "rules_failed": 4,
+  "elements_failed": 8,
+  "critical": 6,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:17:44.046Z"
+}

@@ -1,0 +1,89 @@
+{
+ "url": "https://cityofcocoabeach.com",
+ "name": "City of Cocoabeach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:14.305Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://cityofcocoabeach.com/",
+ "title": "Cocoa Beach, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "59090229a8d4453be47c7b5998d7d53211d24e97eab19f7fc90749724bdc031d",
+ "html_bytes": 167812,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "a[href$=\"communityevents\"]",
+     "html": "<a href=\"/communityevents\" target=\"_blank\" aria-label=\"Holiday Events in Cocoa Beach Opens in new window\" rel=\"noopener\">"
+    }
+   ],
+   "targets": [
+    "a[href$=\"communityevents\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".slide2 > a[href=\"/CivicAlerts.aspx?AID=249\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=249\" target=\"_self\">"
+    },
+    {
+     "target": ".slide3.widgetItem[data-index=\"3\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=243\" target=\"_self\"><img class=\"media cover\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=10037\" alt=\"Boater Adviso"
+    }
+   ],
+   "targets": [
+    ".slide2 > a[href=\"/CivicAlerts.aspx?AID=249\"][target=\"_self\"]",
+    ".slide3.widgetItem[data-index=\"3\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 46
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 3,
+  "critical": 0,
+  "serious": 3
+ },
+ "finished": "2026-12-08T07:14:20.245Z"
+}

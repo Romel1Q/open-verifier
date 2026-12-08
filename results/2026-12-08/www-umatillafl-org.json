@@ -1,0 +1,42 @@
+{
+ "url": "https://www.umatillafl.org",
+ "name": "City of Umatilla",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:22.616Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.umatillafl.org/",
+ "title": "Umatilla, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "1b8604f05480227550c63c6af9d256fb81a6c183ad108d76ea24d09d1067016c",
+ "html_bytes": 97954,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 11
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:18:29.166Z"
+}

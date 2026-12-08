@@ -1,0 +1,73 @@
+{
+ "url": "https://lakemaryfl.com",
+ "name": "City of Lakemary",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:15:50.849Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.lakemaryfl.com/",
+ "title": "Lake Mary, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "6ba54bffdb5e1ea4335e707cf3c8b1531e97273acf1d85b97b588ee66294d07e",
+ "html_bytes": 183993,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "time[datetime=\"2026-11-29\"]",
+     "html": "<time datetime=\"2026-11-29\">29</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-11-30\"]",
+     "html": "<time datetime=\"2026-11-30\">30</time>"
+    }
+   ],
+   "targets": [
+    "time[datetime=\"2026-11-29\"]",
+    "time[datetime=\"2026-11-30\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 62
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:16:00.399Z"
+}

@@ -1,0 +1,142 @@
+{
+ "url": "https://www.hillsboroughcounty.org",
+ "name": "Hillsborough County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:11:38.137Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://hcfl.gov/",
+ "title": "Home | Hillsborough County, FL",
+ "lang": "en",
+ "html_sha256": "cf02ac7d2274ac82716f8958b0f671c59d965a8bf2c987fd26c4e1efbdf0f4c4",
+ "html_bytes": 208593,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 18,
+   "examples": [
+    {
+     "target": ".v-img--booting.v-responsive.v-img:nth-child(3) > .v-responsive__content > .py-10.v-container.v-locale--is-ltr > .align-center.v-row.justify-center > .v-col.v-col-12 > .align-stretch.v-row.justify-center > .v-col-sm-6.v-col-md-4.v-col-12:nth-child(1) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+     "html": "<div class=\"v-list-item-subtitle\" style=\"\">Request records relating to County services</div>"
+    },
+    {
+     "target": ".v-img--booting.v-responsive.v-img:nth-child(3) > .v-responsive__content > .py-10.v-container.v-locale--is-ltr > .align-center.v-row.justify-center > .v-col.v-col-12 > .align-stretch.v-row.justify-center > .v-col-sm-6.v-col-md-4.v-col-12:nth-child(2) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+     "html": "<div class=\"v-list-item-subtitle\" style=\"\">Ways to contact County Commissioners, departments, and more.</div>"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(3) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+     "html": "<div class=\"v-list-item-subtitle\" style=\"\">24-7 Access for requesting services...</div>"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(4) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+     "html": "<div class=\"v-list-item-subtitle\" style=\"\">Latest updates and detailed information on Dengue related efforts</div>"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(5) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+     "html": "<div class=\"v-list-item-subtitle\" style=\"\">Search for plans, applications and permit files</div>"
+    }
+   ],
+   "targets": [
+    ".v-img--booting.v-responsive.v-img:nth-child(3) > .v-responsive__content > .py-10.v-container.v-locale--is-ltr > .align-center.v-row.justify-center > .v-col.v-col-12 > .align-stretch.v-row.justify-center > .v-col-sm-6.v-col-md-4.v-col-12:nth-child(1) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-img--booting.v-responsive.v-img:nth-child(3) > .v-responsive__content > .py-10.v-container.v-locale--is-ltr > .align-center.v-row.justify-center > .v-col.v-col-12 > .align-stretch.v-row.justify-center > .v-col-sm-6.v-col-md-4.v-col-12:nth-child(2) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(3) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(4) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(5) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(6) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(7) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(8) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(9) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(10) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(11) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(12) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(13) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(14) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    "a[href$=\"hillsgovhub\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    "a[data-uw-pdf-br=\"2\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(17) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(18) > .featured-link[avatar=\"\"][is=\"horizontal\"] > .my-auto.py-5.v-list-item--density-default > .v-list-item__content[data-no-activator=\"\"] > .v-list-item-subtitle"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 11,
+   "examples": [
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(3) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+     "html": "<a class=\"v-card v-card--link ...\" style=\"height:100%;\" href=\"https://hcflgov.serv...\" avatar=\"\" is=\"horizontal\" target=\"_blank\" data-uw-rm-brl=\"PR\" data-uw-original-hre...=\"https://hcflgov.serv...\" aria-label=\"At Your Service 24-7...\" data"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(10) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+     "html": "<a class=\"v-card v-card--link ...\" style=\"height:100%;\" href=\"https://hillsborough...\" avatar=\"\" is=\"horizontal\" target=\"_blank\" data-uw-rm-brl=\"PR\" data-uw-original-hre...=\"https://hillsborough...\" aria-label=\"Zoning Public Hearin...\" data"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(11) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+     "html": "<a class=\"v-card v-card--link ...\" style=\"height:100%;\" href=\"https://experience.a...\" avatar=\"\" is=\"horizontal\" target=\"_blank\" data-uw-rm-brl=\"PR\" data-uw-original-hre...=\"https://experience.a...\" aria-label=\"CIP Viewer Data for ...\" data"
+    },
+    {
+     "target": "a[data-uw-pdf-br=\"2\"]",
+     "html": "<a class=\"v-card v-card--link ...\" style=\"height:100%;\" href=\"https://assets.conte...\" avatar=\"\" is=\"horizontal\" target=\"_blank\" aria-label=\"Surtax Performance A...\" data-uw-rm-ext-link=\"\" uw-rm-external-link-...=\"https://assets.conte...\" d"
+    },
+    {
+     "target": ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(17) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+     "html": "<a class=\"v-card v-card--link ...\" style=\"height:100%;\" href=\"http://hcflgov.net/a...\" avatar=\"\" is=\"horizontal\" target=\"_blank\" data-uw-rm-brl=\"PR\" data-uw-original-hre...=\"http://hcflgov.net/a...\" aria-label=\"Post-Hurricane Asses...\" data"
+    }
+   ],
+   "targets": [
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(3) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(10) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(11) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+    "a[data-uw-pdf-br=\"2\"]",
+    ".v-col-sm-6.v-col-md-4.v-col-12:nth-child(17) > .featured-link[data-uw-rm-ext-link=\"\"][target=\"_blank\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-blt9c37c1786e48fcb2\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-blt3a9aaf9e5802782a\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-blt19664d5beb4b519d\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-blte20cc97f32cf6e3b\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-bltb11b3fb6f313d9f9\"]",
+    ".v-btn--slim.v-btn--size-default[aria-describedby=\"describe-blt330d41334635ce09\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 36
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 29,
+  "critical": 0,
+  "serious": 29
+ },
+ "finished": "2026-12-08T07:11:57.960Z"
+}

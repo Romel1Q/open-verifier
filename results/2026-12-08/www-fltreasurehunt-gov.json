@@ -1,0 +1,63 @@
+{
+ "url": "https://www.fltreasurehunt.gov",
+ "name": "Florida Unclaimed Property",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:24.762Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.fltreasurehunt.gov/",
+ "title": "Request Rejected",
+ "lang": "",
+ "html_sha256": "e8ae555390bc5024a5dc1f8e5ab326723f7ab0fa70413b87dbd9d51c195db8f6",
+ "html_bytes": 255,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "html",
+     "html": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: &lt;16412573143555365431&gt;<br><br><a href=\"javascript:history.back();\">[Go Back]</a"
+    }
+   ],
+   "targets": [
+    "html"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "bypass",
+   "help": "Page must have means to bypass repeated blocks",
+   "count": 1
+  }
+ ],
+ "passed_rules": 5,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:11:28.201Z"
+}

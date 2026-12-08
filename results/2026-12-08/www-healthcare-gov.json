@@ -1,0 +1,42 @@
+{
+ "url": "https://www.healthcare.gov",
+ "name": "HealthCare.gov",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:23.567Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.healthcare.gov/",
+ "title": "Welcome to the Health Insurance Marketplace® | HealthCare.gov",
+ "lang": "en",
+ "html_sha256": "93370032476d7894082bc13135528892314e7c005431ffc1be84bbe418b596a5",
+ "html_bytes": 433608,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 14
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:10:32.058Z"
+}

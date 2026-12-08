@@ -1,0 +1,78 @@
+{
+ "url": "https://www.floridahealth.gov",
+ "name": "Florida Department of Health",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:17.982Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.floridahealth.gov/",
+ "title": "Florida Department of Health",
+ "lang": "en-US",
+ "html_sha256": "2c2de3e69fe274283961ada7e82e4c2b6c98648fef05eac714716a01488500bd",
+ "html_bytes": 498823,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#search-form__open",
+     "html": "<a href=\"#\" id=\"search-form__open\" class=\"flex justify-center items-center rounded-full transition-all duration-300 cursor-pointer size-14 shrink-0 bg-doh-yellow text-doh-black hover:bg-doh-orange\">\n          <i class=\"text-2xl text-icon ic"
+    }
+   ],
+   "targets": [
+    "#search-form__open"
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#county-select-tprt-banner-county-004c0361-e91d-4e23-bad1-3994a10197d4",
+     "html": "<select id=\"county-select-tprt-b...\" class=\"h-16 w-full cursor-p...\" onchange=\"const url = this.opt...\">"
+    }
+   ],
+   "targets": [
+    "#county-select-tprt-banner-county-004c0361-e91d-4e23-bad1-3994a10197d4"
+   ]
+  }
+ ],
+ "needs_review": [],
+ "passed_rules": 26,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 2,
+  "critical": 1,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:11:22.745Z"
+}

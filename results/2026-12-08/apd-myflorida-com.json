@@ -1,0 +1,110 @@
+{
+ "url": "https://apd.myflorida.com",
+ "name": "Agency for Persons with Disabilities",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:04.957Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://apd.myflorida.com/",
+ "title": "APD - Agency for Persons with Disabilities - State of Florida",
+ "lang": "en",
+ "html_sha256": "e35047131f6ce1c8db2ae05cd3831233c43a1ede97f15b6935133b0c26defa2e",
+ "html_bytes": 32444,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".clone[aria-hidden=\"true\"]:nth-child(1)",
+     "html": "<li class=\"clone\" aria-hidden=\"true\" style=\"width: 1280px; margin-right: 0px; float: left; display: block;\">"
+    },
+    {
+     "target": ".clone[aria-hidden=\"true\"]:nth-child(7)",
+     "html": "<li style=\"width: 1280px; margin-right: 0px; float: left; display: block;\" class=\"clone\" aria-hidden=\"true\">"
+    }
+   ],
+   "targets": [
+    ".clone[aria-hidden=\"true\"]:nth-child(1)",
+    ".clone[aria-hidden=\"true\"]:nth-child(7)"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 13,
+   "examples": [
+    {
+     "target": ".flex-active",
+     "html": "<a href=\"#\" class=\"flex-active\">1</a>"
+    },
+    {
+     "target": "ol > li:nth-child(2) > a[href=\"#\"]",
+     "html": "<a href=\"#\">2</a>"
+    },
+    {
+     "target": "ol > li:nth-child(3) > a[href=\"#\"]",
+     "html": "<a href=\"#\">3</a>"
+    },
+    {
+     "target": "ol > li:nth-child(4) > a[href=\"#\"]",
+     "html": "<a href=\"#\">4</a>"
+    },
+    {
+     "target": "ol > li:nth-child(5) > a[href=\"#\"]",
+     "html": "<a href=\"#\">5</a>"
+    }
+   ],
+   "targets": [
+    ".flex-active",
+    "ol > li:nth-child(2) > a[href=\"#\"]",
+    "ol > li:nth-child(3) > a[href=\"#\"]",
+    "ol > li:nth-child(4) > a[href=\"#\"]",
+    "ol > li:nth-child(5) > a[href=\"#\"]",
+    ".flex-pause",
+    ".links-list:nth-child(2) > li:nth-child(1) > a[href$=\"get-started.htm\"]",
+    ".links-list:nth-child(2) > li:nth-child(2) > a[href$=\"iconnect.htm\"]",
+    "li:nth-child(3) > a[href$=\"ibudget/\"]",
+    "li:nth-child(4) > a[href=\"/medicaid/cdc/index.htm\"]",
+    "li:nth-child(1) > a[href$=\"hopeflorida/\"]",
+    "li:nth-child(2) > a[href$=\"facilities/\"]",
+    ".links-list:nth-child(3) > li:nth-child(3) > a[href$=\"region/\"]"
+   ]
+  }
+ ],
+ "needs_review": [],
+ "passed_rules": 15,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 15,
+  "critical": 0,
+  "serious": 15
+ },
+ "finished": "2026-12-08T07:11:15.971Z"
+}

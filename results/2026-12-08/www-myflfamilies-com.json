@@ -1,0 +1,42 @@
+{
+ "url": "https://www.myflfamilies.com",
+ "name": "Florida DCF",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:10:49.760Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.myflfamilies.com/",
+ "title": "Florida Department of Children and Families",
+ "lang": "en",
+ "html_sha256": "cf03b12aaa0ace1412ab4bf4616a9b74b3be34af845c58d50fdde5014269895f",
+ "html_bytes": 136786,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 6
+  }
+ ],
+ "passed_rules": 27,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:10:55.492Z"
+}

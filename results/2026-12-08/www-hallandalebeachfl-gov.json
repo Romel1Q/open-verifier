@@ -1,0 +1,88 @@
+{
+ "url": "https://www.hallandalebeachfl.gov",
+ "name": "City of Hallandale Beach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:15:15.923Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.hallandalebeachfl.gov/",
+ "title": "Hallandale Beach, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "9cb2aece388be3df054f74eaa3ade81e43a30f1fd04ede5f55c71ae04142e45a",
+ "html_bytes": 242972,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "#tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_0",
+     "html": "<a href=\"#tab95ab83dc-c20a-4bc6-b47d-0e8795f8e602_0\" class=\"tabButton\" id=\"tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_0\" aria-controls=\"tab95ab83dc-c20a-4bc6-b47d-0e8795f8e602_0\" aria-selected=\"true\" tabindex=\"0\" style=\"height: 80px;\">"
+    },
+    {
+     "target": "#tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_1",
+     "html": "<a href=\"#tab95ab83dc-c20a-4bc6-b47d-0e8795f8e602_1\" class=\"tabButton\" id=\"tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_1\" aria-controls=\"tab95ab83dc-c20a-4bc6-b47d-0e8795f8e602_1\" aria-selected=\"false\" tabindex=\"-1\" style=\"height: 80px;\">"
+    }
+   ],
+   "targets": [
+    "#tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_0",
+    "#tabBtn95ab83dc-c20a-4bc6-b47d-0e8795f8e602_1"
+   ]
+  },
+  {
+   "id": "aria-required-children",
+   "impact": "critical",
+   "help": "Certain ARIA roles must contain particular children",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "ol[role=\"tablist\"]",
+     "html": "<ol class=\"tabbedWidget cpTabs  \" role=\"tablist\" aria-hidden=\"false\" style=\"\">"
+    }
+   ],
+   "targets": [
+    "ol[role=\"tablist\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 117
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 3,
+  "critical": 3,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:15:22.795Z"
+}

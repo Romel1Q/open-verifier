@@ -1,0 +1,22 @@
+{
+ "url": "https://studentaid.gov",
+ "name": "Federal Student Aid",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:41.008Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "status": "error",
+ "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://studentaid.gov/",
+ "finished": "2026-12-08T07:10:41.479Z"
+}

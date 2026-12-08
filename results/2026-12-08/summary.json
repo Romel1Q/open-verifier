@@ -1,0 +1,1544 @@
+{
+ "run": "2026-12-08",
+ "axe_core": "4.14.1",
+ "browser": "Chrome 158.0.8127.107",
+ "targets": 112,
+ "scanned": 105,
+ "blocked": 6,
+ "errors": 1,
+ "sites": [
+  {
+   "url": "https://www.irs.gov",
+   "name": "IRS",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-irs-gov.json"
+  },
+  {
+   "url": "https://www.irs.gov/refunds",
+   "name": "IRS: Where's my refund",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-irs-gov-refunds.json"
+  },
+  {
+   "url": "https://www.ssa.gov",
+   "name": "Social Security",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 11,
+    "critical": 0,
+    "serious": 11
+   },
+   "file": "www-ssa-gov.json"
+  },
+  {
+   "url": "https://www.ssa.gov/disability",
+   "name": "Social Security: disability benefits",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-ssa-gov-disability.json"
+  },
+  {
+   "url": "https://www.medicaid.gov",
+   "name": "Medicaid.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 8,
+    "critical": 0,
+    "serious": 8
+   },
+   "file": "www-medicaid-gov.json"
+  },
+  {
+   "url": "https://www.va.gov",
+   "name": "Veterans Affairs",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-va-gov.json"
+  },
+  {
+   "url": "https://www.medicare.gov",
+   "name": "Medicare",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 4,
+    "critical": 1,
+    "serious": 3
+   },
+   "file": "www-medicare-gov.json"
+  },
+  {
+   "url": "https://www.healthcare.gov",
+   "name": "HealthCare.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-healthcare-gov.json"
+  },
+  {
+   "url": "https://www.usa.gov",
+   "name": "USA.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-usa-gov.json"
+  },
+  {
+   "url": "https://www.ada.gov",
+   "name": "ADA.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-ada-gov.json"
+  },
+  {
+   "url": "https://studentaid.gov",
+   "name": "Federal Student Aid",
+   "group": "Federal services people with disabilities use",
+   "status": "error",
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://studentaid.gov/",
+   "totals": null,
+   "file": "studentaid-gov.json"
+  },
+  {
+   "url": "https://choosework.ssa.gov",
+   "name": "Ticket to Work",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 17,
+    "critical": 0,
+    "serious": 17
+   },
+   "file": "choosework-ssa-gov.json"
+  },
+  {
+   "url": "https://www.login.gov",
+   "name": "Login.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-login-gov.json"
+  },
+  {
+   "url": "https://www.myflorida.com",
+   "name": "MyFlorida.com (state portal)",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-myflorida-com.json"
+  },
+  {
+   "url": "https://myaccess.myflfamilies.com",
+   "name": "Florida ACCESS benefits portal",
+   "group": "Florida state services",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "myaccess-myflfamilies-com.json"
+  },
+  {
+   "url": "https://www.myflfamilies.com",
+   "name": "Florida DCF",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-myflfamilies-com.json"
+  },
+  {
+   "url": "https://dbs.fldoe.org",
+   "name": "Florida Division of Blind Services",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 26,
+    "critical": 0,
+    "serious": 26
+   },
+   "file": "dbs-fldoe-org.json"
+  },
+  {
+   "url": "https://www.rehabworks.org",
+   "name": "Florida Vocational Rehabilitation",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 25,
+    "critical": 0,
+    "serious": 25
+   },
+   "file": "www-rehabworks-org.json"
+  },
+  {
+   "url": "https://www.floridajobs.org",
+   "name": "FloridaCommerce (unemployment)",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-floridajobs-org.json"
+  },
+  {
+   "url": "https://apd.myflorida.com",
+   "name": "Agency for Persons with Disabilities",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 15,
+    "critical": 0,
+    "serious": 15
+   },
+   "file": "apd-myflorida-com.json"
+  },
+  {
+   "url": "https://www.flhsmv.gov",
+   "name": "Florida DMV (FLHSMV)",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 6,
+    "critical": 0,
+    "serious": 6
+   },
+   "file": "www-flhsmv-gov.json"
+  },
+  {
+   "url": "https://www.floridahealth.gov",
+   "name": "Florida Department of Health",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 1,
+    "serious": 1
+   },
+   "file": "www-floridahealth-gov.json"
+  },
+  {
+   "url": "https://ahca.myflorida.com",
+   "name": "Florida Medicaid (AHCA)",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "ahca-myflorida-com.json"
+  },
+  {
+   "url": "https://www.fltreasurehunt.gov",
+   "name": "Florida Unclaimed Property",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-fltreasurehunt-gov.json"
+  },
+  {
+   "url": "https://www.fldoe.org",
+   "name": "Florida Department of Education",
+   "group": "Florida state services",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "www-fldoe-org.json"
+  },
+  {
+   "url": "https://www.jacksonville.gov",
+   "name": "City of Jacksonville",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 7,
+    "critical": 0,
+    "serious": 7
+   },
+   "file": "www-jacksonville-gov.json"
+  },
+  {
+   "url": "https://www.miamidade.gov",
+   "name": "Miami-Dade County",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "www-miamidade-gov.json"
+  },
+  {
+   "url": "https://www.broward.org",
+   "name": "Broward County",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "www-broward-org.json"
+  },
+  {
+   "url": "https://www.ocfl.net",
+   "name": "Orange County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-ocfl-net.json"
+  },
+  {
+   "url": "https://www.hillsboroughcounty.org",
+   "name": "Hillsborough County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 29,
+    "critical": 0,
+    "serious": 29
+   },
+   "file": "www-hillsboroughcounty-org.json"
+  },
+  {
+   "url": "https://www.pinellas.gov",
+   "name": "Pinellas County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-pinellas-gov.json"
+  },
+  {
+   "url": "https://www.sjcfl.us",
+   "name": "St. Johns County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-sjcfl-us.json"
+  },
+  {
+   "url": "https://www.claycountygov.com",
+   "name": "Clay County",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "www-claycountygov-com.json"
+  },
+  {
+   "url": "https://www.nassaucountyfl.com",
+   "name": "Nassau County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 1,
+    "serious": 1
+   },
+   "file": "www-nassaucountyfl-com.json"
+  },
+  {
+   "url": "https://www.leegov.com",
+   "name": "Lee County",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "totals": null,
+   "file": "www-leegov-com.json"
+  },
+  {
+   "url": "https://www.orlando.gov",
+   "name": "City of Orlando",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-orlando-gov.json"
+  },
+  {
+   "url": "https://www.tampa.gov",
+   "name": "City of Tampa",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-tampa-gov.json"
+  },
+  {
+   "url": "https://www.miami.gov",
+   "name": "City of Miami",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-miami-gov.json"
+  },
+  {
+   "url": "https://www.stpete.org",
+   "name": "City of St. Petersburg",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-stpete-org.json"
+  },
+  {
+   "url": "https://www.talgov.com",
+   "name": "City of Tallahassee",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 3,
+    "critical": 1,
+    "serious": 2
+   },
+   "file": "www-talgov-com.json"
+  },
+  {
+   "url": "https://www.fortlauderdale.gov",
+   "name": "City of Fort Lauderdale",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-fortlauderdale-gov.json"
+  },
+  {
+   "url": "https://palatka-fl.gov",
+   "name": "City of Palatka",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 5,
+    "elements_failed": 6,
+    "critical": 3,
+    "serious": 3
+   },
+   "file": "palatka-fl-gov.json"
+  },
+  {
+   "url": "https://www.baycountyfl.gov",
+   "name": "Bay County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-baycountyfl-gov.json"
+  },
+  {
+   "url": "https://www.hialeahfl.gov",
+   "name": "City of Hialeah",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 1,
+    "serious": 0
+   },
+   "file": "www-hialeahfl-gov.json"
+  },
+  {
+   "url": "https://www.hollywoodfl.org",
+   "name": "City of Hollywood",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-hollywoodfl-org.json"
+  },
+  {
+   "url": "https://www.cityofpensacola.com",
+   "name": "City of Pensacola",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 12,
+    "critical": 6,
+    "serious": 6
+   },
+   "file": "www-cityofpensacola-com.json"
+  },
+  {
+   "url": "https://www.cityofhomestead.com",
+   "name": "City of Homestead",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 5,
+    "critical": 0,
+    "serious": 5
+   },
+   "file": "www-cityofhomestead-com.json"
+  },
+  {
+   "url": "https://www.cityofalachua.com",
+   "name": "City of Alachua",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 8,
+    "critical": 0,
+    "serious": 8
+   },
+   "file": "www-cityofalachua-com.json"
+  },
+  {
+   "url": "https://www.cityofaventura.com",
+   "name": "City of Aventura",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-cityofaventura-com.json"
+  },
+  {
+   "url": "https://bartow.org",
+   "name": "City of Bartow",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "bartow-org.json"
+  },
+  {
+   "url": "https://townofbelleair.com",
+   "name": "City of Belleair",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 4,
+    "critical": 0,
+    "serious": 4
+   },
+   "file": "townofbelleair-com.json"
+  },
+  {
+   "url": "https://www.boynton-beach.org",
+   "name": "City of Boynton Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 5,
+    "critical": 0,
+    "serious": 5
+   },
+   "file": "www-boynton-beach-org.json"
+  },
+  {
+   "url": "https://cityofcallaway.com",
+   "name": "City of Callaway",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "cityofcallaway-com.json"
+  },
+  {
+   "url": "https://www.casselberry.org",
+   "name": "City of Casselberry",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 9,
+    "critical": 0,
+    "serious": 9
+   },
+   "file": "www-casselberry-org.json"
+  },
+  {
+   "url": "https://cityofchipley.com",
+   "name": "City of Chipley",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "cityofchipley-com.json"
+  },
+  {
+   "url": "https://clewiston-fl.gov",
+   "name": "City of Clewiston",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 34,
+    "critical": 0,
+    "serious": 34
+   },
+   "file": "clewiston-fl-gov.json"
+  },
+  {
+   "url": "https://cocoafl.gov",
+   "name": "City of Cocoa",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 5,
+    "elements_failed": 26,
+    "critical": 14,
+    "serious": 12
+   },
+   "file": "cocoafl-gov.json"
+  },
+  {
+   "url": "https://cityofcocoabeach.com",
+   "name": "City of Cocoabeach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 3,
+    "critical": 0,
+    "serious": 3
+   },
+   "file": "cityofcocoabeach-com.json"
+  },
+  {
+   "url": "https://cityofcrestview.org",
+   "name": "City of Crestview",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 7,
+    "elements_failed": 59,
+    "critical": 4,
+    "serious": 55
+   },
+   "file": "cityofcrestview-org.json"
+  },
+  {
+   "url": "https://debary.org",
+   "name": "City of Debary",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 4,
+    "critical": 0,
+    "serious": 4
+   },
+   "file": "debary-org.json"
+  },
+  {
+   "url": "https://www.deerfield-beach.com",
+   "name": "City of Deerfieldbeach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 31,
+    "critical": 1,
+    "serious": 30
+   },
+   "file": "www-deerfield-beach-com.json"
+  },
+  {
+   "url": "https://delandfl.gov",
+   "name": "City of Deland",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 1,
+    "serious": 0
+   },
+   "file": "delandfl-gov.json"
+  },
+  {
+   "url": "https://www.cityofedgewater.org",
+   "name": "City of Edgewater",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 4,
+    "critical": 2,
+    "serious": 2
+   },
+   "file": "www-cityofedgewater-org.json"
+  },
+  {
+   "url": "https://deltonafl.gov",
+   "name": "City of Deltona",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 11,
+    "critical": 0,
+    "serious": 11
+   },
+   "file": "deltonafl-gov.json"
+  },
+  {
+   "url": "https://cityofflaglerbeach.com",
+   "name": "City of Flaglerbeach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 3,
+    "critical": 0,
+    "serious": 3
+   },
+   "file": "cityofflaglerbeach-com.json"
+  },
+  {
+   "url": "https://www.fbfl.us",
+   "name": "City of Fernandinabeach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-fbfl-us.json"
+  },
+  {
+   "url": "https://www.floridacityfl.gov",
+   "name": "City of Florida City",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-floridacityfl-gov.json"
+  },
+  {
+   "url": "http://www.fwb.org",
+   "name": "City of Fort Walton Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-fwb-org.json"
+  },
+  {
+   "url": "https://hainescityfl.gov",
+   "name": "City of Hainescity",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 5,
+    "critical": 4,
+    "serious": 1
+   },
+   "file": "hainescityfl-gov.json"
+  },
+  {
+   "url": "https://www.hallandalebeachfl.gov",
+   "name": "City of Hallandale Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 3,
+    "critical": 3,
+    "serious": 0
+   },
+   "file": "www-hallandalebeachfl-gov.json"
+  },
+  {
+   "url": "https://www.indianharbourbeach.gov",
+   "name": "City of Indian Harbour Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 25,
+    "critical": 0,
+    "serious": 25
+   },
+   "file": "www-indianharbourbeach-gov.json"
+  },
+  {
+   "url": "https://www.homesteadfl.gov",
+   "name": "City of Homestead",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 5,
+    "critical": 0,
+    "serious": 5
+   },
+   "file": "www-homesteadfl-gov.json"
+  },
+  {
+   "url": "https://jupiter.fl.us",
+   "name": "City of Jupiter",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "jupiter-fl-us.json"
+  },
+  {
+   "url": "https://indianharbourbeach.org",
+   "name": "City of Indianharbourbeach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 23,
+    "critical": 0,
+    "serious": 23
+   },
+   "file": "indianharbourbeach-org.json"
+  },
+  {
+   "url": "https://townoflakehamilton.com",
+   "name": "City of Lakehamilton",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "townoflakehamilton-com.json"
+  },
+  {
+   "url": "https://lakemaryfl.com",
+   "name": "City of Lakemary",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "lakemaryfl-com.json"
+  },
+  {
+   "url": "https://www.lakewalesfl.gov",
+   "name": "City of Lakewales",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 6,
+    "critical": 3,
+    "serious": 3
+   },
+   "file": "www-lakewalesfl-gov.json"
+  },
+  {
+   "url": "https://lantana.org",
+   "name": "City of Lantana",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 5,
+    "critical": 0,
+    "serious": 5
+   },
+   "file": "lantana-org.json"
+  },
+  {
+   "url": "https://www.longboatkey.org",
+   "name": "City of Longboatkey",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 5,
+    "elements_failed": 5,
+    "critical": 1,
+    "serious": 4
+   },
+   "file": "www-longboatkey-org.json"
+  },
+  {
+   "url": "https://longwoodfl.org",
+   "name": "City of Longwood",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "longwoodfl-org.json"
+  },
+  {
+   "url": "https://www.cityofmacclenny.com",
+   "name": "City of Macclenny",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-cityofmacclenny-com.json"
+  },
+  {
+   "url": "https://maitlandfl.gov",
+   "name": "City of Maitland",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 3,
+    "critical": 0,
+    "serious": 3
+   },
+   "file": "maitlandfl-gov.json"
+  },
+  {
+   "url": "https://www.margatefl.com",
+   "name": "City of Margate",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 9,
+    "critical": 0,
+    "serious": 9
+   },
+   "file": "www-margatefl-com.json"
+  },
+  {
+   "url": "https://cityofmarianna.com",
+   "name": "City of Marianna",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 20,
+    "critical": 0,
+    "serious": 20
+   },
+   "file": "cityofmarianna-com.json"
+  },
+  {
+   "url": "https://cityofmascotte.com",
+   "name": "City of Mascotte",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "cityofmascotte-com.json"
+  },
+  {
+   "url": "https://www.miamigardens-fl.gov",
+   "name": "City of Miami Gardens",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 7,
+    "elements_failed": 18,
+    "critical": 3,
+    "serious": 15
+   },
+   "file": "www-miamigardens-fl-gov.json"
+  },
+  {
+   "url": "https://www.miltonfl.org",
+   "name": "City of Milton",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-miltonfl-org.json"
+  },
+  {
+   "url": "https://www.mountdora.gov",
+   "name": "City of Mountdora",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 7,
+    "critical": 0,
+    "serious": 7
+   },
+   "file": "www-mountdora-gov.json"
+  },
+  {
+   "url": "https://cityofniceville.org",
+   "name": "City of Niceville",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 6,
+    "critical": 3,
+    "serious": 3
+   },
+   "file": "cityofniceville-org.json"
+  },
+  {
+   "url": "https://www.cityofnsb.com",
+   "name": "City of New Smyrna Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 5,
+    "critical": 0,
+    "serious": 5
+   },
+   "file": "www-cityofnsb-com.json"
+  },
+  {
+   "url": "https://www.northmiamifl.gov",
+   "name": "City of North Miami",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 5,
+    "elements_failed": 11,
+    "critical": 7,
+    "serious": 4
+   },
+   "file": "www-northmiamifl-gov.json"
+  },
+  {
+   "url": "https://oaklandfl.gov",
+   "name": "City of Oakland",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "oaklandfl-gov.json"
+  },
+  {
+   "url": "https://ocoee.org",
+   "name": "City of Ocoee",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "ocoee-org.json"
+  },
+  {
+   "url": "https://www.opalockafl.gov",
+   "name": "City of Opa-locka",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 3,
+    "elements_failed": 11,
+    "critical": 0,
+    "serious": 11
+   },
+   "file": "www-opalockafl-gov.json"
+  },
+  {
+   "url": "https://www.panamacity.gov",
+   "name": "City of Panama City",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-panamacity-gov.json"
+  },
+  {
+   "url": "https://www.pbgfl.gov",
+   "name": "City of Palm Beach Gardens",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 8,
+    "critical": 6,
+    "serious": 2
+   },
+   "file": "www-pbgfl-gov.json"
+  },
+  {
+   "url": "https://cityofrockledge.org",
+   "name": "City of Rockledge",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "cityofrockledge-org.json"
+  },
+  {
+   "url": "https://www.royalpalmbeachfl.gov",
+   "name": "City of Royal Palm Beach",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-royalpalmbeachfl-gov.json"
+  },
+  {
+   "url": "https://www.cityofsebastian.org",
+   "name": "City of Sebastian",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "www-cityofsebastian-org.json"
+  },
+  {
+   "url": "https://www.southdaytona.org",
+   "name": "City of Southdaytona",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 44,
+    "critical": 1,
+    "serious": 43
+   },
+   "file": "www-southdaytona-org.json"
+  },
+  {
+   "url": "https://www.stcloudfl.gov",
+   "name": "City of St. Cloud",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-stcloudfl-gov.json"
+  },
+  {
+   "url": "https://stuartfl.gov",
+   "name": "City of Stuart",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 1,
+    "serious": 0
+   },
+   "file": "stuartfl-gov.json"
+  },
+  {
+   "url": "https://tavaresfl.gov",
+   "name": "City of Tavares",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 8,
+    "critical": 0,
+    "serious": 8
+   },
+   "file": "tavaresfl-gov.json"
+  },
+  {
+   "url": "https://www.templeterrace.gov",
+   "name": "City of Temple Terrace",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 1,
+    "elements_failed": 1,
+    "critical": 0,
+    "serious": 1
+   },
+   "file": "www-templeterrace-gov.json"
+  },
+  {
+   "url": "https://www.titusville.com",
+   "name": "City of Titusville",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 14,
+    "critical": 0,
+    "serious": 14
+   },
+   "file": "www-titusville-com.json"
+  },
+  {
+   "url": "https://www.umatillafl.org",
+   "name": "City of Umatilla",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-umatillafl-org.json"
+  },
+  {
+   "url": "https://www.webstertx.gov",
+   "name": "City of Webster",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-webstertx-gov.json"
+  },
+  {
+   "url": "https://levycounty.org",
+   "name": "Levy County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 2,
+    "critical": 0,
+    "serious": 2
+   },
+   "file": "levycounty-org.json"
+  },
+  {
+   "url": "https://winterspringsfl.org",
+   "name": "City of Wintersprings",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 5,
+    "elements_failed": 14,
+    "critical": 8,
+    "serious": 6
+   },
+   "file": "winterspringsfl-org.json"
+  },
+  {
+   "url": "https://www.wellingtonfl.gov",
+   "name": "Village of Wellington",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 4,
+    "elements_failed": 4,
+    "critical": 0,
+    "serious": 4
+   },
+   "file": "www-wellingtonfl-gov.json"
+  },
+  {
+   "url": "https://www.santarosa.fl.gov",
+   "name": "Santa Rosa County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 0,
+    "elements_failed": 0,
+    "critical": 0,
+    "serious": 0
+   },
+   "file": "www-santarosa-fl-gov.json"
+  },
+  {
+   "url": "https://www.mywaltonfl.gov",
+   "name": "Walton County",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "totals": {
+    "rules_failed": 2,
+    "elements_failed": 10,
+    "critical": 5,
+    "serious": 5
+   },
+   "file": "www-mywaltonfl-gov.json"
+  }
+ ]
+}

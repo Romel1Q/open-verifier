@@ -1,0 +1,68 @@
+{
+ "url": "https://www.va.gov",
+ "name": "Veterans Affairs",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:16.085Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.va.gov/",
+ "title": "VA.gov Home | Veterans Affairs",
+ "lang": "en",
+ "html_sha256": "e8fc629c32062d6ae1407e53bc4d9044da963b234917cf20bb57b30ad744678c",
+ "html_bytes": 139263,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".va-footer-links:nth-child(6) > li:nth-child(2) > a[aria-label=\"TTY: 7 1 1.\"][href$=\"tel:+1711\"]",
+     "html": "<a aria-label=\"TTY: 7 1 1.\" href=\"tel:+1711\">TTY: 711</a>"
+    }
+   ],
+   "targets": [
+    ".va-footer-links:nth-child(6) > li:nth-child(2) > a[aria-label=\"TTY: 7 1 1.\"][href$=\"tel:+1711\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 10
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "count": 1
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:10:21.530Z"
+}

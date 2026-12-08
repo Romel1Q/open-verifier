@@ -1,0 +1,78 @@
+{
+ "url": "https://townofbelleair.com",
+ "name": "City of Belleair",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:40.785Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://townofbelleair.com/",
+ "title": "Belleair, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "ccaa4aab4d471f2132044fbec8cedd3f24e378b564a11b7e7ae36e588dde631d",
+ "html_bytes": 138236,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#header70b6b9a7-0fe3-4f96-89ee-602676490f6e > div > h3",
+     "html": "<h3>Contact Us</h3>"
+    },
+    {
+     "target": "#GraphicLinkHeaderText3d842d29-dcd1-40a9-aa08-d97ca93011d1",
+     "html": "<h3 id=\"GraphicLinkHeaderText3d842d29-dcd1-40a9-aa08-d97ca93011d1\" class=\"\">Connect With Us</h3>"
+    },
+    {
+     "target": "a[href=\"/QuickLinks.aspx?CID=29,14,25\"]",
+     "html": "<a style=\"\" href=\"/QuickLinks.aspx?CID=29,14,25\">Helpful Links</a>"
+    },
+    {
+     "target": "a[href=\"/QuickLinks.aspx?CID=36\"]",
+     "html": "<a style=\"\" href=\"/QuickLinks.aspx?CID=36\">Using This Site</a>"
+    }
+   ],
+   "targets": [
+    "#header70b6b9a7-0fe3-4f96-89ee-602676490f6e > div > h3",
+    "#GraphicLinkHeaderText3d842d29-dcd1-40a9-aa08-d97ca93011d1",
+    "a[href=\"/QuickLinks.aspx?CID=29,14,25\"]",
+    "a[href=\"/QuickLinks.aspx?CID=36\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 23
+  }
+ ],
+ "passed_rules": 33,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 4,
+  "critical": 0,
+  "serious": 4
+ },
+ "finished": "2026-12-08T07:13:46.877Z"
+}

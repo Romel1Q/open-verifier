@@ -1,0 +1,42 @@
+{
+ "url": "https://www.royalpalmbeachfl.gov",
+ "name": "City of Royal Palm Beach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:46.076Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.royalpalmbeachfl.gov/",
+ "title": "Royal Palm Beach Village, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "d8ea666857170306d6574f9abfb4a90226f75ee0df0ca3372baa2668f478b18b",
+ "html_bytes": 111240,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 18
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:17:51.755Z"
+}

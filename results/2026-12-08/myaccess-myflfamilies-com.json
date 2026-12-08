@@ -1,0 +1,28 @@
+{
+ "url": "https://myaccess.myflfamilies.com",
+ "name": "Florida ACCESS benefits portal",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:10:50.484Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://myaccess.myflfamilies.com/",
+ "title": "ERROR: The request could not be satisfied",
+ "lang": "",
+ "html_sha256": "294b2f3c40a95993adee6bf98d9e179971113c5fa6af49c1b8c6dd99ebd73d69",
+ "html_bytes": 923,
+ "status": "blocked",
+ "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+ "finished": "2026-12-08T07:10:53.813Z"
+}

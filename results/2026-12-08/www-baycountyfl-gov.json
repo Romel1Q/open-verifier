@@ -1,0 +1,52 @@
+{
+ "url": "https://www.baycountyfl.gov",
+ "name": "Bay County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:00.521Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.baycountyfl.gov/",
+ "title": "Bay County, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "729e1136feecfbe0bfa3f27e6f5035a7ac0dc7caf71965e1057d74fc4a1ed246",
+ "html_bytes": 267645,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 55
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  },
+  {
+   "id": "video-caption",
+   "help": "<video> elements must have captions",
+   "count": 1
+  }
+ ],
+ "passed_rules": 36,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:13:08.413Z"
+}

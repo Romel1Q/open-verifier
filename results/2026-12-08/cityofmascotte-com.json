@@ -1,0 +1,89 @@
+{
+ "url": "https://cityofmascotte.com",
+ "name": "City of Mascotte",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:36.548Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://cityofmascotte.com/",
+ "title": "Mascotte, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "d61abb319f303592f0ca9a8e0803212090f61c91ff89d146e67782fec12e7073",
+ "html_bytes": 201208,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#\\31 277_6769 > a[target=\"_blank\"][rel=\"noopener\"]",
+     "html": "<a href=\"https://www.cityofmascotte.com/327/Parks-and-Recreation\" target=\"_blank\" aria-label=\"Newsletter Launch Website Opens in new window\" rel=\"noopener\">"
+    }
+   ],
+   "targets": [
+    "#\\31 277_6769 > a[target=\"_blank\"][rel=\"noopener\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "p:nth-child(4) > .Hyperlink[href$=\"directory.aspx\"][target=\"_self\"]",
+     "html": "<a href=\"/directory.aspx\" target=\"_self\" class=\"Hyperlink\"></a>"
+    }
+   ],
+   "targets": [
+    "p:nth-child(4) > .Hyperlink[href$=\"directory.aspx\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 70
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:16:43.329Z"
+}

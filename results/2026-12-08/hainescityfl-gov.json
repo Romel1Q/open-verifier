@@ -1,0 +1,104 @@
+{
+ "url": "https://hainescityfl.gov",
+ "name": "City of Hainescity",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:15:07.872Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://hainescityfl.gov/",
+ "title": "Haines City, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "19c87123b304435047a22ac3ac2c3b767e0e7f9b9a69950d8a921701eba6744d",
+ "html_bytes": 188106,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_0",
+     "html": "<a href=\"#tab63912faa-1169-4901-96a3-c9a943a9d58c_0\" class=\"tabButton\" id=\"tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_0\" role=\"tab\" aria-controls=\"tab63912faa-1169-4901-96a3-c9a943a9d58c_0\" aria-selected=\"true\" tabindex=\"0\">"
+    },
+    {
+     "target": "#tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_1",
+     "html": "<a href=\"#tab63912faa-1169-4901-96a3-c9a943a9d58c_1\" class=\"tabButton\" id=\"tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_1\" role=\"tab\" aria-controls=\"tab63912faa-1169-4901-96a3-c9a943a9d58c_1\" aria-selected=\"false\" tabindex=\"-1\">"
+    },
+    {
+     "target": "#tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_0",
+     "html": "<a href=\"#tab341e4951-b125-4541-a8a1-27c3ab4abcc2_0\" class=\"tabButton\" id=\"tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_0\" role=\"tab\" aria-controls=\"tab341e4951-b125-4541-a8a1-27c3ab4abcc2_0\" aria-selected=\"true\" tabindex=\"0\">"
+    },
+    {
+     "target": "#tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_1",
+     "html": "<a href=\"#tab341e4951-b125-4541-a8a1-27c3ab4abcc2_1\" class=\"tabButton\" id=\"tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_1\" role=\"tab\" aria-controls=\"tab341e4951-b125-4541-a8a1-27c3ab4abcc2_1\" aria-selected=\"false\" tabindex=\"-1\">"
+    }
+   ],
+   "targets": [
+    "#tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_0",
+    "#tabBtnNarrow63912faa-1169-4901-96a3-c9a943a9d58c_1",
+    "#tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_0",
+    "#tabBtnNarrow341e4951-b125-4541-a8a1-27c3ab4abcc2_1"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#ae_iframe_dt7y9y08 #u_0_0_AJ",
+     "html": "<a href=\"https://www.facebook.com/hainescity?ref=embed_page\" target=\"_blank\" id=\"u_0_0_AJ\"></a>"
+    }
+   ],
+   "targets": [
+    "#ae_iframe_dt7y9y08 #u_0_0_AJ"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-valid-attr-value",
+   "help": "ARIA attributes must conform to valid values",
+   "count": 5
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 21
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 5,
+  "critical": 4,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:15:15.401Z"
+}

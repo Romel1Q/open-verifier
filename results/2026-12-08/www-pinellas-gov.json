@@ -1,0 +1,73 @@
+{
+ "url": "https://www.pinellas.gov",
+ "name": "Pinellas County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:11:58.591Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://pinellas.gov/",
+ "title": "Home page - Pinellas County",
+ "lang": "en-US",
+ "html_sha256": "5503fde7b7846ec45213067d8c24520fa1ab22eb7a4af3155cfa94963e52a1b6",
+ "html_bytes": 541059,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "select",
+     "html": "<select class=\"goog-te-combo\" aria-label=\"Language Translate Widget\">"
+    }
+   ],
+   "targets": [
+    "select"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 49
+  },
+  {
+   "id": "duplicate-id-aria",
+   "help": "IDs used in ARIA and labels must be unique",
+   "count": 2
+  },
+  {
+   "id": "form-field-multiple-labels",
+   "help": "Form field must not have multiple label elements",
+   "count": 2
+  }
+ ],
+ "passed_rules": 30,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:12:04.027Z"
+}

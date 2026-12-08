@@ -1,0 +1,28 @@
+{
+ "url": "https://www.leegov.com",
+ "name": "Lee County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:12:11.100Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://www.leefl.gov/",
+ "title": "Attention Required! | Cloudflare",
+ "lang": "en-US",
+ "html_sha256": "7af3e6aaa5ceee1293e628a432ba4e47780bf3b9f0cb9d2e08a37bc318eb6f2e",
+ "html_bytes": 5583,
+ "status": "blocked",
+ "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+ "finished": "2026-12-08T07:12:14.582Z"
+}

@@ -1,0 +1,42 @@
+{
+ "url": "https://www.santarosa.fl.gov",
+ "name": "Santa Rosa County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:42.304Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.santarosa.fl.gov/",
+ "title": "Santa Rosa County, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "df406da2cda7481969e4426a1f27e9b19650a684be3c91660b75656d1a50cb19",
+ "html_bytes": 201231,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 52
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:18:51.374Z"
+}

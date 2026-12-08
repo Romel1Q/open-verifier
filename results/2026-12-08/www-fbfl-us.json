@@ -1,0 +1,64 @@
+{
+ "url": "https://www.fbfl.us",
+ "name": "City of Fernandinabeach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:49.331Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.fbfl.us/",
+ "title": "Fernandina Beach, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "be6181f1ec3dfa547a277ac76928d7b896405d2fc27e3643b6ce242ffe97554a",
+ "html_bytes": 237388,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"500\"] #u_0_0_sG",
+     "html": "<a href=\"https://www.facebook.com/CityofFernandinaBeach?ref=embed_page\" target=\"_blank\" id=\"u_0_0_sG\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"500\"] #u_0_0_sG"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 107
+  }
+ ],
+ "passed_rules": 39,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:14:57.622Z"
+}

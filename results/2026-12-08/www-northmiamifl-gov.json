@@ -1,0 +1,179 @@
+{
+ "url": "https://www.northmiamifl.gov",
+ "name": "City of North Miami",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:10.306Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.northmiamifl.gov/",
+ "title": "North Miami, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "a8961b6c1c4b2006636e280c1a48fe9573d2c4b74d51bde7e38bf7e4f35fec94",
+ "html_bytes": 217917,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=mRl1VWk170w\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">The City of North Miami’s Alleyway Clean-U"
+    },
+    {
+     "target": "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=zhIXJYN0zt4\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Local 10 News North Miami Centennial Speci"
+    },
+    {
+     "target": "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=hz2am7OXEvw\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Carnivals Around the World - 02/05/2026</s"
+    }
+   ],
+   "targets": [
+    "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+    "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+    "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_"
+    },
+    {
+     "target": "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed.vflset/en_US/b"
+    },
+    {
+     "target": "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_"
+    }
+   ],
+   "targets": [
+    "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player",
+    "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player",
+    "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] #movie_player"
+   ]
+  },
+  {
+   "id": "aria-valid-attr-value",
+   "impact": "critical",
+   "help": "ARIA attributes must conform to valid values",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "ol[aria-hidden=\".ToString().ToLowerInvariant()\"]",
+     "html": "<ol class=\"tabbedWidget cpTabs  \" role=\"tablist\" aria-hidden=\".ToString().ToLowerInvariant()\" style=\" \">"
+    }
+   ],
+   "targets": [
+    "ol[aria-hidden=\".ToString().ToLowerInvariant()\"]"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    "#divInfoAdvc320f83f-34e6-4334-a217-1d99555f63a8 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+    "#divInfoAdvf38c66e8-bb45-4eb6-9b41-fa526a295a84 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+    "#divInfoAdv581ea762-c89b-4983-9a88-04c227ee9319 > .cpGrid1.widgetBody.cpGrid > .narrow.row > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem:nth-child(1) > p:nth-child(1) > iframe[width=\"100%\"][height=\"315\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".InfoAdvanced.fr-view.widgetItem:nth-child(3) > p > a",
+     "html": "<a href=\"https://northmiamifl.gov/1541/Centennial-Celebration\"></a>"
+    }
+   ],
+   "targets": [
+    ".InfoAdvanced.fr-view.widgetItem:nth-child(3) > p > a"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 59
+  },
+  {
+   "id": "frame-title-unique",
+   "help": "Frames must have a unique title attribute",
+   "count": 3
+  }
+ ],
+ "passed_rules": 36,
+ "totals": {
+  "rules_failed": 5,
+  "elements_failed": 11,
+  "critical": 7,
+  "serious": 4
+ },
+ "finished": "2026-12-08T07:17:17.623Z"
+}

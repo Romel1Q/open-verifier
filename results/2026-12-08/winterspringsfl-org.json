@@ -1,0 +1,194 @@
+{
+ "url": "https://winterspringsfl.org",
+ "name": "City of Wintersprings",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:31.186Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://winterspringsfl.org/",
+ "title": "Winter Springs, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "a3034c3a423703946bd57ea375414bcaf7be17da2855e1c7218ad0277fc25d5c",
+ "html_bytes": 162955,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=AvH--p1kVjU\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">City of Winter Springs Planning and Zoning"
+    },
+    {
+     "target": "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=AI1ac6Iu3E8\">"
+    },
+    {
+     "target": "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=HRx5D3bFWNQ\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">City of Winter Springs Ad Hoc Charter Revi"
+    },
+    {
+     "target": "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=L_-1rLv6WCs\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Oak Forest Wall and Beautification Distric"
+    }
+   ],
+   "targets": [
+    "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+    "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+    "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle",
+    "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_"
+    },
+    {
+     "target": "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_"
+    },
+    {
+     "target": "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed.vflset/en_US/b"
+    },
+    {
+     "target": "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed.vflset/en_US/b"
+    }
+   ],
+   "targets": [
+    "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+    "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+    "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player",
+    "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] #movie_player"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    "#customHtml2355cf6d-5f07-4bad-8498-95cc569fe856 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+    "#customHtml2f6d38f5-308a-4800-88f3-90f9a16ecf65 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+    "#customHtml39e586c0-919b-49c3-9650-f4fcb5f1448b > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar",
+    "#customHtmld66c37b2-2907-43dd-90a4-43e955236c86 > div > iframe[width=\"560\"][height=\"250\"][title=\"YouTube video player\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[scrolling=\"no\"]",
+     "html": "<iframe src=\"https://www.facebook...\" style=\"display:block; width...\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-...\">"
+    }
+   ],
+   "targets": [
+    "iframe[scrolling=\"no\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[scrolling=\"no\"] #u_0_0_XM",
+     "html": "<a href=\"https://www.facebook.com/CityofWinterSprings?ref=embed_page\" target=\"_blank\" id=\"u_0_0_XM\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[scrolling=\"no\"] #u_0_0_XM"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 49
+  },
+  {
+   "id": "frame-title-unique",
+   "help": "Frames must have a unique title attribute",
+   "count": 4
+  }
+ ],
+ "passed_rules": 39,
+ "totals": {
+  "rules_failed": 5,
+  "elements_failed": 14,
+  "critical": 8,
+  "serious": 6
+ },
+ "finished": "2026-12-08T07:18:41.093Z"
+}

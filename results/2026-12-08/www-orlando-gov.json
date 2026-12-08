@@ -1,0 +1,42 @@
+{
+ "url": "https://www.orlando.gov",
+ "name": "City of Orlando",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:12:16.593Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.orlando.gov/Home",
+ "title": "Home - City of Orlando",
+ "lang": "en-US",
+ "html_sha256": "74d8075d7ef6edf29b8c2bcf548d99a8235b3db2813ea5c0946ba7774ffc2228",
+ "html_bytes": 210663,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 2
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:12:21.584Z"
+}

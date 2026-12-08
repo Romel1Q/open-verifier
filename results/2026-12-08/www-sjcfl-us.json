@@ -1,0 +1,68 @@
+{
+ "url": "https://www.sjcfl.us",
+ "name": "St. Johns County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:11:59.977Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.sjcfl.us/",
+ "title": "St. Johns County",
+ "lang": "en-US",
+ "html_sha256": "f099f8a49d0924f67162e257aa905dc4fafd23ea8ced9431e8444b35c432a75d",
+ "html_bytes": 373684,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".navcol:nth-child(2) > a[aria-label=\"opens a new window\"][target=\"_blank\"][data-nww-processed=\"true\"]",
+     "html": "<a href=\"https://www.invoicecloud.com/portal/(S(ok1o45jvtq3fti4lecetmtmi))/2/Site.aspx?G=064f7488-9ad2-4ff9-9539-92bbf2d5fd20\" target=\"_blank\" aria-label=\"opens a new window\" data-nww-processed=\"true\">"
+    },
+    {
+     "target": ".navcol:nth-child(3) > a[aria-label=\"opens a new window\"][target=\"_blank\"][data-nww-processed=\"true\"]",
+     "html": "<a href=\"https://costjohnsfl.wd12.myworkdayjobs.com/SJCBoardofCountyCommissioners\" target=\"_blank\" aria-label=\"opens a new window\" data-nww-processed=\"true\">"
+    }
+   ],
+   "targets": [
+    ".navcol:nth-child(2) > a[aria-label=\"opens a new window\"][target=\"_blank\"][data-nww-processed=\"true\"]",
+    ".navcol:nth-child(3) > a[aria-label=\"opens a new window\"][target=\"_blank\"][data-nww-processed=\"true\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 26
+  }
+ ],
+ "passed_rules": 29,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:12:05.024Z"
+}

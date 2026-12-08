@@ -1,0 +1,42 @@
+{
+ "url": "https://ahca.myflorida.com",
+ "name": "Florida Medicaid (AHCA)",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:19.727Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://ahca.myflorida.com/",
+ "title": "AHCA | Florida Agency for Health Care Administration",
+ "lang": "en-US",
+ "html_sha256": "49c83b9e688dfaa3d47ed1faa20679f055a2dc1d0aedcf7425b591597a6585c5",
+ "html_bytes": 112689,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 16
+  }
+ ],
+ "passed_rules": 28,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:11:24.682Z"
+}

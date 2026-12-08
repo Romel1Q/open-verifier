@@ -1,0 +1,124 @@
+{
+ "url": "https://www.mywaltonfl.gov",
+ "name": "Walton County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:49.095Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.mywaltonfl.gov/",
+ "title": "Walton County, FL - Home Page | Official Website",
+ "lang": "en",
+ "html_sha256": "1c83cd718526402846cb93e91d2b13f05bb0298734b0be46630103abbaeccb9d",
+ "html_bytes": 203778,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": ".col1.first.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    },
+    {
+     "target": ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    },
+    {
+     "target": ".col1.col:nth-child(3) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    },
+    {
+     "target": ".col1.col:nth-child(4) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    },
+    {
+     "target": ".col1.last.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    }
+   ],
+   "targets": [
+    ".col1.first.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+    ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+    ".col1.col:nth-child(3) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+    ".col1.col:nth-child(4) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+    ".col1.last.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": ".col1.first.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://www.facebook.com/wcbccfl\" target=\"_self\">"
+    },
+    {
+     "target": ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://youtube.com/@mywaltonfl?feature=shared\" target=\"_self\">"
+    },
+    {
+     "target": ".col1.col:nth-child(3) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://www.linkedin.com/showcase/walton-county-bcc-human-resources-department/?viewAsMember=true\" target=\"_self\">"
+    },
+    {
+     "target": ".col1.col:nth-child(4) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://www.instagram.com/wcbccfl/?igsh=MTlqMmQ4dW8wczVydA%3D%3D\" target=\"_self\">"
+    },
+    {
+     "target": ".col1.last.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://youtube.com/@mywaltoncountyfl?feature=shared\" target=\"_self\">"
+    }
+   ],
+   "targets": [
+    ".col1.first.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+    ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+    ".col1.col:nth-child(3) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+    ".col1.col:nth-child(4) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+    ".col1.last.col > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 75
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 10,
+  "critical": 5,
+  "serious": 5
+ },
+ "finished": "2026-12-08T07:19:04.723Z"
+}

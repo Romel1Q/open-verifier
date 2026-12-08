@@ -1,0 +1,122 @@
+{
+ "url": "https://deltonafl.gov",
+ "name": "City of Deltona",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:40.259Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://deltonafl.gov/",
+ "title": "Deltona, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "b5d128bbd835b7d044c100cba2e7362f2df69f53642d263746eba1a4b03511a9",
+ "html_bytes": 167131,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": "#loggedOutToolbarSignInButton",
+     "html": "<a href=\"/MyAccount\" class=\"button\" id=\"loggedOutToolbarSignInButton\">Website Sign In</a>"
+    },
+    {
+     "target": "#newsFlashViewAll362b8c8d-75e1-45d9-af3c-4f7ee5a1bd42",
+     "html": "<a id=\"newsFlashViewAll362b8c8d-75e1-45d9-af3c-4f7ee5a1bd42\" class=\"widgetViewAll\" style=\"\" href=\"/CivicAlerts.aspx?CID=1\">View All</a>"
+    },
+    {
+     "target": "#calendarViewAlla109dd19-48ff-4e87-a69f-b940a78ca56a",
+     "html": "<a id=\"calendarViewAlla109dd19-48ff-4e87-a69f-b940a78ca56a\" class=\"widgetViewAll\" style=\"\" href=\"/calendar.aspx?CID=14\">View All Events</a>"
+    }
+   ],
+   "targets": [
+    "#loggedOutToolbarSignInButton",
+    "#newsFlashViewAll362b8c8d-75e1-45d9-af3c-4f7ee5a1bd42",
+    "#calendarViewAlla109dd19-48ff-4e87-a69f-b940a78ca56a"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 8,
+   "examples": [
+    {
+     "target": ".slide4.clone[data-index=\"4\"] > a[href=\"/CivicAlerts.aspx?AID=587\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=587\" target=\"_self\"><img class=\"media\" src=\"https://deltonafl.gov/ImageRepository/Document?documentID=3017\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide5.clone[data-index=\"5\"] > a[href=\"/CivicAlerts.aspx?AID=575\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=575\" target=\"_self\"><img class=\"media\" src=\"https://deltonafl.gov/ImageRepository/Document?documentID=2965\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide6.clone[data-index=\"6\"] > a[href=\"/CivicAlerts.aspx?AID=338\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=338\" target=\"_self\"><img class=\"media\" src=\"https://deltonafl.gov/ImageRepository/Document?documentID=1968\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide0.widgetItem[data-index=\"0\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=593\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=593\" target=\"_self\"><img class=\"media\" src=\"/ImageRepository/Document?documentID=3042\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide4.widgetItem[data-index=\"4\"]:nth-child(9) > a[href=\"/CivicAlerts.aspx?AID=587\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=587\" target=\"_self\"><img class=\"media\" src=\"https://deltonafl.gov/ImageRepository/Document?documentID=3017\" alt=\"\" data-delayed-image=\"\"></a>"
+    }
+   ],
+   "targets": [
+    ".slide4.clone[data-index=\"4\"] > a[href=\"/CivicAlerts.aspx?AID=587\"][target=\"_self\"]",
+    ".slide5.clone[data-index=\"5\"] > a[href=\"/CivicAlerts.aspx?AID=575\"][target=\"_self\"]",
+    ".slide6.clone[data-index=\"6\"] > a[href=\"/CivicAlerts.aspx?AID=338\"][target=\"_self\"]",
+    ".slide0.widgetItem[data-index=\"0\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=593\"][target=\"_self\"]",
+    ".slide4.widgetItem[data-index=\"4\"]:nth-child(9) > a[href=\"/CivicAlerts.aspx?AID=587\"][target=\"_self\"]",
+    ".slide5.widgetItem[data-index=\"5\"]:nth-child(10) > a[href=\"/CivicAlerts.aspx?AID=575\"][target=\"_self\"]",
+    ".slide6.widgetItem[data-index=\"6\"]:nth-child(11) > a[href=\"/CivicAlerts.aspx?AID=338\"][target=\"_self\"]",
+    ".slide0.clone[data-index=\"0\"] > a[href=\"/CivicAlerts.aspx?AID=593\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 63
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 11,
+  "critical": 0,
+  "serious": 11
+ },
+ "finished": "2026-12-08T07:14:47.975Z"
+}

@@ -1,0 +1,64 @@
+{
+ "url": "https://ocoee.org",
+ "name": "City of Ocoee",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:19.653Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://ocoee.org/",
+ "title": "Ocoee, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "1cb786061e88fd50e10601d9c969ad1aca564d0abac7d3770cf749023595660c",
+ "html_bytes": 210732,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#ae_iframe_rbvuygyj #u_0_0_0\\/",
+     "html": "<a href=\"https://www.facebook.com/TheCityofOcoee?ref=embed_page\" target=\"_blank\" id=\"u_0_0_0/\"></a>"
+    }
+   ],
+   "targets": [
+    "#ae_iframe_rbvuygyj #u_0_0_0\\/"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 54
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 0,
+  "serious": 1
+ },
+ "finished": "2026-12-08T07:17:27.724Z"
+}

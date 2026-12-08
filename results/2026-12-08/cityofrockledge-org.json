@@ -1,0 +1,42 @@
+{
+ "url": "https://cityofrockledge.org",
+ "name": "City of Rockledge",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:40.275Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://cityofrockledge.org/",
+ "title": "Rockledge, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "3a64ae172850da8a343836a23f2f916e6dbd0fe9ac2d41ec2f6c61aad7f65439",
+ "html_bytes": 143073,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 48
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:17:45.890Z"
+}

@@ -1,0 +1,150 @@
+{
+ "url": "https://www.cityofpensacola.com",
+ "name": "City of Pensacola",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:19.099Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.cityofpensacola.com/",
+ "title": "City of Pensacola, Florida Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "b52e9e03a183562460f4558b034a71ce55ff5624c8f7c6896b940e7e3d25f504",
+ "html_bytes": 182968,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#greetingText",
+     "html": "<div id=\"greetingText\" style=\"color: #FFFFFF; font...\" onclick=\"this.style.visibilit...\">"
+    }
+   ],
+   "targets": [
+    "#greetingText"
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 6,
+   "examples": [
+    {
+     "target": "img[height=\"0\"][width=\"0\"]:nth-child(49)",
+     "html": "<img src=\"https://cnv.event.prod.bidr.io/log/cnv?tag_id=16134&amp;buzz_key=dsp&amp;value=&amp;account_id=79&amp;order=[ORDER]&amp;ord=[CACHEBUSTER]\" height=\"0\" width=\"0\">"
+    },
+    {
+     "target": "img[height=\"0\"][width=\"0\"]:nth-child(50)",
+     "html": "<img src=\"https://segment.prod.bidr.io/associate-segment?buzz_key=dsp&amp;segment_key=dsp-55880&amp;value=\" height=\"0\" width=\"0\">"
+    },
+    {
+     "target": "img:nth-child(51)",
+     "html": "<img src=\"https://sp.analytics.yahoo.com/spp.pl?a=10000&amp;.yp=10217245&amp;he={OPTIONAL-SHA-256-EMAIL}&amp;hph={OPTIONAL-SHA-256-PHONE-NUMBER}&amp;gv=[ORDER_VALUE]&amp;orderId=[ORDER_ID]&amp;ec=[EVENT_CATEGORY]&amp;ea=fire&amp;el=[EVENT_L"
+    },
+    {
+     "target": "img[height=\"0\"][width=\"0\"]:nth-child(52)",
+     "html": "<img src=\"https://cnv.event.prod.bidr.io/log/cnv?tag_id=21847&amp;buzz_key=dsp&amp;value=&amp;account_id=79&amp;order=[ORDER]&amp;ord=[CACHEBUSTER]\" height=\"0\" width=\"0\">"
+    },
+    {
+     "target": "img[height=\"0\"][width=\"0\"]:nth-child(53)",
+     "html": "<img src=\"https://segment.prod.bidr.io/associate-segment?buzz_key=dsp&amp;segment_key=dsp-71740&amp;value=\" height=\"0\" width=\"0\">"
+    }
+   ],
+   "targets": [
+    "img[height=\"0\"][width=\"0\"]:nth-child(49)",
+    "img[height=\"0\"][width=\"0\"]:nth-child(50)",
+    "img:nth-child(51)",
+    "img[height=\"0\"][width=\"0\"]:nth-child(52)",
+    "img[height=\"0\"][width=\"0\"]:nth-child(53)",
+    "img:nth-child(54)"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": ".fancyButton1885",
+     "html": "<a href=\"https://www.cityofpensacola.com/132/Parks-Recreation\" target=\"_self\" class=\"fancyButton fancyButton1885 \">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><br></span></span>\n\t\t</span>\n\t</a>"
+    },
+    {
+     "target": ".fancyButton1886",
+     "html": "<a href=\"https://www.pensacolaforward.com/cra/community-redevelopment/\" target=\"_self\" class=\"fancyButton fancyButton1886 \">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><br></span></span>\n\t\t</span>\n\t</a>"
+    },
+    {
+     "target": ".fancyButton1887",
+     "html": "<a href=\"https://flypensacola.com\" target=\"_self\" class=\"fancyButton fancyButton1887 \">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><br></span></span>\n\t\t</span>\n\t</a>"
+    },
+    {
+     "target": ".fancyButton1888",
+     "html": "<a href=\"/683/Port-of-Pensacola\" target=\"_self\" class=\"fancyButton fancyButton1888 \">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><br></span></span>\n\t\t</span>\n\t</a>"
+    },
+    {
+     "target": ".fancyButton1889",
+     "html": "<a href=\"https://pensacolaenergy.com/\" target=\"_self\" class=\"fancyButton fancyButton1889 \">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><br></span></span>\n\t\t</span>\n\t</a>"
+    }
+   ],
+   "targets": [
+    ".fancyButton1885",
+    ".fancyButton1886",
+    ".fancyButton1887",
+    ".fancyButton1888",
+    ".fancyButton1889"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 123
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 37,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 12,
+  "critical": 6,
+  "serious": 6
+ },
+ "finished": "2026-12-08T07:13:27.052Z"
+}

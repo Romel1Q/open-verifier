@@ -1,0 +1,103 @@
+{
+ "url": "https://www.rehabworks.org",
+ "name": "Florida Vocational Rehabilitation",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:10:55.822Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.rehabworks.org/",
+ "title": "Vocational Rehabilitation | Florida Department of Education",
+ "lang": "en",
+ "html_sha256": "adb879e5de1e5dbabb66ffee6363cbccb92f75a5d87d9d295dae656fa150f90a",
+ "html_bytes": 42588,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 25,
+   "examples": [
+    {
+     "target": "li:nth-child(1) > a[href$=\"vr-steps.html\"]",
+     "html": "<a href=\"customers/vr-steps.html\">Get Started for Job Seekers</a>"
+    },
+    {
+     "target": "a[href$=\"orientation-video.html\"]",
+     "html": "<a href=\"about/orientation-video.html\">Orientation Video</a>"
+    },
+    {
+     "target": ".col-md-2:nth-child(2) > .padding-bottom-10.list-unstyled > li:nth-child(3) > a",
+     "html": "<a href=\"adult-programs/adult-programs.html\">Adult Programs</a>"
+    },
+    {
+     "target": "a[href$=\"job-services.html\"]",
+     "html": "<a href=\"customers/job-services.html\">Job Services</a>"
+    },
+    {
+     "target": ".col-md-2:nth-child(2) > .padding-bottom-10.list-unstyled > li:nth-child(5) > a",
+     "html": "<a href=\"customers/assistive-technology.html\">Assistive Technology</a>"
+    }
+   ],
+   "targets": [
+    "li:nth-child(1) > a[href$=\"vr-steps.html\"]",
+    "a[href$=\"orientation-video.html\"]",
+    ".col-md-2:nth-child(2) > .padding-bottom-10.list-unstyled > li:nth-child(3) > a",
+    "a[href$=\"job-services.html\"]",
+    ".col-md-2:nth-child(2) > .padding-bottom-10.list-unstyled > li:nth-child(5) > a",
+    "a[href$=\"job-resources.html\"]",
+    ".col-md-2:nth-child(2) > .padding-bottom-10.list-unstyled > li:nth-child(7) > a",
+    ".col-md-2:nth-child(3) > .padding-bottom-10.list-unstyled > li:nth-child(2) > a",
+    "a[href$=\"recruitment.html\"]",
+    "a[href$=\"partnerships.html\"]",
+    ".padding-bottom-10.list-unstyled > li:nth-child(2) > a[href$=\"vendors.html\"]",
+    ".col-md-2:nth-child(5) > a[href$=\"rights.html\"]",
+    "a[href$=\"informed-choice.html\"]",
+    "a[href$=\"ombudsman.html\"]",
+    ".col-md-2:nth-child(5) > .padding-bottom-10.list-unstyled:nth-child(2) > li:nth-child(4) > a",
+    "a[href$=\"abletrust.org/\"]",
+    "a[href$=\"www.fldoe.org\"]",
+    ".padding-bottom-10.list-unstyled > li:nth-child(2) > ul > li:nth-child(2) > a",
+    ".padding-bottom-10.list-unstyled > li:nth-child(2) > ul > li:nth-child(3) > a",
+    "a[href$=\"rsa.ed.gov/\"]",
+    ".col-md-3 > .padding-bottom-10.list-unstyled > li:nth-child(5) > a",
+    "a[href$=\"floridajobs.org/\"]",
+    "a[href$=\"floridasilc.org/\"]",
+    "li:nth-child(11) > ul > li:nth-child(1) > a",
+    "li:nth-child(11) > ul > li:nth-child(2) > a"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 15
+  }
+ ],
+ "passed_rules": 26,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 25,
+  "critical": 0,
+  "serious": 25
+ },
+ "finished": "2026-12-08T07:11:05.272Z"
+}

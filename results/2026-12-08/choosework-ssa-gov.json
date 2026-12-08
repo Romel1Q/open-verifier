@@ -1,0 +1,100 @@
+{
+ "url": "https://choosework.ssa.gov",
+ "name": "Ticket to Work",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:35.936Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://choosework.ssa.gov/",
+ "title": "Home | Choose Work! - Ticket to Work - Social Security",
+ "lang": "en",
+ "html_sha256": "ee278ab54e6113df4de536b6356f36516de03131c7eba713f58ca968aa0194b3",
+ "html_bytes": 135876,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 17,
+   "examples": [
+    {
+     "target": ".d-sm-none > .whatsNew-trigger.nav-link[href=\"#\"]",
+     "html": "<a class=\"whatsNew-trigger nav-link\" href=\"#\" title=\"Button to open and close our Social Media feed\" aria-label=\"Button to open and close our Social Media feed\">"
+    },
+    {
+     "target": ".home-semibold > a[href=\"tel:18669687842\"][aria-label=\"Call the Help Line\"][title=\"Call the Help Line\"]",
+     "html": "<a href=\"tel:18669687842\" aria-label=\"Call the Help Line\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Call the Help Line\"><strong>1-866-968-7842</strong></a>"
+    },
+    {
+     "target": "#viewer_container > h3 > a[href=\"tel:18669687842\"][aria-label=\"Call the Help Line\"][title=\"Call the Help Line\"]",
+     "html": "<a href=\"tel:18669687842\" aria-label=\"Call the Help Line\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Call the Help Line\"><strong>1-866-968-7842</strong></a>"
+    },
+    {
+     "target": ".p-0.card-body > p:nth-child(3) > .text-white[aria-label=\"Find Help\"][title=\"Find Help\"]",
+     "html": "<a class=\"text-white\" href=\"https://choosework.ssa.gov/findhelp\" aria-label=\"Find Help\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Find Help\">Get Started</a>"
+    },
+    {
+     "target": ".mt-0 > a[href$=\"wise\"][aria-label=\"Register for the WISE Webinar\"][title=\"Register for the WISE Webinar\"]",
+     "html": "<a href=\"/wise\" aria-label=\"Register for the WISE Webinar\" target=\"_blank\" title=\"Register for the WISE Webinar\">How Will Work Affect My Social Security Disability Benefits?</a>"
+    }
+   ],
+   "targets": [
+    ".d-sm-none > .whatsNew-trigger.nav-link[href=\"#\"]",
+    ".home-semibold > a[href=\"tel:18669687842\"][aria-label=\"Call the Help Line\"][title=\"Call the Help Line\"]",
+    "#viewer_container > h3 > a[href=\"tel:18669687842\"][aria-label=\"Call the Help Line\"][title=\"Call the Help Line\"]",
+    ".p-0.card-body > p:nth-child(3) > .text-white[aria-label=\"Find Help\"][title=\"Find Help\"]",
+    ".mt-0 > a[href$=\"wise\"][aria-label=\"Register for the WISE Webinar\"][title=\"Register for the WISE Webinar\"]",
+    ".pt-4 > p:nth-child(5) > a[href$=\"wise\"][aria-label=\"Register for the WISE Webinar\"][title=\"Register for the WISE Webinar\"]",
+    ".hide-for-medium-down.bg-white.my-3 > .perc-vertical > .col-md-12.perc-region-leaf.perc-noAutoResize:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(1) > .h-100.d-block.card > .card-body > h2 > a[aria-label=\"Get Started Today\"][title=\"Get Started Today\"][href$=\"get-started-today\"]",
+    ".hide-for-medium-down.bg-white.my-3 > .perc-vertical > .col-md-12.perc-region-leaf.perc-noAutoResize:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(1) > .h-100.d-block.card > .card-body > .card-text:nth-child(3) > a[aria-label=\"Your Path to Work\"][title=\"Your Path to Work\"][href$=\"your-path-to-work\"]",
+    ".hide-for-medium-down.bg-white.my-3 > .perc-vertical > .col-md-12.perc-region-leaf.perc-noAutoResize:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(2) > .h-100.d-block.card > .card-body > h2 > a[aria-label=\"Find Help tool\"][title=\"Find Help tool\"][href$=\"findhelp\"]",
+    ".hide-for-medium-down.bg-white.my-3 > .perc-vertical > .col-md-12.perc-region-leaf.perc-noAutoResize:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(3) > .h-100.d-block.card > .card-body > h2 > a[href$=\"wise/\"]",
+    ".border-bottom.hide-for-medium-down.bg-white:nth-child(2) > .perc-vertical > .pt-5.col-md-12.perc-region-leaf > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(1) > .h-100.d-block.card > .card-body > h2 > a[aria-label=\"Success Stories\"][title=\"Success Stories\"][href$=\"success-stories\"]",
+    ".border-bottom.hide-for-medium-down.bg-white:nth-child(2) > .perc-vertical > .pt-5.col-md-12.perc-region-leaf > .perc-vertical > .perc-widget > div > .rxbodyfield > .pl-2.card-deck.w-100 > .mb-3.col-lg-4.col-md-4:nth-child(3) > .h-100.d-block.card > .card-body > .card-text > a[href$=\"ticketmail\"]",
+    ".col-lg-8.mt-3.col-md-8:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .container > .row > .card-deck.w-100 > .col-md-6.col-lg-6.px-0:nth-child(1) > .d-block.card > .card-body > h2 > a[href$=\"work/\"][rel=\"noopener noreferrer\"][target=\"_blank\"]",
+    ".col-lg-8.mt-3.col-md-8:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .container > .row > .card-deck.w-100 > .col-md-6.col-lg-6.px-0:nth-child(1) > .d-block.card > .card-body > .card-text > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+    ".col-lg-8.mt-3.col-md-8:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .container > .row > .card-deck.w-100 > .col-md-6.col-lg-6.px-0:nth-child(2) > .d-block.card > .card-body > h2 > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+    ".col-lg-8.mt-3.col-md-8:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .container > .row > .card-deck.w-100 > .col-md-6.col-lg-6.px-0:nth-child(2) > .d-block.card > .card-body > .card-text > a[rel=\"noopener noreferrer\"][target=\"_blank\"]:nth-child(1)",
+    ".col-lg-8.mt-3.col-md-8:nth-child(2) > .perc-vertical > .perc-widget > div > .rxbodyfield > .container > .row > .card-deck.w-100 > .col-md-6.col-lg-6.px-0:nth-child(2) > .d-block.card > .card-body > .card-text > a[rel=\"noopener noreferrer\"][target=\"_blank\"]:nth-child(2)"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 2
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 17,
+  "critical": 0,
+  "serious": 17
+ },
+ "finished": "2026-12-08T07:10:41.981Z"
+}

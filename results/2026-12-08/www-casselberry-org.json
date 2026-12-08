@@ -1,0 +1,144 @@
+{
+ "url": "https://www.casselberry.org",
+ "name": "City of Casselberry",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:54.023Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.casselberry.org/",
+ "title": "Casselberry, FL - Official Site | Official Website",
+ "lang": "en",
+ "html_sha256": "ff2e03c839a53ef1f7a3c269023671af3be8a5b00b5a0dc1716ec46d4398081f",
+ "html_bytes": 170751,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#\\37 13_4817 > .overlay.bottom.itemCaption > .overlayInner > h4",
+     "html": "<h4 class=\"widgetTitle\">Website Personalization Now Available!</h4>"
+    },
+    {
+     "target": "#\\37 13_4817 > .overlay.bottom.itemCaption > .overlayInner > p",
+     "html": "<p class=\"widgetDesc widgetItem\">With the launch of the new MyAccount feature, visitors to our website can now customize their viewing experience!</p>"
+    },
+    {
+     "target": ".cpGrid1.widgetBody.cpGrid > .row.wide > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem > div",
+     "html": "<div style=\"text-align: center;\">"
+    },
+    {
+     "target": ".VIpgJd-ZVi9od-l4eHX-hSRGPd",
+     "html": "<a class=\"VIpgJd-ZVi9od-l4eHX-hSRGPd\" href=\"https://translate.google.com\" target=\"_blank\" rel=\"noopener\"><img src=\"https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png\" width=\"37px\" height=\"14px\" style=\"padding"
+    }
+   ],
+   "targets": [
+    "#\\37 13_4817 > .overlay.bottom.itemCaption > .overlayInner > h4",
+    "#\\37 13_4817 > .overlay.bottom.itemCaption > .overlayInner > p",
+    ".cpGrid1.widgetBody.cpGrid > .row.wide > .col1.col.first > .pageStyles > .InfoAdvanced.fr-view.widgetItem > div",
+    ".VIpgJd-ZVi9od-l4eHX-hSRGPd"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "examples": [
+    {
+     "target": ".facebook-container > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"]",
+     "html": "<iframe src=\"https://www.facebook...\" width=\"500\" height=\"545\" style=\"border-width: medium...\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\">"
+    },
+    {
+     "target": ".facebook-container2 > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"]",
+     "html": "<iframe src=\"https://www.facebook...\" width=\"500\" height=\"545\" style=\"border-width: medium...\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\">"
+    },
+    {
+     "target": "#instagram-embed-0",
+     "html": "<iframe class=\"instagram-media inst...\" id=\"instagram-embed-0\" src=\"https://www.instagra...\" allowtransparency=\"true\" allowfullscreen=\"true\" frameborder=\"0\" height=\"424\" data-instgrm-payload...=\"instagram-media-payl...\" scrolling=\"no\" style"
+    }
+   ],
+   "targets": [
+    ".facebook-container > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"]",
+    ".facebook-container2 > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"]",
+    "#instagram-embed-0"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".facebook-container > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"] #u_0_0_Uw",
+     "html": "<a href=\"https://www.facebook.com/CityofCasselberry?ref=embed_page\" target=\"_blank\" id=\"u_0_0_Uw\"></a>"
+    },
+    {
+     "target": ".facebook-container2 > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"] #u_0_0_eO",
+     "html": "<a href=\"https://www.facebook.com/people/Casselberry-Police-Department/100069250627716/?ref=embed_page\" target=\"_blank\" id=\"u_0_0_eO\"></a>"
+    }
+   ],
+   "targets": [
+    ".facebook-container > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"] #u_0_0_Uw",
+    ".facebook-container2 > iframe[width=\"500\"][height=\"545\"][scrolling=\"no\"] #u_0_0_eO"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 70
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  },
+  {
+   "id": "target-size",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "count": 2
+  }
+ ],
+ "passed_rules": 38,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 9,
+  "critical": 0,
+  "serious": 9
+ },
+ "finished": "2026-12-08T07:14:03.260Z"
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Verifier: Florida findings</title>
+<meta name="claude:search" content="A findings report from an open-source accessibility checker: how many Florida local-government, Florida state and federal service websites fail automated WCAG 2.1 AA checks, the most common failures in plain language, and a before-and-after check that verifies a fix. Reads like a short research brief with bar charts and a full results table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: calm research brief. IDEA: a one-page audit memo you could hand a county clerk.
+   PICTURE: the headline number and one bar per group. COLOUR and TYPE: white, ink, ultramarine; Spectral + Inter.
+   LAYOUT: one reading column, wide figures, full table at the end. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--muted:light-dark(#4a4f5c,#b9bccb);--line:light-dark(#d9dce3,#2d3044);--accent:light-dark(#1d2bd8,#9aa4ff);--soft:light-dark(#eef0fd,#1a1d33);--bar:light-dark(#1d2bd8,#8f9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:860px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)} h2{font-size:26px;margin-top:44px}
+p{max-width:68ch;margin:12px 0}
+.lede{font-size:19px;color:var(--muted)}
+.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin:28px 0;padding:22px;background:var(--soft);border-radius:12px}
+.big b{font-family:Spectral,Georgia,serif;font-size:clamp(56px,10vw,88px);line-height:1;color:var(--accent)}
+.bars{display:flex;flex-direction:column;gap:14px;margin:18px 0}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-weight:500}
+.track{height:14px;background:var(--soft);border-radius:7px;overflow:hidden;margin-top:6px}.track i{display:block;height:100%;background:var(--bar)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600} td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:var(--accent)} a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.note{color:var(--muted);font-size:14.5px}
+.verdict{border-left:4px solid var(--accent);padding:12px 16px;background:var(--soft);border-radius:0 10px 10px 0}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.big{grid-template-columns:1fr}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--muted)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Most public websites Floridians depend on fail basic accessibility checks</h1>
+<p class="lede">An open-source scan of 112 public pages on December 8, 2026: Florida city and county governments, Florida state services, and the federal services people with disabilities use most.</p>
+
+<div class="big"><b>69%</b><p>of the 105 pages we could scan failed at least one automated test under <strong>WCAG 2.1 AA</strong>, the standard state and local governments must meet under the federal ADA Title II web rule (deadlines April 2027 and April 2028).</p></div>
+
+<h2>By type of site</h2>
+<div class="bars">
+<div class="bar"><div class="lab"><span>Federal services people with disabilities use</span><span>67% of 12 pages</span></div><div class="track" aria-hidden="true"><i style="width:67%"></i></div></div>
+<div class="bar"><div class="lab"><span>Florida state services</span><span>60% of 10 pages</span></div><div class="track" aria-hidden="true"><i style="width:60%"></i></div></div>
+<div class="bar"><div class="lab"><span>Florida local government</span><span>70% of 83 pages</span></div><div class="track" aria-hidden="true"><i style="width:70%"></i></div></div>
+</div>
+
+<h2>Even the agencies that serve disabled people</h2>
+<p>Home pages of agencies whose main purpose is serving people with disabilities, including WCAG 2.2 failures:</p>
+<table class="stack"><thead><tr><th scope="col">Site</th><th scope="col">Failing elements</th><th scope="col">Main problems</th></tr></thead><tbody>
+<tr><td data-l="Site"><a href="https://www.ssa.gov/disability">Social Security: disability benefits</a></td><td data-l="Failing elements" class="n">2</td><td data-l="Main problems">label-content-name-mismatch (1), list (1)</td></tr>
+<tr><td data-l="Site"><a href="https://choosework.ssa.gov">Ticket to Work</a></td><td data-l="Failing elements" class="n">17</td><td data-l="Main problems">label-content-name-mismatch (17)</td></tr>
+<tr><td data-l="Site"><a href="https://dbs.fldoe.org">Florida Division of Blind Services</a></td><td data-l="Failing elements" class="n">26</td><td data-l="Main problems">target-size (24), color-contrast (2)</td></tr>
+<tr><td data-l="Site"><a href="https://www.rehabworks.org">Florida Vocational Rehabilitation</a></td><td data-l="Failing elements" class="n">25</td><td data-l="Main problems">target-size (25)</td></tr>
+<tr><td data-l="Site"><a href="https://apd.myflorida.com">Agency for Persons with Disabilities</a></td><td data-l="Failing elements" class="n">15</td><td data-l="Main problems">target-size (13), aria-hidden-focus (2)</td></tr>
+</tbody></table>
+<p class="note">Most of these are tap targets that are too small or too close together (a WCAG 2.2 rule), which makes pages hard to use for people with limited hand control.</p>
+
+<h2>The most common failures, and who they hurt</h2>
+<table class="stack"><thead><tr><th scope="col">Failure</th><th scope="col">Pages</th><th scope="col">Who it hurts</th></tr></thead><tbody>
+<tr><td data-l="Failure">link-name</td><td data-l="Pages" class="n">37</td><td data-l="Who it hurts">Links have no readable name, so a screen reader announces just &quot;link&quot; with no destination.</td></tr>
+<tr><td data-l="Failure">color-contrast</td><td data-l="Pages" class="n">28</td><td data-l="Who it hurts">Text is too faint against its background, so people with low vision or color blindness can&#39;t read it.</td></tr>
+<tr><td data-l="Failure">label-content-name-mismatch</td><td data-l="Pages" class="n">24</td><td data-l="Who it hurts">A button or link says one thing on screen but has a different hidden name, so people who use voice control can&#39;t activate it by saying what they see.</td></tr>
+<tr><td data-l="Failure">aria-prohibited-attr</td><td data-l="Pages" class="n">12</td><td data-l="Who it hurts">Accessibility labels are placed where screen readers ignore them.</td></tr>
+<tr><td data-l="Failure">frame-title</td><td data-l="Pages" class="n">10</td><td data-l="Who it hurts">Embedded frames have no title, so screen-reader users don&#39;t know what they contain.</td></tr>
+<tr><td data-l="Failure">aria-allowed-attr</td><td data-l="Pages" class="n">9</td><td data-l="Who it hurts">Accessibility attributes are used incorrectly, giving screen readers wrong information.</td></tr>
+<tr><td data-l="Failure">button-name</td><td data-l="Pages" class="n">7</td><td data-l="Who it hurts">Buttons have no readable name, so screen-reader users can&#39;t tell what they do.</td></tr>
+<tr><td data-l="Failure">aria-required-children</td><td data-l="Pages" class="n">7</td><td data-l="Who it hurts">Menus or lists are missing required parts, so screen readers can&#39;t navigate them.</td></tr>
+</tbody></table>
+
+<h2>Proving a fix actually worked</h2>
+<p>Accessibility is usually self-certified by the vendor who did the work. Open Verifier compares a before and an after scan of the same page and reports what changed. On a sample county bill-pay page:</p>
+<p class="verdict"><strong>VERIFIED: all detected failures fixed, none introduced</strong><br>8 failures before, 0 after. 8 fixed, 0 introduced. Each scan is fingerprinted (SHA-256) so anyone can check the record.</p>
+
+<h2>Every page</h2>
+<div class="scroll"><table class="stack"><thead><tr><th scope="col">Page</th><th scope="col">Type</th><th scope="col">Result</th><th scope="col">Failing elements</th></tr></thead><tbody>
+<tr><td data-l="Page"><a href="https://www.irs.gov">IRS</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.irs.gov/refunds">IRS: Where&#39;s my refund</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.ssa.gov">Social Security</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">11</td></tr>
+<tr><td data-l="Page"><a href="https://www.ssa.gov/disability">Social Security: disability benefits</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.medicaid.gov">Medicaid.gov</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">8</td></tr>
+<tr><td data-l="Page"><a href="https://www.va.gov">Veterans Affairs</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.medicare.gov">Medicare</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">4</td></tr>
+<tr><td data-l="Page"><a href="https://www.healthcare.gov">HealthCare.gov</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.usa.gov">USA.gov</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.ada.gov">ADA.gov</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://studentaid.gov">Federal Student Aid</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">Could not be reached</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://choosework.ssa.gov">Ticket to Work</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">17</td></tr>
+<tr><td data-l="Page"><a href="https://www.login.gov">Login.gov</a></td><td data-l="Type">Federal services people with disabilities use</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.myflorida.com">MyFlorida.com (state portal)</a></td><td data-l="Type">Florida state services</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://myaccess.myflfamilies.com">Florida ACCESS benefits portal</a></td><td data-l="Type">Florida state services</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.myflfamilies.com">Florida DCF</a></td><td data-l="Type">Florida state services</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://dbs.fldoe.org">Florida Division of Blind Services</a></td><td data-l="Type">Florida state services</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">26</td></tr>
+<tr><td data-l="Page"><a href="https://www.rehabworks.org">Florida Vocational Rehabilitation</a></td><td data-l="Type">Florida state services</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">25</td></tr>
+<tr><td data-l="Page"><a href="https://www.floridajobs.org">FloridaCommerce (unemployment)</a></td><td data-l="Type">Florida state services</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://apd.myflorida.com">Agency for Persons with Disabilities</a></td><td data-l="Type">Florida state services</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">15</td></tr>
+<tr><td data-l="Page"><a href="https://www.flhsmv.gov">Florida DMV (FLHSMV)</a></td><td data-l="Type">Florida state services</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">6</td></tr>
+<tr><td data-l="Page"><a href="https://www.floridahealth.gov">Florida Department of Health</a></td><td data-l="Type">Florida state services</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://ahca.myflorida.com">Florida Medicaid (AHCA)</a></td><td data-l="Type">Florida state services</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.fltreasurehunt.gov">Florida Unclaimed Property</a></td><td data-l="Type">Florida state services</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.fldoe.org">Florida Department of Education</a></td><td data-l="Type">Florida state services</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.jacksonville.gov">City of Jacksonville</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">7</td></tr>
+<tr><td data-l="Page"><a href="https://www.miamidade.gov">Miami-Dade County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.broward.org">Broward County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.ocfl.net">Orange County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.hillsboroughcounty.org">Hillsborough County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">29</td></tr>
+<tr><td data-l="Page"><a href="https://www.pinellas.gov">Pinellas County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.sjcfl.us">St. Johns County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.claycountygov.com">Clay County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.nassaucountyfl.com">Nassau County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.leegov.com">Lee County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">Blocked by a bot check (not scanned)</td><td data-l="Failing elements" class="n"></td></tr>
+<tr><td data-l="Page"><a href="https://www.orlando.gov">City of Orlando</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.tampa.gov">City of Tampa</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.miami.gov">City of Miami</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.stpete.org">City of St. Petersburg</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.talgov.com">City of Tallahassee</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">3</td></tr>
+<tr><td data-l="Page"><a href="https://www.fortlauderdale.gov">City of Fort Lauderdale</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://palatka-fl.gov">City of Palatka</a></td><td data-l="Type">Florida local government</td><td data-l="Result">5 rules failed</td><td data-l="Failing elements" class="n">6</td></tr>
+<tr><td data-l="Page"><a href="https://www.baycountyfl.gov">Bay County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.hialeahfl.gov">City of Hialeah</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.hollywoodfl.org">City of Hollywood</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofpensacola.com">City of Pensacola</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">12</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofhomestead.com">City of Homestead</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofalachua.com">City of Alachua</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">8</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofaventura.com">City of Aventura</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://bartow.org">City of Bartow</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://townofbelleair.com">City of Belleair</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">4</td></tr>
+<tr><td data-l="Page"><a href="https://www.boynton-beach.org">City of Boynton Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://cityofcallaway.com">City of Callaway</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.casselberry.org">City of Casselberry</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">9</td></tr>
+<tr><td data-l="Page"><a href="https://cityofchipley.com">City of Chipley</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://clewiston-fl.gov">City of Clewiston</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">34</td></tr>
+<tr><td data-l="Page"><a href="https://cocoafl.gov">City of Cocoa</a></td><td data-l="Type">Florida local government</td><td data-l="Result">5 rules failed</td><td data-l="Failing elements" class="n">26</td></tr>
+<tr><td data-l="Page"><a href="https://cityofcocoabeach.com">City of Cocoabeach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">3</td></tr>
+<tr><td data-l="Page"><a href="https://cityofcrestview.org">City of Crestview</a></td><td data-l="Type">Florida local government</td><td data-l="Result">7 rules failed</td><td data-l="Failing elements" class="n">59</td></tr>
+<tr><td data-l="Page"><a href="https://debary.org">City of Debary</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">4</td></tr>
+<tr><td data-l="Page"><a href="https://www.deerfield-beach.com">City of Deerfieldbeach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">31</td></tr>
+<tr><td data-l="Page"><a href="https://delandfl.gov">City of Deland</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofedgewater.org">City of Edgewater</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">4</td></tr>
+<tr><td data-l="Page"><a href="https://deltonafl.gov">City of Deltona</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">11</td></tr>
+<tr><td data-l="Page"><a href="https://cityofflaglerbeach.com">City of Flaglerbeach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">3</td></tr>
+<tr><td data-l="Page"><a href="https://www.fbfl.us">City of Fernandinabeach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.floridacityfl.gov">City of Florida City</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="http://www.fwb.org">City of Fort Walton Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://hainescityfl.gov">City of Hainescity</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://www.hallandalebeachfl.gov">City of Hallandale Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">3</td></tr>
+<tr><td data-l="Page"><a href="https://www.indianharbourbeach.gov">City of Indian Harbour Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">25</td></tr>
+<tr><td data-l="Page"><a href="https://www.homesteadfl.gov">City of Homestead</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://jupiter.fl.us">City of Jupiter</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://indianharbourbeach.org">City of Indianharbourbeach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">23</td></tr>
+<tr><td data-l="Page"><a href="https://townoflakehamilton.com">City of Lakehamilton</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://lakemaryfl.com">City of Lakemary</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.lakewalesfl.gov">City of Lakewales</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">6</td></tr>
+<tr><td data-l="Page"><a href="https://lantana.org">City of Lantana</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://www.longboatkey.org">City of Longboatkey</a></td><td data-l="Type">Florida local government</td><td data-l="Result">5 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://longwoodfl.org">City of Longwood</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofmacclenny.com">City of Macclenny</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://maitlandfl.gov">City of Maitland</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">3</td></tr>
+<tr><td data-l="Page"><a href="https://www.margatefl.com">City of Margate</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">9</td></tr>
+<tr><td data-l="Page"><a href="https://cityofmarianna.com">City of Marianna</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">20</td></tr>
+<tr><td data-l="Page"><a href="https://cityofmascotte.com">City of Mascotte</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.miamigardens-fl.gov">City of Miami Gardens</a></td><td data-l="Type">Florida local government</td><td data-l="Result">7 rules failed</td><td data-l="Failing elements" class="n">18</td></tr>
+<tr><td data-l="Page"><a href="https://www.miltonfl.org">City of Milton</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.mountdora.gov">City of Mountdora</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">7</td></tr>
+<tr><td data-l="Page"><a href="https://cityofniceville.org">City of Niceville</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">6</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofnsb.com">City of New Smyrna Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">5</td></tr>
+<tr><td data-l="Page"><a href="https://www.northmiamifl.gov">City of North Miami</a></td><td data-l="Type">Florida local government</td><td data-l="Result">5 rules failed</td><td data-l="Failing elements" class="n">11</td></tr>
+<tr><td data-l="Page"><a href="https://oaklandfl.gov">City of Oakland</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://ocoee.org">City of Ocoee</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.opalockafl.gov">City of Opa-locka</a></td><td data-l="Type">Florida local government</td><td data-l="Result">3 rules failed</td><td data-l="Failing elements" class="n">11</td></tr>
+<tr><td data-l="Page"><a href="https://www.panamacity.gov">City of Panama City</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.pbgfl.gov">City of Palm Beach Gardens</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">8</td></tr>
+<tr><td data-l="Page"><a href="https://cityofrockledge.org">City of Rockledge</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.royalpalmbeachfl.gov">City of Royal Palm Beach</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.cityofsebastian.org">City of Sebastian</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://www.southdaytona.org">City of Southdaytona</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">44</td></tr>
+<tr><td data-l="Page"><a href="https://www.stcloudfl.gov">City of St. Cloud</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://stuartfl.gov">City of Stuart</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://tavaresfl.gov">City of Tavares</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">8</td></tr>
+<tr><td data-l="Page"><a href="https://www.templeterrace.gov">City of Temple Terrace</a></td><td data-l="Type">Florida local government</td><td data-l="Result">1 rules failed</td><td data-l="Failing elements" class="n">1</td></tr>
+<tr><td data-l="Page"><a href="https://www.titusville.com">City of Titusville</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">14</td></tr>
+<tr><td data-l="Page"><a href="https://www.umatillafl.org">City of Umatilla</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.webstertx.gov">City of Webster</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://levycounty.org">Levy County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">2</td></tr>
+<tr><td data-l="Page"><a href="https://winterspringsfl.org">City of Wintersprings</a></td><td data-l="Type">Florida local government</td><td data-l="Result">5 rules failed</td><td data-l="Failing elements" class="n">14</td></tr>
+<tr><td data-l="Page"><a href="https://www.wellingtonfl.gov">Village of Wellington</a></td><td data-l="Type">Florida local government</td><td data-l="Result">4 rules failed</td><td data-l="Failing elements" class="n">4</td></tr>
+<tr><td data-l="Page"><a href="https://www.santarosa.fl.gov">Santa Rosa County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">No automated failures</td><td data-l="Failing elements" class="n">0</td></tr>
+<tr><td data-l="Page"><a href="https://www.mywaltonfl.gov">Walton County</a></td><td data-l="Type">Florida local government</td><td data-l="Result">2 rules failed</td><td data-l="Failing elements" class="n">10</td></tr>
+</tbody></table></div>
+
+<h2>How this was done, and its limits</h2>
+<p>Each home page was opened once in a real browser (Chrome 158.0.8127.107) and tested with the open-source axe-core engine (4.14.1) against WCAG 2.0, 2.1 and 2.2 Level A and AA rules. Sites that showed a bot check were recorded and skipped; we never bypass them. Every page has an evidence file with the time, tool versions and a fingerprint of the page.</p>
+<p>Automated tests find only part of real barriers. Keyboard traps, confusing reading order and unclear content need people who use assistive technology. A page with "no automated failures" is not proven accessible. That is why the next step is a benchmark labeled and governed by paid testers with disabilities.</p>
+<p class="note">Open Verifier is free and open source (MIT license).</p>
+</main>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

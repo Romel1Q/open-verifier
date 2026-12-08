@@ -1,0 +1,311 @@
+{
+ "url": "https://cityofcrestview.org",
+ "name": "City of Crestview",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:17.689Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.cityofcrestview.org/",
+ "title": "Crestview, FL",
+ "lang": "en",
+ "html_sha256": "d3bb71b6e26ec5762af3cdcc5d081d297f778c22249f55ff5eba776e6462e197",
+ "html_bytes": 299874,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=BYssYGnrJEQ\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">City of Crestview   A Year in Review</span"
+    },
+    {
+     "target": ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=Iakdivqax4Y\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Choose The View</span></a>"
+    }
+   ],
+   "targets": [
+    ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoVideoTitle",
+    ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_US/base.js\" ari"
+    },
+    {
+     "target": ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_US/base.js\" ari"
+    }
+   ],
+   "targets": [
+    ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] #movie_player",
+    ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] #movie_player"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    },
+    {
+     "target": ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    ".rz-column-block:nth-child(1) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoChannelAvatar",
+    ".rz-column-block:nth-child(2) > .rz-rte-wrapper.has-edit-buttons.yes-has-edit-buttons > .rz-rte-wrap.clearfix.rz-element > .rz-rte-element > .ratio.ratio-16x9 > iframe[title=\"YouTube video player\"][allowfullscreen=\"allowfullscreen\"][frameborder=\"0\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] .active > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"Join Crestview City ...\" aria-label=\"Join Crestview City ...\" data-safe-title=\"Join Crestview City ...\">"
+    }
+   ],
+   "targets": [
+    "iframe[title=\"Crestview Leads Podcast\"] .active > .episode-title[href=\"javascript:;\"]"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 10,
+   "examples": [
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] .active > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"Join Crestview City ...\" aria-label=\"Join Crestview City ...\" data-safe-title=\"Join Crestview City ...\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(2) > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"In this episode, Mel...\" aria-label=\"In this episode, Mel...\" data-safe-title=\"In this episode, Mel...\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(3) > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"In this episode, Cre...\" aria-label=\"In this episode, Cre...\" data-safe-title=\"In this episode, Cre...\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(4) > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"In this episode, Cre...\" aria-label=\"In this episode, Cre...\" data-safe-title=\"In this episode, Cre...\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(5) > .episode-title[href=\"javascript:;\"]",
+     "html": "<a data-v-0a34641d=\"\" href=\"javascript:;\" class=\"episode-title\" title=\"In this episode, Cre...\" aria-label=\"In this episode, Cre...\" data-safe-title=\"In this episode, Cre...\">"
+    }
+   ],
+   "targets": [
+    "iframe[title=\"Crestview Leads Podcast\"] .active > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(2) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(3) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(4) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(5) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(6) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(7) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(8) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(9) > .episode-title[href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(10) > .episode-title[href=\"javascript:;\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 20,
+   "examples": [
+    {
+     "target": ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(1) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+     "html": "<a href=\"https://www.facebook...\" target=\"_blank\" class=\"rz-btn-element d-fle...\" style=\"background:linear-gr...\" rel=\"noopener\">"
+    },
+    {
+     "target": ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(2) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+     "html": "<a href=\"https://www.instagra...\" target=\"_blank\" class=\"rz-btn-element d-fle...\" style=\"background:linear-gr...\" rel=\"noopener\">"
+    },
+    {
+     "target": ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(3) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+     "html": "<a href=\"https://www.youtube....\" target=\"_blank\" class=\"rz-btn-element d-fle...\" style=\"background:linear-gr...\" rel=\"noopener\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] .active > .downloadLink[target=\"_blank\"]",
+     "html": "<a data-v-0a34641d=\"\" target=\"_blank\" href=\"https://mcdn.podbean.com/mf/download/cmbz6vrvdbr8jjw4/Crestview_Leads_Episode_30_-_Brannon_Remaklus_Audio_Version61lfa.mp3\" class=\"downloadLink\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(2) > .downloadLink[target=\"_blank\"]",
+     "html": "<a data-v-0a34641d=\"\" target=\"_blank\" href=\"https://mcdn.podbean.com/mf/download/5f6sbj6z9g475rup/Crestview_Leads_Episode_29_-_Mel_Ponder_Audio_Version9z4gc.mp3\" class=\"downloadLink\">"
+    }
+   ],
+   "targets": [
+    ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(1) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+    ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(2) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+    ".header-social-btns > .rz-button-wrap.flex-wrap.rz-element > .align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(3) > .rz-btn-element.no-rz-text-reveal-btn.btn-primary",
+    "iframe[title=\"Crestview Leads Podcast\"] .active > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(2) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(3) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(4) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(5) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(6) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(7) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(8) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(9) > .downloadLink[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(10) > .downloadLink[target=\"_blank\"]",
+    ".align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(1) > .rz-btn-element.no-rz-text-reveal-btn[href=\"index.php\"]",
+    ".align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(2) > .rz-btn-element.no-rz-text-reveal-btn[href=\"index.php\"]",
+    ".align-items-stretch.d-flex[data-aos-duration=\"600\"]:nth-child(3) > .rz-btn-element.no-rz-text-reveal-btn[href=\"index.php\"]",
+    "a[href$=\"#calendar-section\"]",
+    "a[href$=\"#news-section\"]",
+    "a[href$=\"#government-section\"]",
+    "a[href$=\"#media-section\"]"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 22,
+   "examples": [
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] h3 > a[target=\"_blank\"]",
+     "html": "<a title=\"Podcast title:Crestview Leads Podcast\" target=\"_blank\" href=\"https://CrestviewLeads.podbean.com\">Crestview Leads Podcast</a>"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] .info",
+     "html": "<a href=\"javascript:;\" title=\"Info\" class=\"info\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] a[title=\"Podcast Apps\"]",
+     "html": "<a href=\"javascript:;\" title=\"Podcast Apps\" class=\"downloadLink\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] a[title=\"Download\"]",
+     "html": "<a target=\"_blank\" href=\"https://mcdn.podbean.com/mf/download/cmbz6vrvdbr8jjw4/Crestview_Leads_Episode_30_-_Brannon_Remaklus_Audio_Version61lfa.mp3\" title=\"Download\" class=\"downloadLink\">"
+    },
+    {
+     "target": "iframe[title=\"Crestview Leads Podcast\"] .share",
+     "html": "<a href=\"javascript:;\" title=\"Share\" class=\"share\">"
+    }
+   ],
+   "targets": [
+    "iframe[title=\"Crestview Leads Podcast\"] h3 > a[target=\"_blank\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] .info",
+    "iframe[title=\"Crestview Leads Podcast\"] a[title=\"Podcast Apps\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] a[title=\"Download\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] .share",
+    "iframe[title=\"Crestview Leads Podcast\"] .active > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(2) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(3) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(4) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(5) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(6) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(7) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(8) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(9) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "iframe[title=\"Crestview Leads Podcast\"] li:nth-child(10) > .play-button[title=\"Play\"][href=\"javascript:;\"]",
+    "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(16)",
+    "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(17)",
+    "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(18)",
+    "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(19)",
+    "article[data-post=\"397108956\"] > .crt-post-c.crt-post-border > .crt-post-text > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(7)",
+    "article[data-post=\"397108956\"] > .crt-post-c.crt-post-border > .crt-post-text > a[target=\"_blank\"][rel=\"noopener\"]:nth-child(8)",
+    "a[target=\"_blank\"][rel=\"noopener\"]:nth-child(9)"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 3
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 25
+  },
+  {
+   "id": "frame-title-unique",
+   "help": "Frames must have a unique title attribute",
+   "count": 2
+  },
+  {
+   "id": "target-size",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "count": 12
+  }
+ ],
+ "passed_rules": 40,
+ "totals": {
+  "rules_failed": 7,
+  "elements_failed": 59,
+  "critical": 4,
+  "serious": 55
+ },
+ "finished": "2026-12-08T07:14:28.412Z"
+}

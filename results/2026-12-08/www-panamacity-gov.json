@@ -1,0 +1,42 @@
+{
+ "url": "https://www.panamacity.gov",
+ "name": "City of Panama City",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:31.206Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.panamacity.gov/",
+ "title": "Panama City, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "e6b47289091ecfcd3524436d9c29ce0321a58f94437b191d867b16b3642cc150",
+ "html_bytes": 222223,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 49
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:17:38.253Z"
+}

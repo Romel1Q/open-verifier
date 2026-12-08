@@ -1,0 +1,47 @@
+{
+ "url": "https://www.stpete.org",
+ "name": "City of St. Petersburg",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:12:38.875Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.stpete.org/",
+ "title": "City of St. Petersburg",
+ "lang": "en",
+ "html_sha256": "f6fca1681e528f1ff1a579ecbb70a9d4cbe5af79d830ec622393f1b708cafb5f",
+ "html_bytes": 194960,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 2
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 9
+  }
+ ],
+ "passed_rules": 32,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:12:50.758Z"
+}

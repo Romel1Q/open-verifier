@@ -1,0 +1,124 @@
+{
+ "url": "https://www.cityofnsb.com",
+ "name": "City of New Smyrna Beach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:54.870Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.cityofnsb.com/",
+ "title": "New Smyrna Beach, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "c69f9d2bc68ca9b88c15f3c65250ef5390a3a2921c22a88f73d106fc4b5b0527",
+ "html_bytes": 183347,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "iframe[width=\"500\"]",
+     "html": "<iframe src=\"https://www.facebook...\" width=\"500\" height=\"600\" style=\"border:none;overflow...\" scrolling=\"no\" frameborder=\"0\" allowtransparency=\"true\" allow=\"encrypted-media\">"
+    },
+    {
+     "target": "#instagram-embed-0",
+     "html": "<iframe class=\"instagram-media inst...\" id=\"instagram-embed-0\" src=\"https://www.instagra...\" allowtransparency=\"true\" allowfullscreen=\"true\" frameborder=\"0\" height=\"581\" data-instgrm-payload...=\"instagram-media-payl...\" scrolling=\"no\" style"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"500\"]",
+    "#instagram-embed-0"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "#hn_tag_container",
+     "html": "<a id=\"hn_tag_container\" class=\"expanded\" href=\"https://www.hellonation.com/mag/fl/newsmyrnabeach/21931\" aria-label=\"Open HelloNation video magazine for New Smyrna Beach\" style=\"width: 50%; height: 100px;\">"
+    },
+    {
+     "target": "a[aria-label=\"New Smyrna Beach Video Tour\"]",
+     "html": "<a href=\"https://www.elocallink.tv/m/v/Redesign4/?pid=w2wzB5Q3&fp=flnewsm24_wel_rev3_iwd\" target=\"_blank\" aria-label=\"New Smyrna Beach Video Tour\" rel=\"noopener\">"
+    }
+   ],
+   "targets": [
+    "#hn_tag_container",
+    "a[aria-label=\"New Smyrna Beach Video Tour\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"500\"] #u_0_0_Mv",
+     "html": "<a href=\"https://www.facebook.com/cityofnsb?ref=embed_page\" target=\"_blank\" id=\"u_0_0_Mv\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"500\"] #u_0_0_Mv"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 35
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  },
+  {
+   "id": "video-caption",
+   "help": "<video> elements must have captions",
+   "count": 1
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 5,
+  "critical": 0,
+  "serious": 5
+ },
+ "finished": "2026-12-08T07:17:08.868Z"
+}

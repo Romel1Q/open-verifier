@@ -1,0 +1,106 @@
+{
+ "url": "https://indianharbourbeach.org",
+ "name": "City of Indianharbourbeach",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:15:34.322Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://indianharbourbeach.org/",
+ "title": "Indian Harbour Beach, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "573eb58cdbddfb3f39ca4e7bded121d8067c59184e55ea6a21a298cb23f7bb6d",
+ "html_bytes": 122319,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 23,
+   "examples": [
+    {
+     "target": "#signedOutToolbarCreateProfileButton",
+     "html": "<a href=\"/MyAccount/ProfileCreate\" class=\"myConnections\" id=\"signedOutToolbarCreateProfileButton\">Create a Website Account</a>"
+    },
+    {
+     "target": ".welcomeMessage",
+     "html": "<span class=\"welcomeMessage\">- Manage notification subscriptions, save form progress and more. &nbsp;&nbsp;</span>"
+    },
+    {
+     "target": "#loggedOutToolbarSignInButton",
+     "html": "<a href=\"/MyAccount\" class=\"button\" id=\"loggedOutToolbarSignInButton\">Website Sign In</a>"
+    },
+    {
+     "target": "a[aria-label=\"Welcome Opens in new window\"]",
+     "html": "<a aria-label=\"Welcome Opens in new window\" href=\"https://www.elocallink.tv/m/v/Redesign4/?pid=w1wpp6N3&amp;fp=flindhabe23_wel_iwd\" target=\"_blank\" rel=\"noopener\">Welcome</a>"
+    },
+    {
+     "target": "#tourbookchapterlist > li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
+     "html": "<a aria-label=\"Quality Of Life Opens in new window\" href=\"https://www.elocallink.tv/m/v/Redesign4/?pid=w1wpp6N3&amp;fp=flindhabe23_qol_iwd\" target=\"_blank\" rel=\"noopener\">Quality Of Life</a>"
+    }
+   ],
+   "targets": [
+    "#signedOutToolbarCreateProfileButton",
+    ".welcomeMessage",
+    "#loggedOutToolbarSignInButton",
+    "a[aria-label=\"Welcome Opens in new window\"]",
+    "#tourbookchapterlist > li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener\"]",
+    "li:nth-child(3) > a[target=\"_blank\"][rel=\"noopener\"]",
+    "li:nth-child(4) > a[target=\"_blank\"][rel=\"noopener\"]",
+    "li:nth-child(5) > a[target=\"_blank\"][rel=\"noopener\"]",
+    ".QuickLinks.widgetItem:nth-child(1) > .widgetQuickLinksLink[target=\"_blank\"][rel=\"noopener\"]",
+    "a[href$=\"fplmaps.com/\"]",
+    ".QuickLinks.widgetItem:nth-child(3) > .widgetQuickLinksLink.widgetDesc[rel=\"\"]",
+    "a[href$=\"Recreation\"]",
+    "a[href$=\"Building-Department\"]",
+    "a[href$=\"Police-Department\"]",
+    "time[datetime=\"2026-11-29\"]",
+    "time[datetime=\"2026-11-30\"]",
+    "time[datetime=\"2027-01-01\"]",
+    "time[datetime=\"2027-01-02\"]",
+    "a[href=\"/Calendar.aspx?EID=507\"]",
+    "a[href=\"/Calendar.aspx?EID=570\"]",
+    "a[href=\"/Calendar.aspx?EID=546\"]",
+    ".cpBylineTextTS",
+    ".cpBylineTextTS > a"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 12
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 23,
+  "critical": 0,
+  "serious": 23
+ },
+ "finished": "2026-12-08T07:15:48.816Z"
+}

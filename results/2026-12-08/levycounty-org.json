@@ -1,0 +1,84 @@
+{
+ "url": "https://levycounty.org",
+ "name": "Levy County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:31.649Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://levycounty.org/",
+ "title": "Levy County, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "158c653b38b4781b8be284aa760b5e0b4bd04948b35712f35708a6287086695c",
+ "html_bytes": 159317,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"350\"]",
+     "html": "<iframe src=\"https://www.facebook...\" width=\"350\" height=\"450\" style=\"border-width: medium...\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-...\">"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"350\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"350\"] #u_0_0_yd",
+     "html": "<a href=\"https://www.facebook.com/LevyCountyFlorida?ref=embed_page\" target=\"_blank\" id=\"u_0_0_yd\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"350\"] #u_0_0_yd"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 85
+  }
+ ],
+ "passed_rules": 35,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:18:40.223Z"
+}

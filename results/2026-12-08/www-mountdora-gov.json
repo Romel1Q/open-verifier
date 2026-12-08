@@ -1,0 +1,134 @@
+{
+ "url": "https://www.mountdora.gov",
+ "name": "City of Mountdora",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:49.972Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.mountdora.gov/",
+ "title": "Mount Dora, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "c0ccbd8a2dac8874f343a0916b69105f323113618e98a3158d48b809a73583f5",
+ "html_bytes": 191377,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[name=\"fa7c3a7f34c1400f1\"] span",
+     "html": "<span class=\"_56_f _5dzy _5d-0 _3twv _5d-3\" aria-label=\"Verified Page\"></span>"
+    }
+   ],
+   "targets": [
+    "iframe[name=\"fa7c3a7f34c1400f1\"] span"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "a[aria-label=\"Read on... About Santa Tours\"]",
+     "html": "<a href=\"/Calendar.aspx?EID=19475\" class=\"readOn\" style=\"display:block;\" aria-label=\"Read on... About Santa Tours\"><span class=\"visuallyHidden\" data-audioeye-exclude=\"\">Santa Tours </span><span aria-hidden=\"true\">Learn More</span></a>"
+    },
+    {
+     "target": ".readOn[href=\"/Calendar.aspx?EID=18452\"]",
+     "html": "<a href=\"/Calendar.aspx?EID=18452\" class=\"readOn\" style=\"display:block;\" aria-label=\"Read on... About Story Birds Story Time\"><span class=\"visuallyHidden\" data-audioeye-exclude=\"\">Story Birds Story Time </span><span aria-hidden=\"true\">Learn"
+    },
+    {
+     "target": ".readOn[href=\"/Calendar.aspx?EID=17971\"]",
+     "html": "<a href=\"/Calendar.aspx?EID=17971\" class=\"readOn\" style=\"display:block;\" aria-label=\"Read on... About Coloring for Adults\"><span class=\"visuallyHidden\" data-audioeye-exclude=\"\">Coloring for Adults</span><span aria-hidden=\"true\">Learn More</"
+    },
+    {
+     "target": "#calendarViewAll39232eac-cf85-40ce-8146-220b3282b157",
+     "html": "<a id=\"calendarViewAll39232eac-cf85-40ce-8146-220b3282b157\" class=\"widgetViewAll alignRight\" style=\"\" href=\"/calendar.aspx?CID=41,26,53,40,24,46,22,23\" aria-label=\"View All Calendar Events\">View All Events</a>"
+    }
+   ],
+   "targets": [
+    "a[aria-label=\"Read on... About Santa Tours\"]",
+    ".readOn[href=\"/Calendar.aspx?EID=18452\"]",
+    ".readOn[href=\"/Calendar.aspx?EID=17971\"]",
+    "#calendarViewAll39232eac-cf85-40ce-8146-220b3282b157"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "iframe[name=\"fa7c3a7f34c1400f1\"] #u_0_1_wK",
+     "html": "<a href=\"https://www.facebook.com/CityofMountDora?ref=embed_page\" target=\"_blank\" id=\"u_0_1_wK\"></a>"
+    },
+    {
+     "target": "iframe[name=\"fa7c3a7f34c1400f1\"] .lfloat._3-8_",
+     "html": "<a class=\"_3-8_ lfloat\" href=\"https://www.facebook.com/91444019466?ref=embed_page\" target=\"_blank\"></a>"
+    }
+   ],
+   "targets": [
+    "iframe[name=\"fa7c3a7f34c1400f1\"] #u_0_1_wK",
+    "iframe[name=\"fa7c3a7f34c1400f1\"] .lfloat._3-8_"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 87
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 37,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 7,
+  "critical": 0,
+  "serious": 7
+ },
+ "finished": "2026-12-08T07:16:58.468Z"
+}

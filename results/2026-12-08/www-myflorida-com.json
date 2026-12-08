@@ -1,0 +1,47 @@
+{
+ "url": "https://www.myflorida.com",
+ "name": "MyFlorida.com (state portal)",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:10:44.021Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.myflorida.gov/",
+ "title": "MyFlorida.com - The Official Portal of the State of Florida - MyFlorida",
+ "lang": "en",
+ "html_sha256": "a948f47bc3a8a59ec4b66e1f796ee4250ac9ac3618b98e6d37e285afc96836a6",
+ "html_bytes": 33920,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 1
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 2
+  }
+ ],
+ "passed_rules": 25,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:10:48.466Z"
+}

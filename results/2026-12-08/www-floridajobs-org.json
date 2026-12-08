@@ -1,0 +1,77 @@
+{
+ "url": "https://www.floridajobs.org",
+ "name": "FloridaCommerce (unemployment)",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:07.287Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://www.floridajobs.org/",
+ "title": "",
+ "lang": "",
+ "html_sha256": "596c39645ff2dc78fc56641de69d1b19fcefbabc35e9d497bfb08029b789583e",
+ "html_bytes": 263,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "document-title",
+   "impact": "serious",
+   "help": "Documents must have <title> element to aid in navigation",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag242"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "html",
+     "html": "<html><head></head><body>\n<h1>The request is blocked.</h1>\n<br>\n<p>If submitting a service request related this response, please copy and paste the reference ID below.</p>\n<br>\n<br>\n20261208T071109Z-17f8f7468b88j9qfhC1FTY3ew80000000ugg00000"
+    }
+   ],
+   "targets": [
+    "html"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "html",
+     "html": "<html><head></head><body>\n<h1>The request is blocked.</h1>\n<br>\n<p>If submitting a service request related this response, please copy and paste the reference ID below.</p>\n<br>\n<br>\n20261208T071109Z-17f8f7468b88j9qfhC1FTY3ew80000000ugg00000"
+    }
+   ],
+   "targets": [
+    "html"
+   ]
+  }
+ ],
+ "needs_review": [],
+ "passed_rules": 2,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 2,
+  "critical": 0,
+  "serious": 2
+ },
+ "finished": "2026-12-08T07:11:10.545Z"
+}

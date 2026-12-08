@@ -1,0 +1,98 @@
+{
+ "url": "https://cityofmarianna.com",
+ "name": "City of Marianna",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:29.833Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://cityofmarianna.com/",
+ "title": "Marianna, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "cb9dc6b95dac22af5eb109e2b0573d93b54a2a192c9a17c94e63317c5b597ca7",
+ "html_bytes": 161569,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 20,
+   "examples": [
+    {
+     "target": "#signedOutToolbarCreateProfileButton",
+     "html": "<a href=\"/MyAccount/ProfileCreate\" class=\"myConnections\" id=\"signedOutToolbarCreateProfileButton\">Create a Website Account</a>"
+    },
+    {
+     "target": ".alignWrapper:nth-child(2) > span",
+     "html": "<span style=\"font-size: 12pt;\">"
+    },
+    {
+     "target": "iframe[width=\"100%\"] .state-chart-container:nth-child(1) > .state-chart > .half-content:nth-child(2) > .bg-danger.state-chart-content > h3",
+     "html": "<h3>\n\t\t\t\t\t\t\tJobs Year Over Year Change\n\t\t\t\t\t\t\t</h3>"
+    },
+    {
+     "target": "iframe[width=\"100%\"] .state-chart-container:nth-child(1) > .state-chart > .half-content:nth-child(3) > .bg-danger.state-chart-content > h3",
+     "html": "<h3>\n\t\t\t\t\t\t\tGrowth Rate\n\t\t\t\t\t\t\t</h3>"
+    },
+    {
+     "target": "iframe[width=\"100%\"] a[data-target=\"#job-growth-rate-heatModal\"]",
+     "html": "<a href=\"#\" data-toggle=\"modal\" role=\"button\" data-target=\"#job-growth-rate-heatModal\" class=\"btn btn-block btn-sm btn-warning\" style=\"margin-bottom: .5em;\">View Statewide Heat Map</a>"
+    }
+   ],
+   "targets": [
+    "#signedOutToolbarCreateProfileButton",
+    ".alignWrapper:nth-child(2) > span",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(1) > .state-chart > .half-content:nth-child(2) > .bg-danger.state-chart-content > h3",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(1) > .state-chart > .half-content:nth-child(3) > .bg-danger.state-chart-content > h3",
+    "iframe[width=\"100%\"] a[data-target=\"#job-growth-rate-heatModal\"]",
+    "iframe[width=\"100%\"] .half-content:nth-child(5) > .bg-info.state-chart-content > h3",
+    "iframe[width=\"100%\"] .half-content:nth-child(5) > .bg-info.state-chart-content > h1",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(2) > .state-chart > .bg-danger.state-chart-content:nth-child(2) > h3",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(2) > .state-chart > .bg-2030.state-chart-content > h3",
+    "iframe[width=\"100%\"] .bg-danger.state-chart-content:nth-child(4) > h3",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(3) > .state-chart > .half-content:nth-child(2) > .bg-danger.state-chart-content > h3",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(3) > .state-chart > .half-content:nth-child(3) > .bg-danger.state-chart-content > h3",
+    "iframe[width=\"100%\"] a[data-target=\"#fsa-english-grade-3-heatModal\"]",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(3) > .state-chart > .bg-2030.state-chart-content > h3",
+    "iframe[width=\"100%\"] .btn-info",
+    "iframe[width=\"100%\"] .state-chart-container:nth-child(4) > .state-chart > .bg-danger.state-chart-content > h3",
+    "iframe[width=\"100%\"] .bg-success > h1 > a[data-target=\"#open-jobsModal\"][href=\"#\"][data-toggle=\"modal\"]",
+    "iframe[width=\"100%\"] .bg-success > h3",
+    "iframe[width=\"100%\"] .state-chart > .bg-info.state-chart-content > h1",
+    "iframe[width=\"100%\"] .state-chart > .bg-info.state-chart-content > h3"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 20
+  }
+ ],
+ "passed_rules": 37,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 20,
+  "critical": 0,
+  "serious": 20
+ },
+ "finished": "2026-12-08T07:16:37.407Z"
+}

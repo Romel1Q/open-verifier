@@ -1,0 +1,149 @@
+{
+ "url": "https://www.opalockafl.gov",
+ "name": "City of Opa-locka",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:17:21.471Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.opalockafl.gov/",
+ "title": "Opa-Locka, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "c5a67e50487080183bfe5f15923c72e05561509d19336d60204c85e631196e8e",
+ "html_bytes": 178008,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"500\"]",
+     "html": "<iframe src=\"https://www.facebook...\" width=\"500\" height=\"478\" style=\"border-width: medium...\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-...\">"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"500\"]"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": ".fancyButton96",
+     "html": "<a href=\"https://opalockafl.gov/420/Parks-Recreation\" target=\"_blank\" class=\"fancyButton fancyButton96 \" aria-label=\"Parks & Recreation Parques y recreación   Opens in new window\" rel=\"noopener\">"
+    },
+    {
+     "target": ".fancyButton104",
+     "html": "<a href=\"/385/Your-City-at-Work\" target=\"_blank\" class=\"fancyButton fancyButton104 \" aria-label=\"Your City at Work Tu ciudad en el trabajo   Opens in new window\" rel=\"noopener\">"
+    },
+    {
+     "target": ".fancyButton108",
+     "html": "<a href=\"/calendar.aspx\" target=\"_blank\" class=\"fancyButton fancyButton108 \" aria-label=\"Events Eventos &nbsp; Opens in new window\" rel=\"noopener\">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><span class=\"textStyle1\">Events</span><span class=\"text"
+    },
+    {
+     "target": ".fancyButton107",
+     "html": "<a href=\"/Jobs.aspx\" target=\"_blank\" class=\"fancyButton fancyButton107 \" aria-label=\"Employment Empleo &nbsp; Opens in new window\" rel=\"noopener\">\n\t\t<span>\n\t\t\t<span><span class=\"text\"><span class=\"textStyle1\">Employment</span><span class=\"t"
+    },
+    {
+     "target": ".fancyButton106",
+     "html": "<a href=\"/324/Build-Better-Opa-locka\" target=\"_blank\" class=\"fancyButton fancyButton106 \" aria-label=\"Text My Gov Envía un Mensaje a Mi Gobierno   Opens in new window\" rel=\"noopener\">"
+    }
+   ],
+   "targets": [
+    ".fancyButton96",
+    ".fancyButton104",
+    ".fancyButton108",
+    ".fancyButton107",
+    ".fancyButton106"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "examples": [
+    {
+     "target": ".slide1.clone[data-index=\"1\"] > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=243\" target=\"_self\"><img class=\"media\" src=\"https://www.opalockafl.gov/ImageRepository/Document?documentID=5604\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide0.widgetItem[data-index=\"0\"]:nth-child(2) > a[href=\"/CivicAlerts.aspx?AID=244\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=244\" target=\"_self\"><img class=\"media\" src=\"/ImageRepository/Document?documentID=5605\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide1.widgetItem[data-index=\"1\"]:nth-child(3) > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=243\" target=\"_self\"><img class=\"media\" src=\"https://www.opalockafl.gov/ImageRepository/Document?documentID=5604\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide0.clone[data-index=\"0\"] > a[href=\"/CivicAlerts.aspx?AID=244\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=244\" target=\"_self\"><img class=\"media\" src=\"/ImageRepository/Document?documentID=5605\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": "iframe[width=\"500\"] #u_0_0_0v",
+     "html": "<a href=\"https://www.facebook.com/opalockafl?ref=embed_page\" target=\"_blank\" id=\"u_0_0_0v\"></a>"
+    }
+   ],
+   "targets": [
+    ".slide1.clone[data-index=\"1\"] > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]",
+    ".slide0.widgetItem[data-index=\"0\"]:nth-child(2) > a[href=\"/CivicAlerts.aspx?AID=244\"][target=\"_self\"]",
+    ".slide1.widgetItem[data-index=\"1\"]:nth-child(3) > a[href=\"/CivicAlerts.aspx?AID=243\"][target=\"_self\"]",
+    ".slide0.clone[data-index=\"0\"] > a[href=\"/CivicAlerts.aspx?AID=244\"][target=\"_self\"]",
+    "iframe[width=\"500\"] #u_0_0_0v"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 68
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 37,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 11,
+  "critical": 0,
+  "serious": 11
+ },
+ "finished": "2026-12-08T07:17:29.176Z"
+}

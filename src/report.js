@@ -9,6 +9,7 @@ if (!dir) { console.error("Usage: node src/report.js results/<run>"); process.ex
 
 // Who each common failure hurts, in plain words.
 const PLAIN = {
+  "label-content-name-mismatch": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see.",
   "color-contrast": "Text is too faint against its background, so people with low vision or color blindness can't read it.",
   "image-alt": "Images have no text description, so blind people using screen readers don't know what they show.",
   "link-name": "Links have no readable name, so a screen reader announces just \"link\" with no destination.",
@@ -44,6 +45,9 @@ const PLAIN = {
 const summary = JSON.parse(fs.readFileSync(path.join(dir, "summary.json"), "utf8"));
 const recs = summary.sites.map(s => JSON.parse(fs.readFileSync(path.join(dir, s.file), "utf8")));
 const scanned = recs.filter(r => r.status === "scanned");
+// WCAG 2.1 AA is the legal standard in the DOJ ADA Title II web rule; WCAG 2.2-only rules are reported separately.
+const only21 = r => { const vs = r.violations.filter(v => { const lv = v.wcag.filter(t => /^wcag2\d?a+$/.test(t)); return !(lv.length && lv.every(t => t.startsWith("wcag22"))); }); return { ...r, violations: vs, totals: { ...r.totals, elements_failed: vs.reduce((a, v) => a + v.count, 0) } }; };
+const scanned21 = scanned.map(only21);
 const groups = [...new Set(recs.map(r => r.group))];
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 
@@ -67,6 +71,8 @@ const out = {
   run: summary.run, axe_core: summary.axe_core, browser: summary.browser,
   targets: summary.targets, scanned: scanned.length, blocked: summary.blocked, errors: summary.errors,
   overall: stats(scanned),
+  overall_wcag21: stats(scanned21),
+  by_group_wcag21: Object.fromEntries(groups.map(g => [g, stats(scanned21.filter(r => r.group === g))])),
   by_group: Object.fromEntries(groups.map(g => [g, stats(scanned.filter(r => r.group === g))])),
   pages: recs.map(r => ({ name: r.name, url: r.url, group: r.group, status: r.status, note: r.note || "",
     rules_failed: r.totals ? r.totals.rules_failed : null, elements_failed: r.totals ? r.totals.elements_failed : null,
@@ -78,7 +84,10 @@ fs.writeFileSync(path.join(dir, "findings.json"), JSON.stringify(out, null, 1));
 const L = [];
 L.push(`# Open Verifier findings: ${summary.run}`, "");
 L.push(`Automated WCAG 2.2 A/AA check of ${summary.targets} public pages (${scanned.length} scanned, ${summary.blocked} blocked by bot checks, ${summary.errors} unreachable). Engine: axe-core ${summary.axe_core} in ${summary.browser}.`, "");
-L.push(`**Overall:** ${out.overall.with_any_pct}% of scanned pages had at least one failure; ${out.overall.with_serious_pct}% had a serious or critical one. ${out.overall.elements_failed} failing elements in total (median ${out.overall.median_elements} per page).`, "");
+L.push(`**WCAG 2.1 AA (the ADA Title II legal standard):** ${out.overall_wcag21.with_any_pct}% of scanned pages had at least one failure.`, "");
+for (const g of groups) { const s21 = out.by_group_wcag21[g]; if (s21.pages) L.push(`- ${g}: ${s21.with_any_pct}% of ${s21.pages} pages`); }
+L.push("");
+L.push(`**Including WCAG 2.2 rules:** ${out.overall.with_any_pct}% of scanned pages had at least one failure; ${out.overall.with_serious_pct}% had a serious or critical one. ${out.overall.elements_failed} failing elements in total (median ${out.overall.median_elements} per page).`, "");
 for (const g of groups) { const s = out.by_group[g]; if (!s.pages) continue;
   L.push(`## ${g}`, "", `${s.pages} pages scanned. ${s.with_any_pct}% had at least one failure; ${s.with_serious_pct}% had a serious or critical one. Median ${s.median_elements} failing elements per page.`, "");
   L.push("| Most common failure | Pages | Who it hurts |", "|---|---:|---|");

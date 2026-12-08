@@ -1,0 +1,118 @@
+{
+ "url": "https://www.ssa.gov",
+ "name": "Social Security",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:01.994Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.ssa.gov/",
+ "title": "The United States Social Security Administration",
+ "lang": "en",
+ "html_sha256": "0991ef9457f3db3e8ef0306f4888babf363c409b60ceeb2e7d54fb542cbadcc8",
+ "html_bytes": 165205,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 10,
+   "examples": [
+    {
+     "target": "div[data-slick-index=\"-2\"]",
+     "html": "<div class=\"slick__slide slide slide--3 slick-slide slick-cloned\" data-slick-index=\"-2\" id=\"\" aria-hidden=\"true\" style=\"width: 568px;\" tabindex=\"-1\">"
+    },
+    {
+     "target": "div[data-slick-index=\"-1\"]",
+     "html": "<div class=\"slick__slide slide slide--4 slick-slide slick-cloned\" data-slick-index=\"-1\" id=\"\" aria-hidden=\"true\" style=\"width: 568px;\" tabindex=\"-1\">"
+    },
+    {
+     "target": "div[data-slick-index=\"2\"]",
+     "html": "<div class=\"slick__slide slide slide--2 slick-slide\" data-slick-index=\"2\" aria-hidden=\"true\" style=\"width: 568px;\" tabindex=\"-1\">"
+    },
+    {
+     "target": "div[data-slick-index=\"3\"]",
+     "html": "<div class=\"slick__slide slide slide--3 slick-slide\" data-slick-index=\"3\" aria-hidden=\"true\" style=\"width: 568px;\" tabindex=\"-1\">"
+    },
+    {
+     "target": "div[data-slick-index=\"4\"]",
+     "html": "<div class=\"slick__slide slide slide--4 slick-slide\" data-slick-index=\"4\" aria-hidden=\"true\" style=\"width: 568px;\" tabindex=\"-1\">"
+    }
+   ],
+   "targets": [
+    "div[data-slick-index=\"-2\"]",
+    "div[data-slick-index=\"-1\"]",
+    "div[data-slick-index=\"2\"]",
+    "div[data-slick-index=\"3\"]",
+    "div[data-slick-index=\"4\"]",
+    "div[data-slick-index=\"5\"]",
+    "div[data-slick-index=\"6\"]",
+    "div[data-slick-index=\"7\"]",
+    "div[data-slick-index=\"8\"]",
+    "div[data-slick-index=\"9\"]"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".usa-logo__text",
+     "html": "<a class=\"usa-logo__text ssa-logo__text\" href=\"/\" accesskey=\"1\" title=\"Social Security Administration\" aria-label=\"Home\" data-once=\"same-tab-links\">"
+    }
+   ],
+   "targets": [
+    ".usa-logo__text"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "aria-prohibited-attr",
+   "help": "Elements must only use permitted ARIA attributes",
+   "count": 1
+  },
+  {
+   "id": "aria-valid-attr-value",
+   "help": "ARIA attributes must conform to valid values",
+   "count": 5
+  },
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 57
+  }
+ ],
+ "passed_rules": 30,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 11,
+  "critical": 0,
+  "serious": 11
+ },
+ "finished": "2026-12-08T07:10:06.619Z"
+}

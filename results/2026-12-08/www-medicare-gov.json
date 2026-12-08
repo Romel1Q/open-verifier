@@ -1,0 +1,108 @@
+{
+ "url": "https://www.medicare.gov",
+ "name": "Medicare",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:08.664Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.medicare.gov/",
+ "title": "Welcome to Medicare | Medicare",
+ "lang": "en",
+ "html_sha256": "65548b2d3cc1a775b7281dfbc971059db6ac7c383f2bd55b79231e8da7fb2d4a",
+ "html_bytes": 173269,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[height=\"100%\"]",
+     "html": "<iframe data-src=\"https://surveys.cms....\" width=\"100%\" height=\"100%\" frameborder=\"0\" name=\"survey-iframe-SI_6tb...\" data-name=\"embedded-iframe-SI_6...\" allow=\"local-network-access\" style=\"border-radius: 24px;...\">"
+    }
+   ],
+   "targets": [
+    "iframe[height=\"100%\"]"
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[height=\"100%\"] #Logo > img",
+     "html": "<img src=\"https://surveys.CMS.gov/CP/Graphic.php?IM=IM_6LuMFxFgSAiNztx\" data-image-state=\"ready\">"
+    }
+   ],
+   "targets": [
+    "iframe[height=\"100%\"] #Logo > img"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "a[aria-labelledby=\"feature-card-title-block-3086\"]",
+     "html": "<a class=\"ds-c-button feature-card__cta-link \" href=\"/providers-services/coordinating-care/support-chronic-health-conditions-access\" aria-describedby=\"feature-card-summary-block-3086\" aria-labelledby=\"feature-card-title-block-3086\" data-lis"
+    },
+    {
+     "target": "a[href$=\"weight-loss-drugs\"]",
+     "html": "<a class=\"ds-c-button feature-card__cta-link \" href=\"/coverage/weight-loss-drugs\" aria-describedby=\"feature-card-summary-block-6161\" aria-labelledby=\"feature-card-title-block-6161\" data-listener-attached=\"true\" data-once=\"feature-card-cta-l"
+    }
+   ],
+   "targets": [
+    "a[aria-labelledby=\"feature-card-title-block-3086\"]",
+    "a[href$=\"weight-loss-drugs\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 23
+  }
+ ],
+ "passed_rules": 36,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 4,
+  "critical": 1,
+  "serious": 3
+ },
+ "finished": "2026-12-08T07:10:27.402Z"
+}

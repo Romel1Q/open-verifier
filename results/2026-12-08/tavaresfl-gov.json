@@ -1,0 +1,111 @@
+{
+ "url": "https://tavaresfl.gov",
+ "name": "City of Tavares",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:18:04.827Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://tavaresfl.gov/",
+ "title": "Tavares, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "462d3fbf551d634cc9915b6f912718396ef98a1eb97fc91e13a0b5a8129640b7",
+ "html_bytes": 182236,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#splashCard",
+     "html": "<a id=\"splashCard\" href=\"https://www.tavaresf...\" aria-label=\"Splash Park: Closed ...\" style=\"display: flex; margi...\" title=\"Closed December 8–9 ...\">"
+    }
+   ],
+   "targets": [
+    "#splashCard"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 7,
+   "examples": [
+    {
+     "target": ".slide4 > a[href=\"/CivicAlerts.aspx?AID=1156\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=1156\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=9526\" alt=\"\" data-delayed-imag"
+    },
+    {
+     "target": ".slide5 > a[href=\"/CivicAlerts.aspx?AID=1155\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=1155\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=9523\" alt=\"\" data-delayed-imag"
+    },
+    {
+     "target": ".slide6.widgetItem[data-index=\"6\"]:nth-child(10) > a[href=\"/CivicAlerts.aspx?AID=1154\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=1154\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=9522\" alt=\"\" data-delayed-imag"
+    },
+    {
+     "target": ".slide7.widgetItem[data-index=\"7\"]:nth-child(11) > a[href=\"/CivicAlerts.aspx?AID=1153\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=1153\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=9519\" alt=\"\" data-delayed-imag"
+    },
+    {
+     "target": ".slide8.widgetItem[data-index=\"8\"]:nth-child(12) > a[href=\"/CivicAlerts.aspx?AID=1152\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=1152\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=9516\" alt=\"\" data-delayed-imag"
+    }
+   ],
+   "targets": [
+    ".slide4 > a[href=\"/CivicAlerts.aspx?AID=1156\"][target=\"_self\"]",
+    ".slide5 > a[href=\"/CivicAlerts.aspx?AID=1155\"][target=\"_self\"]",
+    ".slide6.widgetItem[data-index=\"6\"]:nth-child(10) > a[href=\"/CivicAlerts.aspx?AID=1154\"][target=\"_self\"]",
+    ".slide7.widgetItem[data-index=\"7\"]:nth-child(11) > a[href=\"/CivicAlerts.aspx?AID=1153\"][target=\"_self\"]",
+    ".slide8.widgetItem[data-index=\"8\"]:nth-child(12) > a[href=\"/CivicAlerts.aspx?AID=1152\"][target=\"_self\"]",
+    ".slide1.clone[data-index=\"1\"] > a[href=\"/CivicAlerts.aspx?AID=1163\"][target=\"_self\"]",
+    ".slide2.clone[data-index=\"2\"] > a[href=\"/CivicAlerts.aspx?AID=1162\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 60
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 31,
+ "totals": {
+  "rules_failed": 2,
+  "elements_failed": 8,
+  "critical": 0,
+  "serious": 8
+ },
+ "finished": "2026-12-08T07:18:11.707Z"
+}

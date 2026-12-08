@@ -1,0 +1,63 @@
+{
+ "url": "https://delandfl.gov",
+ "name": "City of Deland",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:31.707Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://delandfl.gov/",
+ "title": "DeLand, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "9e1973a033d7ba3fe0acc667fd0e1ded31fcfa738039a16aec04526942f3efd2",
+ "html_bytes": 208687,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "#tabBtn72f48d87-c737-40be-965d-8a0c200d3180_1",
+     "html": "<a href=\"#tab72f48d87-c737-40be-965d-8a0c200d3180_1\" class=\"tabButton\" id=\"tabBtn72f48d87-c737-40be-965d-8a0c200d3180_1\" role=\"tab\" aria-controls=\"tab72f48d87-c737-40be-965d-8a0c200d3180_1\" aria-selected=\"false\" tabindex=\"-1\" style=\"height:"
+    }
+   ],
+   "targets": [
+    "#tabBtn72f48d87-c737-40be-965d-8a0c200d3180_1"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 23
+  }
+ ],
+ "passed_rules": 34,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 1,
+  "critical": 1,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:14:38.236Z"
+}

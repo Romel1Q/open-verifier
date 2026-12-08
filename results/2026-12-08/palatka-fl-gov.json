@@ -1,0 +1,154 @@
+{
+ "url": "https://palatka-fl.gov",
+ "name": "City of Palatka",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:12:54.958Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://palatka-fl.gov/",
+ "title": "Palatka, FL - Official Website | Official Website",
+ "lang": "en",
+ "html_sha256": "f567c247d9147026221e6360916df02b527f2e0527b373d63810076a9ca91014",
+ "html_bytes": 184580,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"100%\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=DUcehfRBfXo\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Palatka City Commission Meeting October 26"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"100%\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"100%\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vflset/en_"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"100%\"] #movie_player"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"100%\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"100%\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink",
+     "html": "<img src=\"/ImageRepository/Doc...\" class=\"graphicButtonLink\" onmouseover=\"this.src='/ImageRepo...\" onmouseout=\"this.src='/ImageRepo...\" onfocus=\"this.src='/ImageRepo...\" onblur=\"this.src='/ImageRepo...\">"
+    }
+   ],
+   "targets": [
+    ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"] > .graphicButtonLink"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+     "html": "<a class=\"widgetDesc widgetGraphicLinksLink\" href=\"https://library.municode.com/fl/palatka/codes/code_of_ordinances\" target=\"_self\">"
+    },
+    {
+     "target": "iframe[width=\"370\"] #u_0_0_yU",
+     "html": "<a href=\"https://www.facebook.com/PalatkaCity?ref=embed_page\" target=\"_blank\" id=\"u_0_0_yU\"></a>"
+    }
+   ],
+   "targets": [
+    ".col1.col:nth-child(2) > ul > .GraphicLinks.widgetItem > .widgetGraphicLinksLink.widgetDesc[target=\"_self\"]",
+    "iframe[width=\"370\"] #u_0_0_yU"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 64
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 37,
+ "totals": {
+  "rules_failed": 5,
+  "elements_failed": 6,
+  "critical": 3,
+  "serious": 3
+ },
+ "finished": "2026-12-08T07:13:02.816Z"
+}

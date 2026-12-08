@@ -1,0 +1,28 @@
+{
+ "url": "https://www.claycountygov.com",
+ "name": "Clay County",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:12:06.059Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 403,
+ "final_url": "https://www.claycountygov.com/",
+ "title": "Access Denied",
+ "lang": "",
+ "html_sha256": "6aed7511ccc346121098f5fc9522078644cfe37183f72b13855e034178dff01b",
+ "html_bytes": 313,
+ "status": "blocked",
+ "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+ "finished": "2026-12-08T07:12:09.090Z"
+}

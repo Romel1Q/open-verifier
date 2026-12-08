@@ -1,0 +1,225 @@
+{
+ "url": "https://www.miamigardens-fl.gov",
+ "name": "City of Miami Gardens",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:16:39.439Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.miamigardens-fl.gov/",
+ "title": "Miami Gardens, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "286bb391727ba15d0e772af3fdb22b82e5df5cb9bdeaf9a461630a91cbc7d286",
+ "html_bytes": 196255,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"60%\"] .ytmVideoInfoVideoTitle",
+     "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=ooxhpuKZd6Q\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">Discover Miami Gardens! It's Where You Wan"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"60%\"] .ytmVideoInfoVideoTitle"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "examples": [
+    {
+     "target": "iframe[width=\"60%\"] #movie_player",
+     "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-large-width-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/4478f82b/player_embed_tcl.vfls"
+    },
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] ._5d-0",
+     "html": "<span class=\"_56_f _5dzy _5d-0 _3twv _5d-3\" aria-label=\"Verified Page\"></span>"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"60%\"] #movie_player",
+    "iframe[name=\"ff948d4d22b08094a\"] ._5d-0"
+   ]
+  },
+  {
+   "id": "aria-required-children",
+   "impact": "critical",
+   "help": "Certain ARIA roles must contain particular children",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] div[role=\"feed\"]",
+     "html": "<div role=\"feed\">"
+    }
+   ],
+   "targets": [
+    "iframe[name=\"ff948d4d22b08094a\"] div[role=\"feed\"]"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[width=\"60%\"] .ytmVideoInfoChannelAvatar",
+     "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"backgr"
+    }
+   ],
+   "targets": [
+    "iframe[width=\"60%\"] .ytmVideoInfoChannelAvatar"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] abbr[data-utime=\"1796699425\"] > .timestampContent",
+     "html": "<span class=\"timestampContent\">4 hours ago</span>"
+    }
+   ],
+   "targets": [
+    "iframe[name=\"ff948d4d22b08094a\"] abbr[data-utime=\"1796699425\"] > .timestampContent"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 11,
+   "examples": [
+    {
+     "target": ".slide1.clone[data-index=\"1\"]:nth-child(7) > a[target=\"_self\"]",
+     "html": "<a href=\"/956/City-University-Partnership\" target=\"_self\">"
+    },
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] #u_0_1f_q4",
+     "html": "<a href=\"https://www.facebook.com/miamigardensfl?ref=embed_page\" target=\"_blank\" id=\"u_0_1f_q4\"></a>"
+    },
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] .lfloat._3-8_[target=\"_blank\"]",
+     "html": "<a class=\"_3-8_ lfloat\" href=\"https://www.facebook.com/273679976095794?ref=embed_page\" target=\"_blank\"></a>"
+    },
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] #u_0_8_d\\+ > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+     "html": "<a href=\"/miamigardensfl/posts/1468748635445970?ref=embed_page\" target=\"_blank\"><i class=\"img sp_A-7glCx6RHP sx_46fc04\"></i></a>"
+    },
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] #u_0_9_Gj > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > ._2p_a._3x-2[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > div[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > .mtm > ._2l7q > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.facebook.com/photo.php?fbid=1468407208813446&set=a.149728327348014&type=3&ref=embed_page\" target=\"_blank\">"
+    }
+   ],
+   "targets": [
+    ".slide1.clone[data-index=\"1\"]:nth-child(7) > a[target=\"_self\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_1f_q4",
+    "iframe[name=\"ff948d4d22b08094a\"] .lfloat._3-8_[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_8_d\\+ > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_9_Gj > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > ._2p_a._3x-2[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > div[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > .mtm > ._2l7q > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_9_Gj > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(2) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_6_fe > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_a_81 > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > ._2p_a._3x-2[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > div[data-ft=\"{\\\"tn\\\":\\\"H\\\"}\"] > .mtm > ._2l7q > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_a_81 > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(2) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_7_v7 > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._302 > span > a[target=\"_blank\"]",
+    "iframe[name=\"ff27fcc6c196da2ad\"] #u_0_1_OL"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": "iframe[name=\"ff948d4d22b08094a\"] #u_0_8_d\\+ > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._3dp._29k > div > ._6a > ._6b._6a:nth-child(2) > ._39g5[target=\"_blank\"]",
+     "html": "<a href=\"/miamigardensfl/posts/1468748635445970?ref=embed_page\" target=\"_blank\" class=\"_39g5\"><abbr data-utime=\"1796699425\" data-tooltip-content=\"Monday, December 7, 2026 at 7:10 PM\" data-hover=\"tooltip\" class=\"timestamp\"><span class=\"times"
+    }
+   ],
+   "targets": [
+    "iframe[name=\"ff948d4d22b08094a\"] #u_0_8_d\\+ > ._5pcr.userContentWrapper[data-ft=\"{\\\"tn\\\":\\\"-R\\\"}\"] > ._1dwg._1w_m._q7o > div:nth-child(3) > .l_c3pyo2v0u._5eit._4d-l > ._3dp._29k > div > ._6a > ._6b._6a:nth-child(2) > ._39g5[target=\"_blank\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 68
+  },
+  {
+   "id": "frame-title-unique",
+   "help": "Frames must have a unique title attribute",
+   "count": 2
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 39,
+ "totals": {
+  "rules_failed": 7,
+  "elements_failed": 18,
+  "critical": 3,
+  "serious": 15
+ },
+ "finished": "2026-12-08T07:16:47.912Z"
+}

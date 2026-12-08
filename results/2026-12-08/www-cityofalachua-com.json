@@ -1,0 +1,86 @@
+{
+ "url": "https://www.cityofalachua.com",
+ "name": "City of Alachua",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:13:29.077Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.cityofalachua.com/",
+ "title": "Alachua, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "61ab9d3ba8c8b5aff5ad51ca98b59743cdb591d80086553862fa52289ab8b3d7",
+ "html_bytes": 255323,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 8,
+   "examples": [
+    {
+     "target": "#\\38 60",
+     "html": "<a class=\"MuiButtonBase-root M...\" tabindex=\"0\" href=\"https://alachuafl.po...\" role=\"button\" id=\"860\" data-date=\"2026-11-10T18:00:00Z\" data-id=\"860\" aria-labelledby=\"eventListRow-860-tit...\" aria-describedby=\"eventListRow-860-dat...\" target"
+    },
+    {
+     "target": "#\\38 01",
+     "html": "<a class=\"MuiButtonBase-root M...\" tabindex=\"0\" href=\"https://alachuafl.po...\" role=\"button\" id=\"801\" data-date=\"2026-11-23T18:00:00Z\" data-id=\"801\" aria-labelledby=\"eventListRow-801-tit...\" aria-describedby=\"eventListRow-801-dat...\" target"
+    },
+    {
+     "target": "#\\38 73",
+     "html": "<a class=\"MuiButtonBase-root M...\" tabindex=\"0\" href=\"https://alachuafl.po...\" role=\"button\" id=\"873\" data-date=\"2026-12-07T17:00:00Z\" data-id=\"873\" aria-labelledby=\"eventListRow-873-tit...\" aria-describedby=\"eventListRow-873-dat...\" target"
+    },
+    {
+     "target": "#\\38 61",
+     "html": "<a class=\"MuiButtonBase-root M...\" tabindex=\"0\" href=\"https://alachuafl.po...\" role=\"button\" id=\"861\" data-date=\"2026-12-08T18:00:00Z\" data-id=\"861\" aria-labelledby=\"eventListRow-861-tit...\" aria-describedby=\"eventListRow-861-dat...\" target"
+    },
+    {
+     "target": "#\\39 91",
+     "html": "<a class=\"MuiButtonBase-root M...\" tabindex=\"0\" href=\"https://alachuafl.po...\" role=\"button\" id=\"991\" data-date=\"2026-12-09T13:30:00Z\" data-id=\"991\" aria-labelledby=\"eventListRow-991-tit...\" aria-describedby=\"eventListRow-991-dat...\" target"
+    }
+   ],
+   "targets": [
+    "#\\38 60",
+    "#\\38 01",
+    "#\\38 73",
+    "#\\38 61",
+    "#\\39 91",
+    "#\\37 89",
+    "#\\38 87",
+    "#\\38 91"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 24
+  }
+ ],
+ "passed_rules": 33,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 8,
+  "critical": 0,
+  "serious": 8
+ },
+ "finished": "2026-12-08T07:13:36.045Z"
+}

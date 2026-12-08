@@ -1,0 +1,2094 @@
+{
+ "run": "2026-12-08",
+ "axe_core": "4.14.1",
+ "browser": "Chrome 158.0.8127.107",
+ "targets": 112,
+ "scanned": 105,
+ "blocked": 6,
+ "errors": 1,
+ "overall": {
+  "pages": 105,
+  "with_any": 75,
+  "with_any_pct": 71,
+  "with_serious": 75,
+  "with_serious_pct": 71,
+  "elements_failed": 679,
+  "median_elements": 2,
+  "top_failures": [
+   {
+    "id": "link-name",
+    "help": "Links must have discernible text",
+    "impact": "serious",
+    "sites": 37,
+    "elements": 115,
+    "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+   },
+   {
+    "id": "color-contrast",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "impact": "serious",
+    "sites": 28,
+    "elements": 223,
+    "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "impact": "serious",
+    "sites": 24,
+    "elements": 87,
+    "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+   },
+   {
+    "id": "aria-prohibited-attr",
+    "help": "Elements must only use permitted ARIA attributes",
+    "impact": "serious",
+    "sites": 12,
+    "elements": 35,
+    "plain": "Accessibility labels are placed where screen readers ignore them."
+   },
+   {
+    "id": "frame-title",
+    "help": "Frames must have an accessible name",
+    "impact": "serious",
+    "sites": 10,
+    "elements": 15,
+    "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+   },
+   {
+    "id": "aria-allowed-attr",
+    "help": "Elements must only use supported ARIA attributes",
+    "impact": "critical",
+    "sites": 9,
+    "elements": 22,
+    "plain": "Accessibility attributes are used incorrectly, giving screen readers wrong information."
+   },
+   {
+    "id": "target-size",
+    "help": "All touch targets must be 24px large, or leave sufficient space",
+    "impact": "serious",
+    "sites": 7,
+    "elements": 93,
+    "plain": "Tap targets are too small or too close together for people with limited hand control."
+   },
+   {
+    "id": "button-name",
+    "help": "Buttons must have discernible text",
+    "impact": "critical",
+    "sites": 7,
+    "elements": 19,
+    "plain": "Buttons have no readable name, so screen-reader users can't tell what they do."
+   },
+   {
+    "id": "aria-required-children",
+    "help": "Certain ARIA roles must contain particular children",
+    "impact": "critical",
+    "sites": 7,
+    "elements": 7,
+    "plain": "Menus or lists are missing required parts, so screen readers can't navigate them."
+   },
+   {
+    "id": "image-alt",
+    "help": "Images must have alternative text",
+    "impact": "critical",
+    "sites": 5,
+    "elements": 14,
+    "plain": "Images have no text description, so blind people using screen readers don't know what they show."
+   }
+  ]
+ },
+ "overall_wcag21": {
+  "pages": 105,
+  "with_any": 72,
+  "with_any_pct": 69,
+  "with_serious": 72,
+  "with_serious_pct": 69,
+  "elements_failed": 586,
+  "median_elements": 2,
+  "top_failures": [
+   {
+    "id": "link-name",
+    "help": "Links must have discernible text",
+    "impact": "serious",
+    "sites": 37,
+    "elements": 115,
+    "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+   },
+   {
+    "id": "color-contrast",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "impact": "serious",
+    "sites": 28,
+    "elements": 223,
+    "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "impact": "serious",
+    "sites": 24,
+    "elements": 87,
+    "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+   },
+   {
+    "id": "aria-prohibited-attr",
+    "help": "Elements must only use permitted ARIA attributes",
+    "impact": "serious",
+    "sites": 12,
+    "elements": 35,
+    "plain": "Accessibility labels are placed where screen readers ignore them."
+   },
+   {
+    "id": "frame-title",
+    "help": "Frames must have an accessible name",
+    "impact": "serious",
+    "sites": 10,
+    "elements": 15,
+    "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+   },
+   {
+    "id": "aria-allowed-attr",
+    "help": "Elements must only use supported ARIA attributes",
+    "impact": "critical",
+    "sites": 9,
+    "elements": 22,
+    "plain": "Accessibility attributes are used incorrectly, giving screen readers wrong information."
+   },
+   {
+    "id": "button-name",
+    "help": "Buttons must have discernible text",
+    "impact": "critical",
+    "sites": 7,
+    "elements": 19,
+    "plain": "Buttons have no readable name, so screen-reader users can't tell what they do."
+   },
+   {
+    "id": "aria-required-children",
+    "help": "Certain ARIA roles must contain particular children",
+    "impact": "critical",
+    "sites": 7,
+    "elements": 7,
+    "plain": "Menus or lists are missing required parts, so screen readers can't navigate them."
+   },
+   {
+    "id": "image-alt",
+    "help": "Images must have alternative text",
+    "impact": "critical",
+    "sites": 5,
+    "elements": 14,
+    "plain": "Images have no text description, so blind people using screen readers don't know what they show."
+   },
+   {
+    "id": "aria-required-parent",
+    "help": "Certain ARIA roles must be contained by particular parents",
+    "impact": "critical",
+    "sites": 5,
+    "elements": 14,
+    "plain": "Items are missing their required container, so screen readers misreport the structure."
+   }
+  ]
+ },
+ "by_group_wcag21": {
+  "Federal services people with disabilities use": {
+   "pages": 12,
+   "with_any": 8,
+   "with_any_pct": 67,
+   "with_serious": 8,
+   "with_serious_pct": 67,
+   "elements_failed": 45,
+   "median_elements": 1,
+   "top_failures": [
+    {
+     "id": "label-content-name-mismatch",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "impact": "serious",
+     "sites": 6,
+     "elements": 24,
+     "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+    },
+    {
+     "id": "listitem",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "List items sit outside a proper list, so screen readers can't announce them correctly."
+    },
+    {
+     "id": "aria-hidden-focus",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 10,
+     "plain": "Hidden elements can still receive keyboard focus, so keyboard users land on things they can't see."
+    },
+    {
+     "id": "list",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Lists are built incorrectly, so screen readers misreport how many items there are."
+    },
+    {
+     "id": "aria-prohibited-attr",
+     "help": "Elements must only use permitted ARIA attributes",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 6,
+     "plain": "Accessibility labels are placed where screen readers ignore them."
+    },
+    {
+     "id": "frame-title",
+     "help": "Frames must have an accessible name",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+    },
+    {
+     "id": "image-alt",
+     "help": "Images must have alternative text",
+     "impact": "critical",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Images have no text description, so blind people using screen readers don't know what they show."
+    }
+   ]
+  },
+  "Florida state services": {
+   "pages": 10,
+   "with_any": 6,
+   "with_any_pct": 60,
+   "with_serious": 6,
+   "with_serious_pct": 60,
+   "elements_failed": 15,
+   "median_elements": 2,
+   "top_failures": [
+    {
+     "id": "color-contrast",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 3,
+     "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+    },
+    {
+     "id": "html-has-lang",
+     "help": "<html> element must have a lang attribute",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "The page doesn't declare its language, so screen readers may read it with the wrong pronunciation."
+    },
+    {
+     "id": "aria-hidden-focus",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 6,
+     "plain": "Hidden elements can still receive keyboard focus, so keyboard users land on things they can't see."
+    },
+    {
+     "id": "link-name",
+     "help": "Links must have discernible text",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+    },
+    {
+     "id": "document-title",
+     "help": "Documents must have <title> element to aid in navigation",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "The page has no title, so screen-reader users can't tell which page or tab they are on."
+    },
+    {
+     "id": "select-name",
+     "help": "Select element must have an accessible name",
+     "impact": "critical",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Drop-down menus have no label, so screen-reader users don't know what they choose."
+    }
+   ]
+  },
+  "Florida local government": {
+   "pages": 83,
+   "with_any": 58,
+   "with_any_pct": 70,
+   "with_serious": 58,
+   "with_serious_pct": 70,
+   "elements_failed": 526,
+   "median_elements": 3,
+   "top_failures": [
+    {
+     "id": "link-name",
+     "help": "Links must have discernible text",
+     "impact": "serious",
+     "sites": 35,
+     "elements": 113,
+     "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+    },
+    {
+     "id": "color-contrast",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "impact": "serious",
+     "sites": 26,
+     "elements": 220,
+     "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "impact": "serious",
+     "sites": 18,
+     "elements": 63,
+     "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+    },
+    {
+     "id": "aria-prohibited-attr",
+     "help": "Elements must only use permitted ARIA attributes",
+     "impact": "serious",
+     "sites": 11,
+     "elements": 29,
+     "plain": "Accessibility labels are placed where screen readers ignore them."
+    },
+    {
+     "id": "aria-allowed-attr",
+     "help": "Elements must only use supported ARIA attributes",
+     "impact": "critical",
+     "sites": 9,
+     "elements": 22,
+     "plain": "Accessibility attributes are used incorrectly, giving screen readers wrong information."
+    },
+    {
+     "id": "frame-title",
+     "help": "Frames must have an accessible name",
+     "impact": "serious",
+     "sites": 9,
+     "elements": 14,
+     "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+    },
+    {
+     "id": "button-name",
+     "help": "Buttons must have discernible text",
+     "impact": "critical",
+     "sites": 7,
+     "elements": 19,
+     "plain": "Buttons have no readable name, so screen-reader users can't tell what they do."
+    },
+    {
+     "id": "aria-required-children",
+     "help": "Certain ARIA roles must contain particular children",
+     "impact": "critical",
+     "sites": 7,
+     "elements": 7,
+     "plain": "Menus or lists are missing required parts, so screen readers can't navigate them."
+    },
+    {
+     "id": "aria-required-parent",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "impact": "critical",
+     "sites": 5,
+     "elements": 14,
+     "plain": "Items are missing their required container, so screen readers misreport the structure."
+    },
+    {
+     "id": "image-alt",
+     "help": "Images must have alternative text",
+     "impact": "critical",
+     "sites": 4,
+     "elements": 13,
+     "plain": "Images have no text description, so blind people using screen readers don't know what they show."
+    }
+   ]
+  }
+ },
+ "by_group": {
+  "Federal services people with disabilities use": {
+   "pages": 12,
+   "with_any": 8,
+   "with_any_pct": 67,
+   "with_serious": 8,
+   "with_serious_pct": 67,
+   "elements_failed": 45,
+   "median_elements": 1,
+   "top_failures": [
+    {
+     "id": "label-content-name-mismatch",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "impact": "serious",
+     "sites": 6,
+     "elements": 24,
+     "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+    },
+    {
+     "id": "listitem",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "List items sit outside a proper list, so screen readers can't announce them correctly."
+    },
+    {
+     "id": "aria-hidden-focus",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 10,
+     "plain": "Hidden elements can still receive keyboard focus, so keyboard users land on things they can't see."
+    },
+    {
+     "id": "list",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Lists are built incorrectly, so screen readers misreport how many items there are."
+    },
+    {
+     "id": "aria-prohibited-attr",
+     "help": "Elements must only use permitted ARIA attributes",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 6,
+     "plain": "Accessibility labels are placed where screen readers ignore them."
+    },
+    {
+     "id": "frame-title",
+     "help": "Frames must have an accessible name",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+    },
+    {
+     "id": "image-alt",
+     "help": "Images must have alternative text",
+     "impact": "critical",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Images have no text description, so blind people using screen readers don't know what they show."
+    }
+   ]
+  },
+  "Florida state services": {
+   "pages": 10,
+   "with_any": 7,
+   "with_any_pct": 70,
+   "with_serious": 7,
+   "with_serious_pct": 70,
+   "elements_failed": 77,
+   "median_elements": 2,
+   "top_failures": [
+    {
+     "id": "target-size",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "impact": "serious",
+     "sites": 3,
+     "elements": 62,
+     "plain": "Tap targets are too small or too close together for people with limited hand control."
+    },
+    {
+     "id": "color-contrast",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 3,
+     "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+    },
+    {
+     "id": "html-has-lang",
+     "help": "<html> element must have a lang attribute",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "The page doesn't declare its language, so screen readers may read it with the wrong pronunciation."
+    },
+    {
+     "id": "aria-hidden-focus",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 6,
+     "plain": "Hidden elements can still receive keyboard focus, so keyboard users land on things they can't see."
+    },
+    {
+     "id": "link-name",
+     "help": "Links must have discernible text",
+     "impact": "serious",
+     "sites": 2,
+     "elements": 2,
+     "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+    },
+    {
+     "id": "document-title",
+     "help": "Documents must have <title> element to aid in navigation",
+     "impact": "serious",
+     "sites": 1,
+     "elements": 1,
+     "plain": "The page has no title, so screen-reader users can't tell which page or tab they are on."
+    },
+    {
+     "id": "select-name",
+     "help": "Select element must have an accessible name",
+     "impact": "critical",
+     "sites": 1,
+     "elements": 1,
+     "plain": "Drop-down menus have no label, so screen-reader users don't know what they choose."
+    }
+   ]
+  },
+  "Florida local government": {
+   "pages": 83,
+   "with_any": 60,
+   "with_any_pct": 72,
+   "with_serious": 60,
+   "with_serious_pct": 72,
+   "elements_failed": 557,
+   "median_elements": 3,
+   "top_failures": [
+    {
+     "id": "link-name",
+     "help": "Links must have discernible text",
+     "impact": "serious",
+     "sites": 35,
+     "elements": 113,
+     "plain": "Links have no readable name, so a screen reader announces just \"link\" with no destination."
+    },
+    {
+     "id": "color-contrast",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "impact": "serious",
+     "sites": 26,
+     "elements": 220,
+     "plain": "Text is too faint against its background, so people with low vision or color blindness can't read it."
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "impact": "serious",
+     "sites": 18,
+     "elements": 63,
+     "plain": "A button or link says one thing on screen but has a different hidden name, so people who use voice control can't activate it by saying what they see."
+    },
+    {
+     "id": "aria-prohibited-attr",
+     "help": "Elements must only use permitted ARIA attributes",
+     "impact": "serious",
+     "sites": 11,
+     "elements": 29,
+     "plain": "Accessibility labels are placed where screen readers ignore them."
+    },
+    {
+     "id": "aria-allowed-attr",
+     "help": "Elements must only use supported ARIA attributes",
+     "impact": "critical",
+     "sites": 9,
+     "elements": 22,
+     "plain": "Accessibility attributes are used incorrectly, giving screen readers wrong information."
+    },
+    {
+     "id": "frame-title",
+     "help": "Frames must have an accessible name",
+     "impact": "serious",
+     "sites": 9,
+     "elements": 14,
+     "plain": "Embedded frames have no title, so screen-reader users don't know what they contain."
+    },
+    {
+     "id": "button-name",
+     "help": "Buttons must have discernible text",
+     "impact": "critical",
+     "sites": 7,
+     "elements": 19,
+     "plain": "Buttons have no readable name, so screen-reader users can't tell what they do."
+    },
+    {
+     "id": "aria-required-children",
+     "help": "Certain ARIA roles must contain particular children",
+     "impact": "critical",
+     "sites": 7,
+     "elements": 7,
+     "plain": "Menus or lists are missing required parts, so screen readers can't navigate them."
+    },
+    {
+     "id": "aria-required-parent",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "impact": "critical",
+     "sites": 5,
+     "elements": 14,
+     "plain": "Items are missing their required container, so screen readers misreport the structure."
+    },
+    {
+     "id": "target-size",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "impact": "serious",
+     "sites": 4,
+     "elements": 31,
+     "plain": "Tap targets are too small or too close together for people with limited hand control."
+    }
+   ]
+  }
+ },
+ "pages": [
+  {
+   "name": "IRS",
+   "url": "https://www.irs.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "listitem (1)"
+   ]
+  },
+  {
+   "name": "IRS: Where's my refund",
+   "url": "https://www.irs.gov/refunds",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "listitem (1)"
+   ]
+  },
+  {
+   "name": "Social Security",
+   "url": "https://www.ssa.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 11,
+   "serious_or_critical": 11,
+   "top": [
+    "aria-hidden-focus (10)",
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "Social Security: disability benefits",
+   "url": "https://www.ssa.gov/disability",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "label-content-name-mismatch (1)",
+    "list (1)"
+   ]
+  },
+  {
+   "name": "Medicaid.gov",
+   "url": "https://www.medicaid.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 8,
+   "serious_or_critical": 8,
+   "top": [
+    "aria-prohibited-attr (6)",
+    "label-content-name-mismatch (2)"
+   ]
+  },
+  {
+   "name": "Veterans Affairs",
+   "url": "https://www.va.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "Medicare",
+   "url": "https://www.medicare.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 4,
+   "serious_or_critical": 4,
+   "top": [
+    "label-content-name-mismatch (2)",
+    "frame-title (1)",
+    "image-alt (1)"
+   ]
+  },
+  {
+   "name": "HealthCare.gov",
+   "url": "https://www.healthcare.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "USA.gov",
+   "url": "https://www.usa.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "ADA.gov",
+   "url": "https://www.ada.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Federal Student Aid",
+   "url": "https://studentaid.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "error",
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://studentaid.gov/",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "Ticket to Work",
+   "url": "https://choosework.ssa.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 17,
+   "serious_or_critical": 17,
+   "top": [
+    "label-content-name-mismatch (17)"
+   ]
+  },
+  {
+   "name": "Login.gov",
+   "url": "https://www.login.gov",
+   "group": "Federal services people with disabilities use",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "MyFlorida.com (state portal)",
+   "url": "https://www.myflorida.com",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Florida ACCESS benefits portal",
+   "url": "https://myaccess.myflfamilies.com",
+   "group": "Florida state services",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "Florida DCF",
+   "url": "https://www.myflfamilies.com",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Florida Division of Blind Services",
+   "url": "https://dbs.fldoe.org",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 26,
+   "serious_or_critical": 26,
+   "top": [
+    "target-size (24)",
+    "color-contrast (2)"
+   ]
+  },
+  {
+   "name": "Florida Vocational Rehabilitation",
+   "url": "https://www.rehabworks.org",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 25,
+   "serious_or_critical": 25,
+   "top": [
+    "target-size (25)"
+   ]
+  },
+  {
+   "name": "FloridaCommerce (unemployment)",
+   "url": "https://www.floridajobs.org",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "document-title (1)",
+    "html-has-lang (1)"
+   ]
+  },
+  {
+   "name": "Agency for Persons with Disabilities",
+   "url": "https://apd.myflorida.com",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 15,
+   "serious_or_critical": 15,
+   "top": [
+    "target-size (13)",
+    "aria-hidden-focus (2)"
+   ]
+  },
+  {
+   "name": "Florida DMV (FLHSMV)",
+   "url": "https://www.flhsmv.gov",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 6,
+   "serious_or_critical": 6,
+   "top": [
+    "aria-hidden-focus (4)",
+    "color-contrast (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "Florida Department of Health",
+   "url": "https://www.floridahealth.gov",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "link-name (1)",
+    "select-name (1)"
+   ]
+  },
+  {
+   "name": "Florida Medicaid (AHCA)",
+   "url": "https://ahca.myflorida.com",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Florida Unclaimed Property",
+   "url": "https://www.fltreasurehunt.gov",
+   "group": "Florida state services",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "html-has-lang (1)"
+   ]
+  },
+  {
+   "name": "Florida Department of Education",
+   "url": "https://www.fldoe.org",
+   "group": "Florida state services",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "City of Jacksonville",
+   "url": "https://www.jacksonville.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 7,
+   "serious_or_critical": 7,
+   "top": [
+    "target-size (7)"
+   ]
+  },
+  {
+   "name": "Miami-Dade County",
+   "url": "https://www.miamidade.gov",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "Broward County",
+   "url": "https://www.broward.org",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "Orange County",
+   "url": "https://www.ocfl.net",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "label-content-name-mismatch (2)"
+   ]
+  },
+  {
+   "name": "Hillsborough County",
+   "url": "https://www.hillsboroughcounty.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 29,
+   "serious_or_critical": 29,
+   "top": [
+    "color-contrast (18)",
+    "label-content-name-mismatch (11)"
+   ]
+  },
+  {
+   "name": "Pinellas County",
+   "url": "https://www.pinellas.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "target-size (1)"
+   ]
+  },
+  {
+   "name": "St. Johns County",
+   "url": "https://www.sjcfl.us",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "label-content-name-mismatch (2)"
+   ]
+  },
+  {
+   "name": "Clay County",
+   "url": "https://www.claycountygov.com",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "Nassau County",
+   "url": "https://www.nassaucountyfl.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "aria-allowed-attr (1)",
+    "aria-prohibited-attr (1)"
+   ]
+  },
+  {
+   "name": "Lee County",
+   "url": "https://www.leegov.com",
+   "group": "Florida local government",
+   "status": "blocked",
+   "note": "The site showed a bot check or block page. Not scanned (we do not bypass bot checks).",
+   "rules_failed": null,
+   "elements_failed": null,
+   "serious_or_critical": null,
+   "top": []
+  },
+  {
+   "name": "City of Orlando",
+   "url": "https://www.orlando.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Tampa",
+   "url": "https://www.tampa.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Miami",
+   "url": "https://www.miami.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of St. Petersburg",
+   "url": "https://www.stpete.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Tallahassee",
+   "url": "https://www.talgov.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 3,
+   "serious_or_critical": 3,
+   "top": [
+    "frame-title (1)",
+    "image-alt (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Fort Lauderdale",
+   "url": "https://www.fortlauderdale.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Palatka",
+   "url": "https://palatka-fl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 5,
+   "elements_failed": 6,
+   "serious_or_critical": 6,
+   "top": [
+    "link-name (2)",
+    "aria-allowed-attr (1)",
+    "aria-prohibited-attr (1)"
+   ]
+  },
+  {
+   "name": "Bay County",
+   "url": "https://www.baycountyfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Hialeah",
+   "url": "https://www.hialeahfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "aria-required-children (1)"
+   ]
+  },
+  {
+   "name": "City of Hollywood",
+   "url": "https://www.hollywoodfl.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Pensacola",
+   "url": "https://www.cityofpensacola.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 12,
+   "serious_or_critical": 12,
+   "top": [
+    "image-alt (6)",
+    "link-name (5)",
+    "color-contrast (1)"
+   ]
+  },
+  {
+   "name": "City of Homestead",
+   "url": "https://www.cityofhomestead.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "color-contrast (4)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Alachua",
+   "url": "https://www.cityofalachua.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 8,
+   "serious_or_critical": 8,
+   "top": [
+    "label-content-name-mismatch (8)"
+   ]
+  },
+  {
+   "name": "City of Aventura",
+   "url": "https://www.cityofaventura.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Bartow",
+   "url": "https://bartow.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Belleair",
+   "url": "https://townofbelleair.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 4,
+   "serious_or_critical": 4,
+   "top": [
+    "color-contrast (4)"
+   ]
+  },
+  {
+   "name": "City of Boynton Beach",
+   "url": "https://www.boynton-beach.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "color-contrast (3)",
+    "definition-list (1)",
+    "dlitem (1)"
+   ]
+  },
+  {
+   "name": "City of Callaway",
+   "url": "https://cityofcallaway.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Casselberry",
+   "url": "https://www.casselberry.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 9,
+   "serious_or_critical": 9,
+   "top": [
+    "color-contrast (4)",
+    "frame-title (3)",
+    "link-name (2)"
+   ]
+  },
+  {
+   "name": "City of Chipley",
+   "url": "https://cityofchipley.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Clewiston",
+   "url": "https://clewiston-fl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 34,
+   "serious_or_critical": 34,
+   "top": [
+    "color-contrast (34)"
+   ]
+  },
+  {
+   "name": "City of Cocoa",
+   "url": "https://cocoafl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 5,
+   "elements_failed": 26,
+   "serious_or_critical": 26,
+   "top": [
+    "aria-allowed-attr (7)",
+    "aria-prohibited-attr (7)",
+    "button-name (7)"
+   ]
+  },
+  {
+   "name": "City of Cocoabeach",
+   "url": "https://cityofcocoabeach.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 3,
+   "serious_or_critical": 3,
+   "top": [
+    "link-name (2)",
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "City of Crestview",
+   "url": "https://cityofcrestview.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 7,
+   "elements_failed": 59,
+   "serious_or_critical": 59,
+   "top": [
+    "target-size (22)",
+    "link-name (20)",
+    "label-content-name-mismatch (10)"
+   ]
+  },
+  {
+   "name": "City of Debary",
+   "url": "https://debary.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 4,
+   "serious_or_critical": 4,
+   "top": [
+    "link-name (4)"
+   ]
+  },
+  {
+   "name": "City of Deerfieldbeach",
+   "url": "https://www.deerfield-beach.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 31,
+   "serious_or_critical": 31,
+   "top": [
+    "color-contrast (29)",
+    "aria-required-children (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Deland",
+   "url": "https://delandfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "aria-required-parent (1)"
+   ]
+  },
+  {
+   "name": "City of Edgewater",
+   "url": "https://www.cityofedgewater.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 4,
+   "serious_or_critical": 4,
+   "top": [
+    "aria-allowed-attr (1)",
+    "aria-prohibited-attr (1)",
+    "button-name (1)"
+   ]
+  },
+  {
+   "name": "City of Deltona",
+   "url": "https://deltonafl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 11,
+   "serious_or_critical": 11,
+   "top": [
+    "link-name (8)",
+    "color-contrast (3)"
+   ]
+  },
+  {
+   "name": "City of Flaglerbeach",
+   "url": "https://cityofflaglerbeach.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 3,
+   "serious_or_critical": 3,
+   "top": [
+    "label-content-name-mismatch (3)"
+   ]
+  },
+  {
+   "name": "City of Fernandinabeach",
+   "url": "https://www.fbfl.us",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Florida City",
+   "url": "https://www.floridacityfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "link-name (2)"
+   ]
+  },
+  {
+   "name": "City of Fort Walton Beach",
+   "url": "http://www.fwb.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Hainescity",
+   "url": "https://hainescityfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "aria-required-parent (4)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Hallandale Beach",
+   "url": "https://www.hallandalebeachfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 3,
+   "serious_or_critical": 3,
+   "top": [
+    "aria-allowed-attr (2)",
+    "aria-required-children (1)"
+   ]
+  },
+  {
+   "name": "City of Indian Harbour Beach",
+   "url": "https://www.indianharbourbeach.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 25,
+   "serious_or_critical": 25,
+   "top": [
+    "color-contrast (24)",
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "City of Homestead",
+   "url": "https://www.homesteadfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "color-contrast (4)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Jupiter",
+   "url": "https://jupiter.fl.us",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Indianharbourbeach",
+   "url": "https://indianharbourbeach.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 23,
+   "serious_or_critical": 23,
+   "top": [
+    "color-contrast (23)"
+   ]
+  },
+  {
+   "name": "City of Lakehamilton",
+   "url": "https://townoflakehamilton.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Lakemary",
+   "url": "https://lakemaryfl.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "color-contrast (2)"
+   ]
+  },
+  {
+   "name": "City of Lakewales",
+   "url": "https://www.lakewalesfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 6,
+   "serious_or_critical": 6,
+   "top": [
+    "aria-required-parent (2)",
+    "color-contrast (2)",
+    "aria-required-children (1)"
+   ]
+  },
+  {
+   "name": "City of Lantana",
+   "url": "https://lantana.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "color-contrast (3)",
+    "label-content-name-mismatch (2)"
+   ]
+  },
+  {
+   "name": "City of Longboatkey",
+   "url": "https://www.longboatkey.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 5,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "aria-valid-attr-value (1)",
+    "color-contrast (1)",
+    "frame-title (1)"
+   ]
+  },
+  {
+   "name": "City of Longwood",
+   "url": "https://longwoodfl.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "City of Macclenny",
+   "url": "https://www.cityofmacclenny.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Maitland",
+   "url": "https://maitlandfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 3,
+   "serious_or_critical": 3,
+   "top": [
+    "color-contrast (1)",
+    "link-name (1)",
+    "list (1)"
+   ]
+  },
+  {
+   "name": "City of Margate",
+   "url": "https://www.margatefl.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 9,
+   "serious_or_critical": 9,
+   "top": [
+    "label-content-name-mismatch (6)",
+    "link-name (2)",
+    "aria-prohibited-attr (1)"
+   ]
+  },
+  {
+   "name": "City of Marianna",
+   "url": "https://cityofmarianna.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 20,
+   "serious_or_critical": 20,
+   "top": [
+    "color-contrast (20)"
+   ]
+  },
+  {
+   "name": "City of Mascotte",
+   "url": "https://cityofmascotte.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "label-content-name-mismatch (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Miami Gardens",
+   "url": "https://www.miamigardens-fl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 7,
+   "elements_failed": 18,
+   "serious_or_critical": 18,
+   "top": [
+    "link-name (11)",
+    "aria-prohibited-attr (2)",
+    "aria-allowed-attr (1)"
+   ]
+  },
+  {
+   "name": "City of Milton",
+   "url": "https://www.miltonfl.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "City of Mountdora",
+   "url": "https://www.mountdora.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 7,
+   "serious_or_critical": 7,
+   "top": [
+    "label-content-name-mismatch (4)",
+    "link-name (2)",
+    "aria-prohibited-attr (1)"
+   ]
+  },
+  {
+   "name": "City of Niceville",
+   "url": "https://cityofniceville.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 6,
+   "serious_or_critical": 6,
+   "top": [
+    "aria-required-parent (2)",
+    "listitem (2)",
+    "aria-required-children (1)"
+   ]
+  },
+  {
+   "name": "City of New Smyrna Beach",
+   "url": "https://www.cityofnsb.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 5,
+   "serious_or_critical": 5,
+   "top": [
+    "frame-title (2)",
+    "label-content-name-mismatch (2)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of North Miami",
+   "url": "https://www.northmiamifl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 5,
+   "elements_failed": 11,
+   "serious_or_critical": 11,
+   "top": [
+    "aria-allowed-attr (3)",
+    "aria-prohibited-attr (3)",
+    "button-name (3)"
+   ]
+  },
+  {
+   "name": "City of Oakland",
+   "url": "https://oaklandfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Ocoee",
+   "url": "https://ocoee.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Opa-locka",
+   "url": "https://www.opalockafl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 3,
+   "elements_failed": 11,
+   "serious_or_critical": 11,
+   "top": [
+    "label-content-name-mismatch (5)",
+    "link-name (5)",
+    "frame-title (1)"
+   ]
+  },
+  {
+   "name": "City of Panama City",
+   "url": "https://www.panamacity.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Palm Beach Gardens",
+   "url": "https://www.pbgfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 8,
+   "serious_or_critical": 8,
+   "top": [
+    "aria-required-parent (5)",
+    "aria-valid-attr-value (1)",
+    "color-contrast (1)"
+   ]
+  },
+  {
+   "name": "City of Rockledge",
+   "url": "https://cityofrockledge.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Royal Palm Beach",
+   "url": "https://www.royalpalmbeachfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Sebastian",
+   "url": "https://www.cityofsebastian.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "color-contrast (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Southdaytona",
+   "url": "https://www.southdaytona.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 44,
+   "serious_or_critical": 44,
+   "top": [
+    "color-contrast (25)",
+    "link-name (12)",
+    "aria-prohibited-attr (6)"
+   ]
+  },
+  {
+   "name": "City of St. Cloud",
+   "url": "https://www.stcloudfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Stuart",
+   "url": "https://stuartfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "aria-valid-attr-value (1)"
+   ]
+  },
+  {
+   "name": "City of Tavares",
+   "url": "https://tavaresfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 8,
+   "serious_or_critical": 8,
+   "top": [
+    "link-name (7)",
+    "label-content-name-mismatch (1)"
+   ]
+  },
+  {
+   "name": "City of Temple Terrace",
+   "url": "https://www.templeterrace.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 1,
+   "elements_failed": 1,
+   "serious_or_critical": 1,
+   "top": [
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Titusville",
+   "url": "https://www.titusville.com",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 14,
+   "serious_or_critical": 14,
+   "top": [
+    "color-contrast (9)",
+    "link-name (5)"
+   ]
+  },
+  {
+   "name": "City of Umatilla",
+   "url": "https://www.umatillafl.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "City of Webster",
+   "url": "https://www.webstertx.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Levy County",
+   "url": "https://levycounty.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 2,
+   "serious_or_critical": 2,
+   "top": [
+    "frame-title (1)",
+    "link-name (1)"
+   ]
+  },
+  {
+   "name": "City of Wintersprings",
+   "url": "https://winterspringsfl.org",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 5,
+   "elements_failed": 14,
+   "serious_or_critical": 14,
+   "top": [
+    "aria-allowed-attr (4)",
+    "aria-prohibited-attr (4)",
+    "button-name (4)"
+   ]
+  },
+  {
+   "name": "Village of Wellington",
+   "url": "https://www.wellingtonfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 4,
+   "elements_failed": 4,
+   "serious_or_critical": 4,
+   "top": [
+    "color-contrast (1)",
+    "document-title (1)",
+    "frame-title (1)"
+   ]
+  },
+  {
+   "name": "Santa Rosa County",
+   "url": "https://www.santarosa.fl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 0,
+   "elements_failed": 0,
+   "serious_or_critical": 0,
+   "top": []
+  },
+  {
+   "name": "Walton County",
+   "url": "https://www.mywaltonfl.gov",
+   "group": "Florida local government",
+   "status": "scanned",
+   "note": "",
+   "rules_failed": 2,
+   "elements_failed": 10,
+   "serious_or_critical": 10,
+   "top": [
+    "image-alt (5)",
+    "link-name (5)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "url": "https://debary.org",
+ "name": "City of Debary",
+ "group": "Florida local government",
+ "started": "2026-12-08T07:14:22.279Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://debary.org/",
+ "title": "DeBary, FL | Official Website",
+ "lang": "en",
+ "html_sha256": "c42a2cf19e4655c2011c2c59ab0f3e337b695aead2c1b9d80413065c7821f19c",
+ "html_bytes": 168053,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": ".slide8.clone[data-index=\"8\"] > a[href=\"/CivicAlerts.aspx?AID=76\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=76\" target=\"_self\"><img class=\"media\" src=\"https://debary.org/ImageRepository/Document?documentID=1410\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide0.widgetItem[data-index=\"0\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=103\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=103\" target=\"_self\"><img class=\"media\" src=\"/ImageRepository/Document?documentID=1744\" alt=\"\" data-delayed-image=\"\"></a>"
+    },
+    {
+     "target": ".slide8.widgetItem[data-index=\"8\"]:nth-child(13) > a[href=\"/CivicAlerts.aspx?AID=76\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=76\" target=\"_self\"><img class=\"media\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-delay-load=\"/ImageRepository/Document?documentID=1410\" alt=\"\" data-delayed-image="
+    },
+    {
+     "target": ".slide0.clone[data-index=\"0\"] > a[href=\"/CivicAlerts.aspx?AID=103\"][target=\"_self\"]",
+     "html": "<a href=\"/CivicAlerts.aspx?AID=103\" target=\"_self\"><img class=\"media\" src=\"/ImageRepository/Document?documentID=1744\" alt=\"\" data-delayed-image=\"\"></a>"
+    }
+   ],
+   "targets": [
+    ".slide8.clone[data-index=\"8\"] > a[href=\"/CivicAlerts.aspx?AID=76\"][target=\"_self\"]",
+    ".slide0.widgetItem[data-index=\"0\"]:nth-child(5) > a[href=\"/CivicAlerts.aspx?AID=103\"][target=\"_self\"]",
+    ".slide8.widgetItem[data-index=\"8\"]:nth-child(13) > a[href=\"/CivicAlerts.aspx?AID=76\"][target=\"_self\"]",
+    ".slide0.clone[data-index=\"0\"] > a[href=\"/CivicAlerts.aspx?AID=103\"][target=\"_self\"]"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 76
+  }
+ ],
+ "passed_rules": 36,
+ "totals": {
+  "rules_failed": 1,
+  "elements_failed": 4,
+  "critical": 0,
+  "serious": 4
+ },
+ "finished": "2026-12-08T07:14:29.683Z"
+}

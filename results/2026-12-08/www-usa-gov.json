@@ -1,0 +1,36 @@
+{
+ "url": "https://www.usa.gov",
+ "name": "USA.gov",
+ "group": "Federal services people with disabilities use",
+ "started": "2026-12-08T07:10:29.542Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.usa.gov/",
+ "title": "Making government services easier to find | USAGov",
+ "lang": "en",
+ "html_sha256": "346ddd39ee5c41fdcd99a69b023d3d5c2456d2f77b1ebe85d8b5ca4914d75da2",
+ "html_bytes": 49472,
+ "status": "scanned",
+ "violations": [],
+ "needs_review": [],
+ "passed_rules": 29,
+ "totals": {
+  "rules_failed": 0,
+  "elements_failed": 0,
+  "critical": 0,
+  "serious": 0
+ },
+ "finished": "2026-12-08T07:10:33.902Z"
+}

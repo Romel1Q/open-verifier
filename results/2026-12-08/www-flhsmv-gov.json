@@ -1,0 +1,124 @@
+{
+ "url": "https://www.flhsmv.gov",
+ "name": "Florida DMV (FLHSMV)",
+ "group": "Florida state services",
+ "started": "2026-12-08T07:11:12.555Z",
+ "tool": {
+  "name": "open-verifier",
+  "axe_core": "4.14.1",
+  "standard": "WCAG 2.2 Level A/AA automated rules",
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "browser": "Chrome 158.0.8127.107 (headless)"
+ },
+ "http_status": 200,
+ "final_url": "https://www.flhsmv.gov/",
+ "title": "Florida Highway Safety and Motor Vehicles",
+ "lang": "en",
+ "html_sha256": "0e876d8eae2364b502f3f9c4f26039e87f30219443a9a190c2aa94ad43fa3d36",
+ "html_bytes": 101229,
+ "status": "scanned",
+ "violations": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "examples": [
+    {
+     "target": "#homepage-banner > .flex-viewport > .slides.list-unstyled > .clone[aria-hidden=\"true\"]:nth-child(1)",
+     "html": "<li style=\"background: url(\"/wp-content/uploads/BeAtrooper-28.jpg\") center center no-repeat transparent; height: 531px; min-height: 0px; width: 1280px; margin-right: 0px; float: left; display: block;\" class=\"clone\" aria-hidden=\"true\">"
+    },
+    {
+     "target": ".clone[aria-hidden=\"true\"]:nth-child(5)",
+     "html": "<li style=\"background: url(\"/wp-content/uploads/south-beach-miami.jpg\") center center no-repeat transparent; height: 531px; min-height: 0px; width: 1280px; margin-right: 0px; float: left; display: block;\" class=\"clone\" aria-hidden=\"true\">"
+    },
+    {
+     "target": ".clone[itemscope=\"\"][itemtype=\"http://schema.org/NewsArticle\"]:nth-child(1)",
+     "html": "<li itemscope=\"\" itemtype=\"http://schema.org/NewsArticle\" class=\"clone\" aria-hidden=\"true\" style=\"width: 1280px; margin-right: 0px; float: left; display: block;\">"
+    },
+    {
+     "target": ".clone[itemscope=\"\"][itemtype=\"http://schema.org/NewsArticle\"]:nth-child(8)",
+     "html": "<li itemscope=\"\" itemtype=\"http://schema.org/NewsArticle\" class=\"clone\" aria-hidden=\"true\" style=\"width: 1280px; margin-right: 0px; float: left; display: block;\">"
+    }
+   ],
+   "targets": [
+    "#homepage-banner > .flex-viewport > .slides.list-unstyled > .clone[aria-hidden=\"true\"]:nth-child(1)",
+    ".clone[aria-hidden=\"true\"]:nth-child(5)",
+    ".clone[itemscope=\"\"][itemtype=\"http://schema.org/NewsArticle\"]:nth-child(1)",
+    ".clone[itemscope=\"\"][itemtype=\"http://schema.org/NewsArticle\"]:nth-child(8)"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".flex-active-slide[data-thumb-alt=\"\"][itemscope=\"\"] > .container > .row > .entry.col-md-offset-1.col-md-10 > p > a[href$=\"press-releases/\"]",
+     "html": "<a href=\"/media/press-releases/\">Press Releases</a>"
+    }
+   ],
+   "targets": [
+    ".flex-active-slide[data-thumb-alt=\"\"][itemscope=\"\"] > .container > .row > .entry.col-md-offset-1.col-md-10 > p > a[href$=\"press-releases/\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "examples": [
+    {
+     "target": ".col-md-5 > a",
+     "html": "<a href=\"https://www.flhsmv.gov/safety-center/driving-safety/holidaytravel/\">"
+    }
+   ],
+   "targets": [
+    ".col-md-5 > a"
+   ]
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "color-contrast",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "count": 15
+  },
+  {
+   "id": "link-in-text-block",
+   "help": "Links must be distinguishable without relying on color",
+   "count": 1
+  }
+ ],
+ "passed_rules": 29,
+ "totals": {
+  "rules_failed": 3,
+  "elements_failed": 6,
+  "critical": 0,
+  "serious": 6
+ },
+ "finished": "2026-12-08T07:11:17.700Z"
+}
