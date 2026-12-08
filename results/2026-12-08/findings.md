@@ -1,14 +1,14 @@
 # Open Verifier findings: 2026-12-08
 
-Automated WCAG 2.2 A/AA check of 112 public pages (105 scanned, 6 blocked by bot checks, 1 unreachable). Engine: axe-core 4.14.1 in Chrome 158.0.8127.107.
+Automated WCAG 2.2 A/AA check of 111 public pages (104 scanned, 6 blocked by bot checks, 1 unreachable). Engine: axe-core 4.14.1 in Chrome 158.0.8127.107.
 
 **WCAG 2.1 AA (the ADA Title II legal standard):** 69% of scanned pages had at least one failure.
 
 - Federal services people with disabilities use: 67% of 12 pages
 - Florida state services: 60% of 10 pages
-- Florida local government: 70% of 83 pages
+- Florida local government: 71% of 82 pages
 
-**Including WCAG 2.2 rules:** 71% of scanned pages had at least one failure; 71% had a serious or critical one. 679 failing elements in total (median 2 per page).
+**Including WCAG 2.2 rules:** 72% of scanned pages had at least one failure; 72% had a serious or critical one. 679 failing elements in total (median 2 per page).
 
 ## Federal services people with disabilities use
 
@@ -38,7 +38,7 @@ Automated WCAG 2.2 A/AA check of 112 public pages (105 scanned, 6 blocked by bot
 
 ## Florida local government
 
-83 pages scanned. 72% had at least one failure; 72% had a serious or critical one. Median 3 failing elements per page.
+82 pages scanned. 73% had at least one failure; 73% had a serious or critical one. Median 3 failing elements per page.
 
 | Most common failure | Pages | Who it hurts |
 |---|---:|---|
@@ -159,7 +159,6 @@ Automated WCAG 2.2 A/AA check of 112 public pages (105 scanned, 6 blocked by bot
 | [City of Temple Terrace](https://www.templeterrace.gov) | Florida local government | 1 rules failed | 1 | 1 |
 | [City of Titusville](https://www.titusville.com) | Florida local government | 2 rules failed | 14 | 14 |
 | [City of Umatilla](https://www.umatillafl.org) | Florida local government | No automated failures | 0 | 0 |
-| [City of Webster](https://www.webstertx.gov) | Florida local government | No automated failures | 0 | 0 |
 | [Levy County](https://levycounty.org) | Florida local government | 2 rules failed | 2 | 2 |
 | [City of Wintersprings](https://winterspringsfl.org) | Florida local government | 5 rules failed | 14 | 14 |
 | [Village of Wellington](https://www.wellingtonfl.gov) | Florida local government | 4 rules failed | 4 | 4 |

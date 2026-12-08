@@ -2,16 +2,16 @@
  "run": "2026-12-08",
  "axe_core": "4.14.1",
  "browser": "Chrome 158.0.8127.107",
- "targets": 112,
- "scanned": 105,
+ "targets": 111,
+ "scanned": 104,
  "blocked": 6,
  "errors": 1,
  "overall": {
-  "pages": 105,
+  "pages": 104,
   "with_any": 75,
-  "with_any_pct": 71,
+  "with_any_pct": 72,
   "with_serious": 75,
-  "with_serious_pct": 71,
+  "with_serious_pct": 72,
   "elements_failed": 679,
   "median_elements": 2,
   "top_failures": [
@@ -98,7 +98,7 @@
   ]
  },
  "overall_wcag21": {
-  "pages": 105,
+  "pages": 104,
   "with_any": 72,
   "with_any_pct": 69,
   "with_serious": 72,
@@ -316,11 +316,11 @@
    ]
   },
   "Florida local government": {
-   "pages": 83,
+   "pages": 82,
    "with_any": 58,
-   "with_any_pct": 70,
+   "with_any_pct": 71,
    "with_serious": 58,
-   "with_serious_pct": 70,
+   "with_serious_pct": 71,
    "elements_failed": 526,
    "median_elements": 3,
    "top_failures": [
@@ -543,11 +543,11 @@
    ]
   },
   "Florida local government": {
-   "pages": 83,
+   "pages": 82,
    "with_any": 60,
-   "with_any_pct": 72,
+   "with_any_pct": 73,
    "with_serious": 60,
-   "with_serious_pct": 72,
+   "with_serious_pct": 73,
    "elements_failed": 557,
    "median_elements": 3,
    "top_failures": [
@@ -2002,17 +2002,6 @@
   {
    "name": "City of Umatilla",
    "url": "https://www.umatillafl.org",
-   "group": "Florida local government",
-   "status": "scanned",
-   "note": "",
-   "rules_failed": 0,
-   "elements_failed": 0,
-   "serious_or_critical": 0,
-   "top": []
-  },
-  {
-   "name": "City of Webster",
-   "url": "https://www.webstertx.gov",
    "group": "Florida local government",
    "status": "scanned",
    "note": "",
