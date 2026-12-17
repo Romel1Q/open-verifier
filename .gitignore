@@ -2,3 +2,9 @@ node_modules/
 results/test/
 demo/results/
 demo/targets*.json
+
+# Private bid research scans: never publish (repo is public since 2026-12-17)
+results/*
+!results/2026-12-08/
+!results/scan-2026-12-08.log
+demo/compare.json
