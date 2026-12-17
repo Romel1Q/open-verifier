@@ -8,3 +8,6 @@ results/*
 !results/2026-12-08/
 !results/scan-2026-12-08.log
 demo/compare.json
+targets/*
+!targets/florida-and-federal.json
+!targets/test.json
